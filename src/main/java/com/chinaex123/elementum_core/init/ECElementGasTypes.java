@@ -6,10 +6,11 @@ import net.neoforged.neoforge.registries.*;
 
 import static com.chinaex123.elementum_core.util.FluidTypesUtil.registerGas;
 
-/** 120个元素气体类型 */
+/** 气体类型 */
 public interface ECElementGasTypes {
     DeferredRegister<FluidType> GAS_TYPES = DeferredRegister.create(NeoForgeRegistries.FLUID_TYPES, ElementumCore.MODID);
 
+    // ==================== 120个元素 ====================
     /** 氢气 */
     DeferredHolder<FluidType, FluidType> HYDROGEN_GAS_TYPE = registerGas("hydrogen_gas", 0, 0, -70, 20, 8, 0.05, false, false, false, false, true, false, false);
     /** 氦气 */
@@ -250,5 +251,38 @@ public interface ECElementGasTypes {
     DeferredHolder<FluidType, FluidType> LONGIUM_VAPOR_TYPE = registerGas("longium_vapor", 0, 0, -10345, 3200, 15, 0.014, false, false, false, false, false, false, false);
     /** 镾蒸气 */
     DeferredHolder<FluidType, FluidType> MYSTERIUM_VAPOR_TYPE = registerGas("mysterium_vapor", 0, 0, -10517, 3500, 15, 0.014, false, false, false, false, false, false, false);
+
+
+    // ==================== 同位素 ====================
+    /** 氘（氢-2） */
+    DeferredHolder<FluidType, FluidType> HYDROGEN_2_TYPE = registerGas("hydrogen-2_gas", 0, 0, -180, 293, 12, 0.014, false, false, false, false, false, false, false);
+    /** 氚（氢-3） */
+    DeferredHolder<FluidType, FluidType> HYDROGEN_3_TYPE = registerGas("hydrogen-3_gas", 0, 0, -269, 293, 13, 0.014, false, false, false, false, false, false, false);
+    /** 氦-4 */
+    DeferredHolder<FluidType, FluidType> HELIUM_4_TYPE = registerGas("helium-4_gas", 0, 0, -179, 293, 20, 0.014, false, false, false, true, false, false, false);
+    /** 氮-14 */
+    DeferredHolder<FluidType, FluidType> NITROGEN_14_TYPE = registerGas("nitrogen-14_gas", 0, 0, -1250, 293, 18, 0.014, false, false, false, true, false, false, false);
+    /** 氮-15 */
+    DeferredHolder<FluidType, FluidType> NITROGEN_15_TYPE = registerGas("nitrogen-15_gas", 0, 0, -1339, 293, 18, 0.014, false, false, false, true, false, false, false);
+    /** 氧-18（重氧） */
+    DeferredHolder<FluidType, FluidType> OXYGEN_18_TYPE = registerGas("oxygen-18_gas", 0, 0, -1606, 293, 22, 0.014, false, false, false, false, false, false, false);
+    /** 氖-20 */
+    DeferredHolder<FluidType, FluidType> NEON_20_TYPE = registerGas("neon-20_gas", 0, 0, -900, 293, 32, 0.014, false, false, false, true, false, false, false);
+    /** 氩-40 */
+    DeferredHolder<FluidType, FluidType> ARGON_40_TYPE = registerGas("argon-40_gas", 0, 0, -1784, 293, 23, 0.014, false, false, false, true, false, false, false);
+    /** 气态钛-48（四氟化钛） */
+    DeferredHolder<FluidType, FluidType> TITANIUM_48_GAS_TYPE = registerGas("titanium-48_gas", 0, 0, -5530, 557, 25, 0.014, false, false, false, false, false, false, false);
+    /** 气态钛-50（四氟化钛） */
+    DeferredHolder<FluidType, FluidType> TITANIUM_50_GAS_TYPE = registerGas("titanium-50_gas", 0, 0, -5619, 557, 25, 0.014, false, false, false, false, false, false, false);
+    /** 氪-84 */
+    DeferredHolder<FluidType, FluidType> KRYPTON_84_TYPE = registerGas("krypton-84_gas", 0, 0, -3749, 293, 25, 0.014, false, false, false, true, false, false, false);
+    /** 氙-132 */
+    DeferredHolder<FluidType, FluidType> XENON_132_TYPE = registerGas("xenon-132_gas", 0, 0, -5894, 293, 23, 0.014, false, false, false, true, false, false, false);
+    /** 氡-222 */
+    DeferredHolder<FluidType, FluidType> RADON_222_TYPE = registerGas("radon-222_gas", 0, 0, -9730, 293, 26, 0.014, false, false, false, true, false, false, false);
+    /** 鿔-285 */
+    DeferredHolder<FluidType, FluidType> COPERNICIUM_285_GAS_TYPE = registerGas("copernicium-285_gas", 0, 0, -12715, 340, 22, 0.014, false, false, false, false, false, false, false);
+    /** 鿫-294 */
+    DeferredHolder<FluidType, FluidType> OGANESSON_294_TYPE = registerGas("oganesson-294_gas", 0, 0, -13117, 450, 29, 0.014, false, false, false, false, false, false, false);
 
 }

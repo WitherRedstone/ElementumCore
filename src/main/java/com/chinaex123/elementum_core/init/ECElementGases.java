@@ -261,7 +261,7 @@ public interface ECElementGases {
         registerGas(e, ECElementGasTypes.MYSTERIUM_VAPOR_TYPE, ECColors.MYSTERIUM_FOG);
     }
 
-    private static void registerGas(
+    static void registerGas(
             RegisterClientExtensionsEvent e,
             DeferredHolder<FluidType, FluidType> type,
             ECColors.Fog fog
@@ -280,5 +280,6 @@ public interface ECElementGases {
     static void register(IEventBus eventBus) {
         ECElementGasTypes.GAS_TYPES.register(eventBus);
         GASID.register(eventBus);
+        ECIsotopeGases.GASID.register(eventBus);
     }
 }

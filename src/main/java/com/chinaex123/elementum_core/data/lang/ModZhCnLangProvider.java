@@ -54,6 +54,8 @@ public class ModZhCnLangProvider extends ModLangProvider {
     @Override protected String tabBlocks()  { return "化学元素核心：元素方块"; }
     @Override protected String tabFluids()  { return "化学元素核心：元素流体"; }
     @Override protected String tabGases()   { return "化学元素核心：元素气体"; }
+    @Override protected String tabIsotopes()   { return "化学元素核心：同位素"; }
+    @Override protected String solutionSuffix() { return "溶液"; }
 
     // ==================== 数据 ====================
     private static final String[][] ELEMENTS = {

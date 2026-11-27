@@ -252,6 +252,63 @@ public interface ECElementFluidBlocks {
     /** 镾流体 */
     DeferredBlock<LiquidBlock> LIQUID_MYSTERIUM = register("liquid_mysterium", ECElementFluids.LIQUID_MYSTERIUM.source, 100.0F, 0.8F, 0.4F, 0.3F, MapColor.WATER);
 
+
+    // ==================== 同位素 ====================
+    /** 液态锂-7 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_LITHIUM_7 = register("liquid_lithium-7", ECIsotopeFluids.LIQUID_LITHIUM_7.source, 100.0F, 0.80F, 0.80F, 0.78F, MapColor.METAL);
+    /** 溴-79 流体方块 */
+    DeferredBlock<LiquidBlock> BROMINE_79 = register("bromine-79", ECIsotopeFluids.BROMINE_79.source, 100.0F, 0.65F, 0.16F, 0.16F, MapColor.COLOR_BROWN);
+    /** 液态锶-88 流体方块 */
+    DeferredBlock<LiquidBlock> STRONTIUM_88 = register("liquid_strontium-88", ECIsotopeFluids.LIQUID_STRONTIUM_88.source, 100.0F, 0.78F, 0.78F, 0.76F, MapColor.METAL);
+    /** 液态钼-98 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_MOLYBDENUM_98 = register("liquid_molybdenum-98", ECIsotopeFluids.LIQUID_MOLYBDENUM_98.source, 100.0F, 0.72F, 0.74F, 0.77F, MapColor.METAL);
+    /** 液态钼-99 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_MOLYBDENUM_99 = register("liquid_molybdenum-99", ECIsotopeFluids.LIQUID_MOLYBDENUM_99.source, 100.0F, 0.72F, 0.74F, 0.77F, MapColor.METAL);
+    /** 液态碲-129 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_TELLURIUM_129 = register("liquid_tellurium-129", ECIsotopeFluids.LIQUID_TELLURIUM_129.source, 100.0F, 0.23F, 0.20F, 0.17F, MapColor.COLOR_BLACK);
+    /** 铯-137 溶液方块 */
+    DeferredBlock<LiquidBlock> CESIUM_137_SOLUTION = register("cesium-137_solution", ECIsotopeFluids.CESIUM_137_SOLUTION.source, 100.0F, 0.50F, 0.75F, 0.88F, MapColor.COLOR_LIGHT_BLUE);
+    /** 液态金-197 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_GOLD_197 = register("liquid_gold-197", ECIsotopeFluids.LIQUID_GOLD_197.source, 100.0F, 0.88F, 0.66F, 0.18F, MapColor.COLOR_YELLOW);
+    /** 汞-196 流体方块 */
+    DeferredBlock<LiquidBlock> HYDRARGYRUM_196 = register("hydrargyrum-196", ECIsotopeFluids.HYDRARGYRUM_196.source, 100.0F, 0.79F, 0.80F, 0.82F, MapColor.METAL);
+    /** 汞-197 流体方块 */
+    DeferredBlock<LiquidBlock> HYDRARGYRUM_197 = register("hydrargyrum-197", ECIsotopeFluids.HYDRARGYRUM_197.source, 100.0F, 0.79F, 0.80F, 0.82F, MapColor.METAL);
+    /** 汞-198 流体方块 */
+    DeferredBlock<LiquidBlock> HYDRARGYRUM_198 = register("hydrargyrum-198", ECIsotopeFluids.HYDRARGYRUM_198.source, 100.0F, 0.79F, 0.80F, 0.82F, MapColor.METAL);
+    /** 液态铅-208 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_LEAD_208 = register("liquid_lead-208", ECIsotopeFluids.LIQUID_LEAD_208.source, 100.0F, 0.60F, 0.63F, 0.66F, MapColor.COLOR_GRAY);
+    /** 液态铋-209 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_BISMUTH_209 = register("liquid_bismuth-209", ECIsotopeFluids.LIQUID_BISMUTH_209.source, 100.0F, 0.76F, 0.74F, 0.78F, MapColor.METAL);
+    /** 液态镭-226 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_RADIUM_226 = register("liquid_radium-226", ECIsotopeFluids.LIQUID_RADIUM_226.source, 100.0F, 0.56F, 0.83F, 0.85F, MapColor.METAL);
+    /** 液态钍-230 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_THORIUM_230 = register("liquid_thorium-230", ECIsotopeFluids.LIQUID_THORIUM_230.source, 100.0F, 0.77F, 0.77F, 0.75F, MapColor.METAL);
+    /** 液态铀-235 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_URANIUM_235 = register("liquid_uranium-235", ECIsotopeFluids.LIQUID_URANIUM_235.source, 100.0F, 0.75F, 0.74F, 0.69F, MapColor.METAL);
+    /** 液态铀-238 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_URANIUM_238 = register("liquid_uranium-238", ECIsotopeFluids.LIQUID_URANIUM_238.source, 100.0F, 0.75F, 0.74F, 0.69F, MapColor.METAL);
+    /** 液态钚-239 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_PLUTONIUM_239 = register("liquid_plutonium-239", ECIsotopeFluids.LIQUID_PLUTONIUM_239.source, 100.0F, 0.74F, 0.72F, 0.67F, MapColor.METAL);
+    /** 液态钚-244 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_PLUTONIUM_244 = register("liquid_plutonium-244", ECIsotopeFluids.LIQUID_PLUTONIUM_244.source, 100.0F, 0.74F, 0.72F, 0.67F, MapColor.METAL);
+    /** 液态镅-243 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_AMERICIUM_243 = register("liquid_americium-243", ECIsotopeFluids.LIQUID_AMERICIUM_243.source, 100.0F, 0.76F, 0.74F, 0.80F, MapColor.METAL);
+    /** 液态锔-244 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_CURIUM_244 = register("liquid_curium-244", ECIsotopeFluids.LIQUID_CURIUM_244.source, 100.0F, 0.77F, 0.72F, 0.83F, MapColor.METAL);
+    /** 液态锔-248 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_CURIUM_248 = register("liquid_curium-248", ECIsotopeFluids.LIQUID_CURIUM_248.source, 100.0F, 0.77F, 0.72F, 0.83F, MapColor.METAL);
+    /** 液态锫-249 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_BERKELIUM_249 = register("liquid_berkelium-249", ECIsotopeFluids.LIQUID_BERKELIUM_249.source, 100.0F, 0.77F, 0.71F, 0.85F, MapColor.METAL);
+    /** 液态锎-249 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_CALIFORNIUM_249 = register("liquid_californium-249", ECIsotopeFluids.LIQUID_CALIFORNIUM_249.source, 100.0F, 0.76F, 0.71F, 0.85F, MapColor.METAL);
+    /** 液态锎-252 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_CALIFORNIUM_252 = register("liquid_californium-252", ECIsotopeFluids.LIQUID_CALIFORNIUM_252.source, 100.0F, 0.75F, 0.69F, 0.88F, MapColor.METAL);
+    /** 液态锿-253 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_EINSTEINIUM_253 = register("liquid_einsteinium-253", ECIsotopeFluids.LIQUID_EINSTEINIUM_253.source, 100.0F, 0.75F, 0.68F, 0.87F, MapColor.METAL);
+    /** 液态锿-254 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_EINSTEINIUM_254 = register("liquid_einsteinium-254", ECIsotopeFluids.LIQUID_EINSTEINIUM_254.source, 100.0F, 0.75F, 0.68F, 0.87F, MapColor.METAL);
+
     /**
      * @param name         方块的注册名称
      * @param fluid        源流体的 Supplier，延迟获取 Source 实例

@@ -2,10 +2,17 @@ package com.chinaex123.elementum_core.data.lang;
 
 import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.init.ECElementBlocks;
+import com.chinaex123.elementum_core.init.ECElementFluids;
 import com.chinaex123.elementum_core.init.ECElementItems;
+import com.chinaex123.elementum_core.init.ECIsotopeGases;
+import com.chinaex123.elementum_core.init.ECIsotopeItems;
 import com.chinaex123.elementum_core.util.ContentRefs;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.LanguageProvider;
+import net.neoforged.neoforge.registries.DeferredItem;
+
+import java.util.HashMap;
+import java.util.Map;
 
 public abstract class ModLangProvider extends LanguageProvider {
 
@@ -83,14 +90,20 @@ public abstract class ModLangProvider extends LanguageProvider {
 
     protected abstract String tabGases();
 
+    protected abstract String tabIsotopes();
+
+    /** 溶液的词尾（中文 "溶液" / 英文 " Solution"） */
+    protected abstract String solutionSuffix();
+
     // ==================== 通用生成逻辑 ====================
     @Override
     protected void addTranslations() {
-        add("itemGroup.elementum_core.rce_material_item_tab", tabMaterial());
-        add("itemGroup.elementum_core.rce_element_item_tab", tabItems());
-        add("itemGroup.elementum_core.rce_element_block_tab", tabBlocks());
-        add("itemGroup.elementum_core.rce_element_fluid_tab", tabFluids());
-        add("itemGroup.elementum_core.rce_element_gas_tab", tabGases());
+        add("itemGroup.elementum_core.material_item", tabMaterial());
+        add("itemGroup.elementum_core.element_item", tabItems());
+        add("itemGroup.elementum_core.element_block", tabBlocks());
+        add("itemGroup.elementum_core.element_fluid", tabFluids());
+        add("itemGroup.elementum_core.element_gas", tabGases());
+        add("itemGroup.elementum_core.isotope", tabIsotopes());
 
         add("item.elementum_core.gas_cylinder", gasCylinder());
 
@@ -168,6 +181,85 @@ public abstract class ModLangProvider extends LanguageProvider {
             add("block.elementum_core.nether_" + id, netherMineral(name));
             add("block.elementum_core.end_" + id, endMineral(name));
         }
+
+        addIsotopeTranslations();
+    }
+
+    /**
+     * 同位素相关的翻译：单质物品、桶、流体类型、流体方块。
+     * 名称统一为「元素名-质量数」，例如 Lithium-7 / 锂-7。
+     */
+    private void addIsotopeTranslations() {
+        Map<String, String> elementNames = new HashMap<>();
+        for (String[] entry : elements()) {
+            elementNames.put(entry[0], entry[1]);
+        }
+        // 汞在元素表里是 mercury，但同位素沿用了历史 id hydrargyrum
+        elementNames.put("hydrargyrum", elementNames.getOrDefault("mercury", "Mercury"));
+
+        // 同位素单质物品
+        for (var item : ECIsotopeItems.ITEMS.getEntries()) {
+            String id = item.getId().getPath();
+            if (id.endsWith("_bucket")) {
+                continue;
+            }
+            add("item.elementum_core." + id, isotopeName(elementNames, id));
+        }
+
+        // 同位素液体：流体类型、流体方块、桶
+        // 同位素流体与元素流体共用同一个注册表，同位素 id 一定带连字符（如 liquid_lithium-7），据此区分
+        for (var fluid : ECElementFluids.FLUIDS.getEntries()) {
+            String id = fluid.getId().getPath();
+            if (id.startsWith("flowing_") || !id.contains("-")) {
+                continue;
+            }
+            String name = isotopeName(elementNames, isotopeBaseId(id));
+            String label;
+            if (id.endsWith("_solution")) {
+                label = name + solutionSuffix();
+            } else if (id.startsWith("liquid_")) {
+                label = liquidFluidPrefix() + name;
+            } else {
+                label = name;
+            }
+            add("fluid_type.elementum_core." + id, label);
+            add("block.elementum_core." + id, fluidBlock(label));
+            add("item.elementum_core." + id + "_bucket", bucket(label));
+        }
+
+        // 同位素气体：流体类型、桶
+        for (var gas : ECIsotopeGases.GASID.getEntries()) {
+            String id = gas.getId().getPath();
+            String name = isotopeName(elementNames, isotopeBaseId(id));
+            add("fluid_type.elementum_core." + id, name);
+            add("item.elementum_core." + id + "_bucket", gasBucket(name));
+        }
+    }
+
+    /** 从流体 id 里取出同位素 id：去掉 liquid_ 前缀与 _gas / _solution 后缀。 */
+    private static String isotopeBaseId(String id) {
+        String base = id;
+        if (base.startsWith("liquid_")) {
+            base = base.substring("liquid_".length());
+        }
+        if (base.endsWith("_solution")) {
+            base = base.substring(0, base.length() - "_solution".length());
+        }
+        if (base.endsWith("_gas")) {
+            base = base.substring(0, base.length() - "_gas".length());
+        }
+        return base;
+    }
+
+    /** 把 isotope id（如 lithium-7）转成显示名（Lithium-7 / 锂-7）。 */
+    private static String isotopeName(Map<String, String> elementNames, String isotopeId) {
+        int dash = isotopeId.lastIndexOf('-');
+        if (dash <= 0) {
+            return elementNames.getOrDefault(isotopeId, isotopeId);
+        }
+        String element = isotopeId.substring(0, dash);
+        String mass = isotopeId.substring(dash + 1);
+        return elementNames.getOrDefault(element, element) + "-" + mass;
     }
 
     private static boolean isGas(String id) {

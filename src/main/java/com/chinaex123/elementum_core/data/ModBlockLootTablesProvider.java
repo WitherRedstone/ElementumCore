@@ -54,13 +54,14 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
                     this.add(oreBlock.END_ORE.get(), block -> customDrops_Fortune(oreBlock.END_ORE.get(), oreItems.RAW.get(), 2.0F, 2.0F));
                 }
             }
+        }
 
-            for (ECMaterialBlocks.SpecialOreBlocks specialOre : ECMaterialBlocks.SpecialOreBlocks.ALL_SPECIAL_ORE_BLOCKS) {
-                this.dropSelf(specialOre.ORE.get());
-                this.dropSelf(specialOre.DEEPSLATE_ORE.get());
-                this.dropSelf(specialOre.NETHER_ORE.get());
-                this.dropSelf(specialOre.END_ORE.get());
-            }
+        // 特殊矿物方块（锂云母、磷灰石等）：直接掉落自身
+        for (ECMaterialBlocks.SpecialOreBlocks specialOre : ECMaterialBlocks.SpecialOreBlocks.ALL_SPECIAL_ORE_BLOCKS) {
+            this.dropSelf(specialOre.ORE.get());
+            this.dropSelf(specialOre.DEEPSLATE_ORE.get());
+            this.dropSelf(specialOre.NETHER_ORE.get());
+            this.dropSelf(specialOre.END_ORE.get());
         }
     }
 
@@ -85,6 +86,9 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
 
     @Override
     protected @NotNull Iterable<Block> getKnownBlocks() {
-        return ECElementBlocks.BLOCKS.getEntries().stream().map(Holder::value)::iterator;
+        return java.util.stream.Stream.concat(
+                        ECElementBlocks.BLOCKS.getEntries().stream(),
+                        ECMaterialBlocks.BLOCKS.getEntries().stream())
+                .map(Holder::value)::iterator;
     }
 }

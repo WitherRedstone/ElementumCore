@@ -1,9 +1,7 @@
 package com.chinaex123.elementum_core.client;
 
 import com.chinaex123.elementum_core.ElementumCore;
-import com.chinaex123.elementum_core.init.ECElementFluids;
-import com.chinaex123.elementum_core.init.ECElementGases;
-import com.chinaex123.elementum_core.init.ECElementItems;
+import com.chinaex123.elementum_core.init.*;
 import com.chinaex123.elementum_core.item.GasBucketItem;
 import net.minecraft.client.color.item.ItemColor;
 import net.minecraft.world.item.BucketItem;
@@ -20,7 +18,10 @@ public class ECClient {
 
     public ECClient(IEventBus modEventBus) {
         modEventBus.addListener(RegisterClientExtensionsEvent.class, ECElementFluids::onRegisterFluidType);
+        modEventBus.addListener(RegisterClientExtensionsEvent.class, ECIsotopeFluids::onRegisterFluidType);
+
         modEventBus.addListener(RegisterClientExtensionsEvent.class, ECElementGases::onRegisterGasType);
+        modEventBus.addListener(RegisterClientExtensionsEvent.class, ECIsotopeGases::onRegisterGasType);
 
         modEventBus.addListener(RegisterColorHandlersEvent.Item.class, ECClient::registerItemColors);
     }

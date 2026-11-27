@@ -70,7 +70,7 @@ public class ECElementItems {
     public static final OreItems CHROMIUM = new OreItems("chromium", Rarity.EPIC);
     /** 锰 */
     public static final OreItems MANGANESE = new OreItems("manganese", Rarity.EPIC);
-    /** 铁（锭/粒/粗铁沿用原版，不再重复注册） */
+    /** 铁 */
     public static final OreItems IRON = new OreItems("iron", Rarity.EPIC, Items.IRON_INGOT, Items.IRON_NUGGET, Items.RAW_IRON);
     /** 钴 */
     public static final OreItems COBALT = new OreItems("cobalt", Rarity.EPIC);
@@ -106,7 +106,7 @@ public class ECElementItems {
     public static final OreItems MOLYBDENUM = new OreItems("molybdenum", Rarity.EPIC);
     /** 锝 */
     public static final OreItems TECHNETIUM = new OreItems("technetium", Rarity.EPIC);
-    /** � */
+    /** 钌 */
     public static final OreItems RUTHENIUM = new OreItems("ruthenium", Rarity.EPIC);
     /** 铑 */
     public static final OreItems RHODIUM = new OreItems("rhodium", Rarity.EPIC);
@@ -176,7 +176,7 @@ public class ECElementItems {
     public static final OreItems IRIDIUM = new OreItems("iridium", Rarity.EPIC);
     /** 铂 */
     public static final OreItems PLATINUM = new OreItems("platinum", Rarity.EPIC);
-    /** 金（锭/粒/粗金沿用原版，不再重复注册） */
+    /** 金 */
     public static final OreItems GOLD = new OreItems("gold", Rarity.EPIC, Items.GOLD_INGOT, Items.GOLD_NUGGET, Items.RAW_GOLD);
     /** 汞 */
     public static final OreItems MERCURY = new OreItems("mercury", Rarity.EPIC);
@@ -859,5 +859,6 @@ public class ECElementItems {
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
         ECMaterialItems.ITEMS.register(eventBus);
+        ECIsotopeItems.ITEMS.register(eventBus);
     }
 }

@@ -58,6 +58,8 @@ public class ModEnUsLangProvider extends ModLangProvider {
     @Override protected String tabBlocks()  { return "Elementum Core: Element Blocks"; }
     @Override protected String tabFluids()  { return "Elementum Core: Element Fluids"; }
     @Override protected String tabGases()   { return "Elementum Core: Element Gases"; }
+    @Override protected String tabIsotopes()   { return "Elementum Core: Isotopes"; }
+    @Override protected String solutionSuffix() { return " Solution"; }
 
     // ==================== 数据 ====================
     private static final String[][] ELEMENTS = {

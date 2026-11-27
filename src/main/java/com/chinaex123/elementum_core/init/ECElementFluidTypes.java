@@ -12,6 +12,7 @@ import static com.chinaex123.elementum_core.util.FluidTypesUtil.registerFluid;
 public interface ECElementFluidTypes {
     DeferredRegister<FluidType> FLUID_TYPES = DeferredRegister.create(NeoForgeRegistries.FLUID_TYPES, ElementumCore.MODID);
 
+    // ==================== 120个元素 ====================
     /** 氢气 */
     DeferredHolder<FluidType, FluidType> LIQUID_HYDROGEN_TYPE = registerFluid("liquid_hydrogen", 0, 0, 71, 14, 13, 0.05, false, false, false, false, true, false, false);
     /** 氦气 */
@@ -252,5 +253,62 @@ public interface ECElementFluidTypes {
     DeferredHolder<FluidType, FluidType> LIQUID_LONGIUM_TYPE = registerFluid("liquid_longium", 0, 0, 11000, 1200, 3000, 0.014, false, false, false, false, true, false, false);
     /** 镾 */
     DeferredHolder<FluidType, FluidType> LIQUID_MYSTERIUM_TYPE = registerFluid("liquid_mysterium", 0, 0, 12500, 1500, 3500, 0.014, false, false, false, false, true, false, false);
+
+
+    // ==================== 同位素 ====================
+    /** 液态锂-7 */
+    DeferredHolder<FluidType, FluidType> LIQUID_LITHIUM_7_TYPE = registerFluid("liquid_lithium-7", 0, 0, 534, 454, 600, 0.014, false, false, false, false, true, false, false);
+    /** 溴-79 */
+    DeferredHolder<FluidType, FluidType> BROMINE_79_TYPE = registerFluid("bromine-79", 0, 0, 3103, 293, 944, 0.014, false, false, false, false, true, false, false);
+    /** 液态锶-88 */
+    DeferredHolder<FluidType, FluidType> LIQUID_STRONTIUM_88_TYPE = registerFluid("liquid_strontium-88", 0, 0, 2640, 1050, 1100, 0.014, false, false, false, false, true, false, false);
+    /** 液态钼-98 */
+    DeferredHolder<FluidType, FluidType> LIQUID_MOLYBDENUM_98_TYPE = registerFluid("liquid_molybdenum-98", 0, 0, 10280, 2896, 3500, 0.014, false, false, false, false, true, false, false);
+    /** 液态钼-99 */
+    DeferredHolder<FluidType, FluidType> LIQUID_MOLYBDENUM_99_TYPE = registerFluid("liquid_molybdenum-99", 0, 0, 10280, 2896, 3500, 0.014, false, false, false, false, true, false, false);
+    /** 液态碲-129 */
+    DeferredHolder<FluidType, FluidType> LIQUID_TELLURIUM_129_TYPE = registerFluid("liquid_tellurium-129", 0, 0, 6240, 723, 1900, 0.014, false, false, false, false, true, false, false);
+    /** 铯-137 溶液 */
+    DeferredHolder<FluidType, FluidType> CESIUM_137_SOLUTION_TYPE = registerFluid("cesium-137_solution", 0, 0, 1200, 293, 1000, 0.014, false, false, false, false, true, false, false);
+    /** 液态金-197 */
+    DeferredHolder<FluidType, FluidType> LIQUID_GOLD_197_TYPE = registerFluid("liquid_gold-197", 0, 0, 19320, 1337, 5200, 0.014, false, false, false, false, true, false, false);
+    /** 汞-196 */
+    DeferredHolder<FluidType, FluidType> HYDRARGYRUM_196_TYPE = registerFluid("hydrargyrum-196", 0, 0, 13534, 293, 1526, 0.014, false, false, false, false, true, false, false);
+    /** 汞-197 */
+    DeferredHolder<FluidType, FluidType> HYDRARGYRUM_197_TYPE = registerFluid("hydrargyrum-197", 0, 0, 13534, 293, 1526, 0.014, false, false, false, false, true, false, false);
+    /** 汞-198 */
+    DeferredHolder<FluidType, FluidType> HYDRARGYRUM_198_TYPE = registerFluid("hydrargyrum-198", 0, 0, 13534, 293, 1526, 0.014, false, false, false, false, true, false, false);
+    /** 液态铅-208 */
+    DeferredHolder<FluidType, FluidType> LIQUID_LEAD_208_TYPE = registerFluid("liquid_lead-208", 0, 0, 11340, 601, 2600, 0.014, false, false, false, false, true, false, false);
+    /** 液态铋-209 */
+    DeferredHolder<FluidType, FluidType> LIQUID_BISMUTH_209_TYPE = registerFluid("liquid_bismuth-209", 0, 0, 9780, 545, 1600, 0.014, false, false, false, false, true, false, false);
+    /** 液态镭-226 */
+    DeferredHolder<FluidType, FluidType> LIQUID_RADIUM_226_TYPE = registerFluid("liquid_radium-226", 0, 0, 5500, 973, 1500, 0.014, false, false, false, false, true, false, false);
+    /** 液态钍-230 */
+    DeferredHolder<FluidType, FluidType> LIQUID_THORIUM_230_TYPE = registerFluid("liquid_thorium-230", 0, 0, 11720, 2023, 6000, 0.014, false, false, false, false, true, false, false);
+    /** 液态铀-235 */
+    DeferredHolder<FluidType, FluidType> LIQUID_URANIUM_235_TYPE = registerFluid("liquid_uranium-235", 0, 0, 19100, 1405, 6500, 0.014, false, false, false, false, true, false, false);
+    /** 液态铀-238 */
+    DeferredHolder<FluidType, FluidType> LIQUID_URANIUM_238_TYPE = registerFluid("liquid_uranium-238", 0, 0, 19100, 1405, 6500, 0.014, false, false, false, false, true, false, false);
+    /** 液态钚-239 */
+    DeferredHolder<FluidType, FluidType> LIQUID_PLUTONIUM_239_TYPE = registerFluid("liquid_plutonium-239", 0, 0, 19840, 913, 5500, 0.014, false, false, false, false, true, false, false);
+    /** 液态钚-244 */
+    DeferredHolder<FluidType, FluidType> LIQUID_PLUTONIUM_244_TYPE = registerFluid("liquid_plutonium-244", 0, 0, 19840, 913, 5500, 0.014, false, false, false, false, true, false, false);
+    /** 液态镅-243 */
+    DeferredHolder<FluidType, FluidType> LIQUID_AMERICIUM_243_TYPE = registerFluid("liquid_americium-243", 0, 0, 13670, 1449, 4500, 0.014, false, false, false, false, true, false, false);
+    /** 液态锔-244 */
+    DeferredHolder<FluidType, FluidType> LIQUID_CURIUM_244_TYPE = registerFluid("liquid_curium-244", 0, 0, 13510, 1618, 5000, 0.014, false, false, false, false, true, false, false);
+    /** 液态锔-248 */
+    DeferredHolder<FluidType, FluidType> LIQUID_CURIUM_248_TYPE = registerFluid("liquid_curium-248", 0, 0, 13510, 1618, 5000, 0.014, false, false, false, false, true, false, false);
+    /** 液态锫-249 */
+    DeferredHolder<FluidType, FluidType> LIQUID_BERKELIUM_249_TYPE = registerFluid("liquid_berkelium-249", 0, 0, 14780, 1259, 4000, 0.014, false, false, false, false, true, false, false);
+    /** 液态锎-249 */
+    DeferredHolder<FluidType, FluidType> LIQUID_CALIFORNIUM_249_TYPE = registerFluid("liquid_californium-249", 0, 0, 15100, 1173, 4000, 0.014, false, false, false, false, true, false, false);
+    /** 液态锎-252 */
+    DeferredHolder<FluidType, FluidType> LIQUID_CALIFORNIUM_252_TYPE = registerFluid("liquid_californium-252", 0, 0, 15100, 1173, 4000, 0.014, false, false, false, false, true, false, false);
+    /** 液态锿-253 */
+    DeferredHolder<FluidType, FluidType> LIQUID_EINSTEINIUM_253_TYPE = registerFluid("liquid_einsteinium-253", 0, 0, 8840, 1133, 3500, 0.014, false, false, false, false, true, false, false);
+    /** 液态锿-254 */
+    DeferredHolder<FluidType, FluidType> LIQUID_EINSTEINIUM_254_TYPE = registerFluid("liquid_einsteinium-254", 0, 0, 8840, 1133, 3500, 0.014, false, false, false, false, true, false, false);
 
 }

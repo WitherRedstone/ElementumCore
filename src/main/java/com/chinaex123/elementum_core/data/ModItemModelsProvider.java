@@ -3,14 +3,17 @@ package com.chinaex123.elementum_core.data;
 import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.init.ECElementBlocks;
 import com.chinaex123.elementum_core.init.ECElementItems;
+import com.chinaex123.elementum_core.init.ECIsotopeItems;
 import com.chinaex123.elementum_core.init.ECMaterialItems;
 import com.chinaex123.elementum_core.util.MaterialName;
 import com.chinaex123.elementum_core.util.ModelProviderUtil;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.client.model.generators.ItemModelBuilder;
 import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 
 public class ModItemModelsProvider extends ItemModelProvider {
@@ -23,6 +26,7 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ECElementItems.OreItems.ALL_ITEMS.forEach(this::basicMaterialItem);
         ECElementBlocks.OreBlocks.ALL_ITEMS.forEach(this::blockItem);
 
+        // ==================== 材料 ====================
         basicItem(ECMaterialItems.GAS_CYLINDER.get());
         gasCylinderItem(ECMaterialItems.HYDROGEN_CYLINDER);
         gasCylinderItem(ECMaterialItems.HELIUM_CYLINDER);
@@ -37,7 +41,159 @@ public class ModItemModelsProvider extends ItemModelProvider {
         gasCylinderItem(ECMaterialItems.RADON_CYLINDER);
         gasCylinderItem(ECMaterialItems.OGANESSON_CYLINDER);
 
-        // 流体桶材质
+        // ==================== 同位素 ====================
+//        basicIsotopeItem(ECIsotopeItems.LITHIUM_6);
+//        basicIsotopeItem(ECIsotopeItems.LITHIUM_7);
+//        basicIsotopeItem(ECIsotopeItems.BERYLLIUM_9);
+//        basicIsotopeItem(ECIsotopeItems.BORON_11);
+//        basicIsotopeItem(ECIsotopeItems.CARBON_12);
+//        basicIsotopeItem(ECIsotopeItems.CARBON_13);
+//        basicIsotopeItem(ECIsotopeItems.CARBON_14);
+//        basicIsotopeItem(ECIsotopeItems.NITROGEN_14);
+//        basicIsotopeItem(ECIsotopeItems.NITROGEN_15);
+//        basicIsotopeItem(ECIsotopeItems.OXYGEN_18);
+//        basicIsotopeItem(ECIsotopeItems.FLUORINE_19);
+//        basicIsotopeItem(ECIsotopeItems.SODIUM_23);
+//        basicIsotopeItem(ECIsotopeItems.MAGNESIUM_24);
+//        basicIsotopeItem(ECIsotopeItems.ALUMINUM_27);
+//        basicIsotopeItem(ECIsotopeItems.SILICON_28);
+//        basicIsotopeItem(ECIsotopeItems.PHOSPHORUS_31);
+//        basicIsotopeItem(ECIsotopeItems.SULFUR_32);
+//        basicIsotopeItem(ECIsotopeItems.CHLORINE_35);
+//        basicIsotopeItem(ECIsotopeItems.POTASSIUM_39);
+//        basicIsotopeItem(ECIsotopeItems.POTASSIUM_40);
+//        basicIsotopeItem(ECIsotopeItems.CALCIUM_40);
+//        basicIsotopeItem(ECIsotopeItems.CALCIUM_48);
+//        basicIsotopeItem(ECIsotopeItems.SCANDIUM_45);
+//        basicIsotopeItem(ECIsotopeItems.TITANIUM_48);
+//        basicIsotopeItem(ECIsotopeItems.TITANIUM_50);
+//        basicIsotopeItem(ECIsotopeItems.VANADIUM_51);
+//        basicIsotopeItem(ECIsotopeItems.CHROMIUM_54);
+//        basicIsotopeItem(ECIsotopeItems.MANGANESE_55);
+//        basicIsotopeItem(ECIsotopeItems.IRON_58);
+//        basicIsotopeItem(ECIsotopeItems.COBALT_59);
+//        basicIsotopeItem(ECIsotopeItems.COBALT_60);
+//        basicIsotopeItem(ECIsotopeItems.NICKEL_64);
+//        basicIsotopeItem(ECIsotopeItems.COPPER_63);
+//        basicIsotopeItem(ECIsotopeItems.ZINC_64);
+//        basicIsotopeItem(ECIsotopeItems.ZINC_70);
+//        basicIsotopeItem(ECIsotopeItems.GALLIUM_69);
+//        basicIsotopeItem(ECIsotopeItems.GERMANIUM_74);
+//        basicIsotopeItem(ECIsotopeItems.ARSENIC_75);
+//        basicIsotopeItem(ECIsotopeItems.SELENIUM_80);
+//        basicIsotopeItem(ECIsotopeItems.RUBIDIUM_85);
+//        basicIsotopeItem(ECIsotopeItems.STRONTIUM_88);
+//        basicIsotopeItem(ECIsotopeItems.YTTRIUM_88);
+//        basicIsotopeItem(ECIsotopeItems.YTTRIUM_89);
+//        basicIsotopeItem(ECIsotopeItems.ZIRCONIUM_90);
+//        basicIsotopeItem(ECIsotopeItems.NIOBIUM_93);
+//        basicIsotopeItem(ECIsotopeItems.MOLYBDENUM_98);
+//        basicIsotopeItem(ECIsotopeItems.MOLYBDENUM_99);
+//        basicIsotopeItem(ECIsotopeItems.TECHNETIUM_98);
+//        basicIsotopeItem(ECIsotopeItems.TECHNETIUM_99);
+//        basicIsotopeItem(ECIsotopeItems.RUTHENIUM_102);
+//        basicIsotopeItem(ECIsotopeItems.RHODIUM_103);
+//        basicIsotopeItem(ECIsotopeItems.PALLADIUM_106);
+//        basicIsotopeItem(ECIsotopeItems.SILVER_107);
+//        basicIsotopeItem(ECIsotopeItems.CADMIUM_114);
+//        basicIsotopeItem(ECIsotopeItems.INDIUM_113);
+//        basicIsotopeItem(ECIsotopeItems.TIN_120);
+//        basicIsotopeItem(ECIsotopeItems.ANTIMONY_121);
+//        basicIsotopeItem(ECIsotopeItems.TELLURIUM_129);
+//        basicIsotopeItem(ECIsotopeItems.TELLURIUM_130);
+//        basicIsotopeItem(ECIsotopeItems.IODINE_127);
+//        basicIsotopeItem(ECIsotopeItems.CESIUM_133);
+//        basicIsotopeItem(ECIsotopeItems.CESIUM_137);
+//        basicIsotopeItem(ECIsotopeItems.BARIUM_133);
+//        basicIsotopeItem(ECIsotopeItems.LANTHANUM_138);
+//        basicIsotopeItem(ECIsotopeItems.LANTHANUM_139);
+//        basicIsotopeItem(ECIsotopeItems.CERIUM_140);
+//        basicIsotopeItem(ECIsotopeItems.PRASEODYMIUM_141);
+//        basicIsotopeItem(ECIsotopeItems.NEODYMIUM_145);
+//        basicIsotopeItem(ECIsotopeItems.PROMETHIUM_145);
+//        basicIsotopeItem(ECIsotopeItems.PROMETHIUM_147);
+//        basicIsotopeItem(ECIsotopeItems.SAMARIUM_145);
+//        basicIsotopeItem(ECIsotopeItems.SAMARIUM_152);
+//        basicIsotopeItem(ECIsotopeItems.EUROPIUM_153);
+//        basicIsotopeItem(ECIsotopeItems.GADOLINIUM_158);
+//        basicIsotopeItem(ECIsotopeItems.TERBIUM_159);
+//        basicIsotopeItem(ECIsotopeItems.DYSPROSIUM_164);
+//        basicIsotopeItem(ECIsotopeItems.HOLMIUM_165);
+//        basicIsotopeItem(ECIsotopeItems.ERBIUM_166);
+//        basicIsotopeItem(ECIsotopeItems.THULIUM_169);
+//        basicIsotopeItem(ECIsotopeItems.YTTERBIUM_174);
+//        basicIsotopeItem(ECIsotopeItems.LUTETIUM_175);
+//        basicIsotopeItem(ECIsotopeItems.HAFNIUM_180);
+//        basicIsotopeItem(ECIsotopeItems.TANTALUM_181);
+//        basicIsotopeItem(ECIsotopeItems.TUNGSTEN_184);
+//        basicIsotopeItem(ECIsotopeItems.RHENIUM_185);
+//        basicIsotopeItem(ECIsotopeItems.OSMIUM_192);
+//        basicIsotopeItem(ECIsotopeItems.IRIDIUM_192);
+//        basicIsotopeItem(ECIsotopeItems.IRIDIUM_193);
+//        basicIsotopeItem(ECIsotopeItems.PLATINUM_195);
+//        basicIsotopeItem(ECIsotopeItems.GOLD_197);
+//        basicIsotopeItem(ECIsotopeItems.THALLIUM_205);
+//        basicIsotopeItem(ECIsotopeItems.LEAD_208);
+//        basicIsotopeItem(ECIsotopeItems.BISMUTH_209);
+//        basicIsotopeItem(ECIsotopeItems.POLONIUM_209);
+//        basicIsotopeItem(ECIsotopeItems.ASTATINE_210);
+//        basicIsotopeItem(ECIsotopeItems.FRANCIUM_223);
+//        basicIsotopeItem(ECIsotopeItems.RADIUM_226);
+//        basicIsotopeItem(ECIsotopeItems.ACTINIUM_227);
+//        basicIsotopeItem(ECIsotopeItems.THORIUM_229);
+//        basicIsotopeItem(ECIsotopeItems.THORIUM_230);
+//        basicIsotopeItem(ECIsotopeItems.THORIUM_232);
+//        basicIsotopeItem(ECIsotopeItems.THORIUM_233);
+//        basicIsotopeItem(ECIsotopeItems.PROTACTINIUM_231);
+//        basicIsotopeItem(ECIsotopeItems.PROTACTINIUM_233);
+//        basicIsotopeItem(ECIsotopeItems.URANIUM_233);
+//        basicIsotopeItem(ECIsotopeItems.URANIUM_234);
+//        basicIsotopeItem(ECIsotopeItems.URANIUM_235);
+//        basicIsotopeItem(ECIsotopeItems.URANIUM_237);
+//        basicIsotopeItem(ECIsotopeItems.URANIUM_238);
+//        basicIsotopeItem(ECIsotopeItems.URANIUM_239);
+//        basicIsotopeItem(ECIsotopeItems.NEPTUNIUM_237);
+//        basicIsotopeItem(ECIsotopeItems.NEPTUNIUM_239);
+//        basicIsotopeItem(ECIsotopeItems.PLUTONIUM_239);
+//        basicIsotopeItem(ECIsotopeItems.PLUTONIUM_242);
+//        basicIsotopeItem(ECIsotopeItems.PLUTONIUM_244);
+//        basicIsotopeItem(ECIsotopeItems.AMERICIUM_243);
+//        basicIsotopeItem(ECIsotopeItems.CURIUM_244);
+//        basicIsotopeItem(ECIsotopeItems.CURIUM_247);
+//        basicIsotopeItem(ECIsotopeItems.CURIUM_248);
+//        basicIsotopeItem(ECIsotopeItems.BERKELIUM_247);
+//        basicIsotopeItem(ECIsotopeItems.BERKELIUM_249);
+//        basicIsotopeItem(ECIsotopeItems.CALIFORNIUM_249);
+//        basicIsotopeItem(ECIsotopeItems.CALIFORNIUM_251);
+//        basicIsotopeItem(ECIsotopeItems.CALIFORNIUM_252);
+//        basicIsotopeItem(ECIsotopeItems.EINSTEINIUM_252);
+//        basicIsotopeItem(ECIsotopeItems.EINSTEINIUM_253);
+//        basicIsotopeItem(ECIsotopeItems.EINSTEINIUM_254);
+//        basicIsotopeItem(ECIsotopeItems.FERMIUM_257);
+//        basicIsotopeItem(ECIsotopeItems.MENDELEVIUM_258);
+//        basicIsotopeItem(ECIsotopeItems.NOBELIUM_259);
+//        basicIsotopeItem(ECIsotopeItems.LAWRENCIUM_266);
+//        basicIsotopeItem(ECIsotopeItems.RUTHERFORDIUM_267);
+//        basicIsotopeItem(ECIsotopeItems.DUBNIUM_268);
+//        basicIsotopeItem(ECIsotopeItems.SEABORGIUM_268);
+//        basicIsotopeItem(ECIsotopeItems.BOHRIUM_270);
+//        basicIsotopeItem(ECIsotopeItems.HASSIUM_270);
+//        basicIsotopeItem(ECIsotopeItems.MEITNERIUM_276);
+//        basicIsotopeItem(ECIsotopeItems.DARMSTADTIUM_281);
+//        basicIsotopeItem(ECIsotopeItems.ROENTGENIUM_282);
+//        basicIsotopeItem(ECIsotopeItems.COPERNICIUM_285);
+//        basicIsotopeItem(ECIsotopeItems.NIHONIUM_286);
+//        basicIsotopeItem(ECIsotopeItems.FLEROVIUM_289);
+//        basicIsotopeItem(ECIsotopeItems.MOSCOVIUM_290);
+//        basicIsotopeItem(ECIsotopeItems.LIVERMORIUM_293);
+//        basicIsotopeItem(ECIsotopeItems.TENNESSINE_294);
+//        basicIsotopeItem(ECIsotopeItems.OGANESSON_294);
+//        basicIsotopeItem(ECIsotopeItems.LONGIUM_299);
+//        basicIsotopeItem(ECIsotopeItems.LONGIUM_302);
+//        basicIsotopeItem(ECIsotopeItems.MYSTERIUM_299);
+
+
+        // ==================== 流体桶材质 ====================
         ModelProviderUtil.bucketFluids(ECElementItems.LIQUID_HYDROGEN_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECElementItems.LIQUID_HELIUM_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECElementItems.LIQUID_LITHIUM_BUCKET, this);
@@ -159,7 +315,37 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ModelProviderUtil.bucketFluids(ECElementItems.LIQUID_LONGIUM_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECElementItems.LIQUID_MYSTERIUM_BUCKET, this);
 
-        // 气体桶材质
+        // ==================== 同位素液体桶 ====================
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_LITHIUM_7_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.BROMINE_79_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.STRONTIUM_88_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_MOLYBDENUM_98_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_MOLYBDENUM_99_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_TELLURIUM_129_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.CESIUM_137_SOLUTION_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_GOLD_197_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.HYDRARGYRUM_196_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.HYDRARGYRUM_197_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.HYDRARGYRUM_198_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_LEAD_208_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_BISMUTH_209_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_RADIUM_226_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_THORIUM_230_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_URANIUM_235_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_URANIUM_238_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_PLUTONIUM_239_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_PLUTONIUM_244_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_AMERICIUM_243_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_CURIUM_244_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_CURIUM_248_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_BERKELIUM_249_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_CALIFORNIUM_249_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_CALIFORNIUM_252_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_EINSTEINIUM_253_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECIsotopeItems.LIQUID_EINSTEINIUM_254_BUCKET, this);
+
+
+        // ==================== 气体桶材质 ====================
         ModelProviderUtil.bucketGas(ECElementItems.HYDROGEN_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECElementItems.HELIUM_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECElementItems.LITHIUM_VAPOR_BUCKET, this);
@@ -280,11 +466,25 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ModelProviderUtil.bucketGas(ECElementItems.OGANESSON_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECElementItems.LONGIUM_VAPOR_BUCKET, this);
         ModelProviderUtil.bucketGas(ECElementItems.MYSTERIUM_VAPOR_BUCKET, this);
+
+        ModelProviderUtil.bucketGas(ECIsotopeItems.HYDROGEN_2_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.HYDROGEN_3_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.HELIUM_4_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.NITROGEN_14_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.NITROGEN_15_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.OXYGEN_18_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.NEON_20_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.ARGON_40_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.TITANIUM_48_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.TITANIUM_50_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.KRYPTON_84_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.XENON_132_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.RADON_222_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.COPERNICIUM_285_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECIsotopeItems.OGANESSON_294_BUCKET, this);
+
     }
 
-    /**
-     * 化学元素材料物品模型（路径：textures/item/元素文件夹）
-     */
     private void basicMaterialItem(DeferredItem<?> item) {
         String itemName = item.getId().getPath();
         String materialName = MaterialName.extractMaterialName(itemName);
@@ -293,10 +493,16 @@ public class ModItemModelsProvider extends ItemModelProvider {
         builder.texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "item/elements/" + materialName + "/" + itemName));
     }
 
-    /**
-     * 气瓶物品模型（路径：textures/item/元素文件夹）
-     */
-    private void gasCylinderItem(DeferredItem<?> item) {
+    private void blockItem(DeferredItem<?> item) {
+        String itemName = item.getId().getPath();
+        String materialName = MaterialName.extractBlockMaterialName(itemName);
+
+        ItemModelBuilder builder = withExistingParent(itemName, ResourceLocation.withDefaultNamespace("block/cube_all"));
+        builder.texture("all", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "block/elements/" + materialName + "/" + itemName));
+    }
+
+
+    private void gasCylinderItem(DeferredHolder<Item, ? extends Item> item) {
         String itemName = item.getId().getPath();
         String materialName = itemName.replace("_cylinder", "");
 
@@ -304,14 +510,9 @@ public class ModItemModelsProvider extends ItemModelProvider {
         builder.texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "item/elements/" + materialName + "/" + itemName));
     }
 
-    /**
-     * 化学元素方块物品模型（路径：textures/block/元素文件夹）
-     */
-    private void blockItem(DeferredItem<?> item) {
+    private void basicIsotopeItem(DeferredItem<?> item) {
         String itemName = item.getId().getPath();
-        String materialName = MaterialName.extractBlockMaterialName(itemName);
-
-        ItemModelBuilder builder = withExistingParent(itemName, ResourceLocation.withDefaultNamespace("block/cube_all"));
-        builder.texture("all", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "block/elements/" + materialName + "/" + itemName));
+        ItemModelBuilder builder = withExistingParent(itemName, ResourceLocation.withDefaultNamespace("item/generated"));
+        builder.texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "item/isotope/" + itemName));
     }
 }

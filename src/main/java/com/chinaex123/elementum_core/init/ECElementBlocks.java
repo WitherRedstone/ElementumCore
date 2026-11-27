@@ -76,7 +76,7 @@ public class ECElementBlocks {
     public static final OreBlocks CHROMIUM = new OreBlocks("chromium", 2.4F, 6.0F, Rarity.EPIC);
     /** 锰 */
     public static final OreBlocks MANGANESE = new OreBlocks("manganese", 2.4F, 6.0F, Rarity.EPIC);
-    /** 铁（铁块/粗铁块/铁矿石/深层铁矿石沿用原版，不再重复注册） */
+    /** 铁 */
     public static final OreBlocks IRON = new OreBlocks("iron", 2.4F, 6.0F, Rarity.EPIC,
             Blocks.IRON_BLOCK, Blocks.RAW_IRON_BLOCK, Blocks.IRON_ORE, Blocks.DEEPSLATE_IRON_ORE, null, null);
     /** 钴 */
@@ -183,7 +183,7 @@ public class ECElementBlocks {
     public static final OreBlocks IRIDIUM = new OreBlocks("iridium", 2.4F, 6.0F, Rarity.EPIC);
     /** 铂 */
     public static final OreBlocks PLATINUM = new OreBlocks("platinum", 2.4F, 6.0F, Rarity.EPIC);
-    /** 金（金块/粗金块/金矿石/深层金矿石/下界金矿石沿用原版，不再重复注册） */
+    /** 金 */
     public static final OreBlocks GOLD = new OreBlocks("gold", 2.4F, 6.0F, Rarity.EPIC,
             Blocks.GOLD_BLOCK, Blocks.RAW_GOLD_BLOCK, Blocks.GOLD_ORE, Blocks.DEEPSLATE_GOLD_ORE, Blocks.NETHER_GOLD_ORE, null);
     /** 汞 */

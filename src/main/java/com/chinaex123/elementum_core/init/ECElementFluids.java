@@ -394,7 +394,7 @@ public interface ECElementFluids {
      * @param tickRate              流体更新刻率
      * @return                      返回持有 type / source / flowing 三个引用的 FluidHolder
      */
-    private static FluidHolder registerFluid(
+    static FluidHolder registerFluid(
             String elementName,
             Supplier<DeferredItem<BucketItem>> bucketSupplier,
             Supplier<DeferredBlock<LiquidBlock>> blockSupplier,
@@ -565,7 +565,7 @@ public interface ECElementFluids {
         registerFluidType(e, ECElementFluidTypes.LIQUID_MYSTERIUM_TYPE, ECColors.MYSTERIUM_FOG);
     }
 
-    private static void registerFluidType(
+    static void registerFluidType(
             RegisterClientExtensionsEvent e,
             DeferredHolder<FluidType, FluidType> type,
             ECColors.Fog fog
@@ -584,6 +584,7 @@ public interface ECElementFluids {
     static void register(IEventBus eventBus) {
         ECElementFluidTypes.FLUID_TYPES.register(eventBus);
         FLUIDS.register(eventBus);
+        ECIsotopeFluids.FLUIDS.register(eventBus);
     }
 
     class FluidHolder {

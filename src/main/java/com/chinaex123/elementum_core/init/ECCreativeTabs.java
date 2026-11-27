@@ -17,7 +17,7 @@ public class ECCreativeTabs {
     public static final Supplier<CreativeModeTab> RCE_MATERIALS_ITEM_TAB =
             CREATIVE_MODE_TAB.register("rce_materials_item_tab", () -> CreativeModeTab.builder()
                     .icon(() -> new ItemStack(ECMaterialItems.GAS_CYLINDER.get()))
-                    .title(Component.translatable("itemGroup.elementum_core.rce_material_item_tab"))
+                    .title(Component.translatable("itemGroup." + ElementumCore.MODID + ".material_item"))
                     .displayItems((parameters, output) -> {
 
                         output.accept(ECMaterialItems.GAS_CYLINDER.get());
@@ -41,9 +41,10 @@ public class ECCreativeTabs {
     public static final Supplier<CreativeModeTab> RCE_ELEMENT_ITEM_TAB =
             CREATIVE_MODE_TAB.register("rce_element_item_tab", () -> CreativeModeTab.builder()
                     .icon(() -> new ItemStack(ECElementItems.NEODYMIUM.INGOT.get()))
-                    .title(Component.translatable("itemGroup.elementum_core.rce_element_item_tab"))
+                    .title(Component.translatable("itemGroup." + ElementumCore.MODID + ".element_item"))
                     .displayItems((parameters, output) -> {
 
+                        // ==================== 120个元素物品 ====================
                         ECElementItems.HYDROGEN.addToCreativeTab(output::accept); // 氢
                         ECElementItems.HELIUM.addToCreativeTab(output::accept); // 氦
                         ECElementItems.LITHIUM.addToCreativeTab(output::accept); // 锂
@@ -172,9 +173,10 @@ public class ECCreativeTabs {
     public static final Supplier<CreativeModeTab> RCE_ELEMENT_BLOCK_TAB =
             CREATIVE_MODE_TAB.register("rce_element_block_tab", () -> CreativeModeTab.builder()
                     .icon(() -> new ItemStack(ECElementBlocks.NEODYMIUM.BLOCK.get()))
-                    .title(Component.translatable("itemGroup.elementum_core.rce_element_block_tab"))
+                    .title(Component.translatable("itemGroup." + ElementumCore.MODID + ".element_block"))
                     .displayItems((parameters, output) -> {
 
+                        // ==================== 120个元素方块 ====================
                         ECElementBlocks.HYDROGEN.addToCreativeTab(output::accept); // 氢
                         ECElementBlocks.HELIUM.addToCreativeTab(output::accept); // 氦
                         ECElementBlocks.LITHIUM.addToCreativeTab(output::accept); // 锂
@@ -296,6 +298,7 @@ public class ECCreativeTabs {
                         ECElementBlocks.LONGIUM.addToCreativeTab(output::accept); // 鑨
                         ECElementBlocks.MYSTERIUM.addToCreativeTab(output::accept); // 镾
 
+                        // ==================== 矿石 ====================
                         ECMaterialBlocks.LEPIDOLITE.addToCreativeTab(output::accept); // 锂云母
                         ECMaterialBlocks.BERYL.addToCreativeTab(output::accept); // 绿柱石
                         ECMaterialBlocks.BORAX.addToCreativeTab(output::accept); // 硼砂
@@ -326,146 +329,147 @@ public class ECCreativeTabs {
                     })
                     .build());
 
-
     // 化学元素核心：元素流体
     public static final Supplier<CreativeModeTab> RCE_ELEMENT_FLUID_TAB =
             CREATIVE_MODE_TAB.register("rce_element_fluid_tab", () -> CreativeModeTab.builder()
                     .icon(() -> new ItemStack(ECElementItems.LIQUID_NEODYMIUM_BUCKET.get()))
-                    .title(Component.translatable("itemGroup.elementum_core.rce_element_fluid_tab"))
+                    .title(Component.translatable("itemGroup." + ElementumCore.MODID + ".element_fluid"))
                     .displayItems((parameters, output) -> {
 
-                        output.accept(ECElementItems.LIQUID_HYDROGEN_BUCKET.get()); // 氢桶
-                        output.accept(ECElementItems.LIQUID_HELIUM_BUCKET.get()); // 氦桶
-                        output.accept(ECElementItems.LIQUID_LITHIUM_BUCKET.get()); // 锂桶
-                        output.accept(ECElementItems.LIQUID_BERYLLIUM_BUCKET.get()); // 铍桶
-                        output.accept(ECElementItems.LIQUID_BORON_BUCKET.get()); // 硼桶
-                        output.accept(ECElementItems.LIQUID_CARBON_BUCKET.get()); // 碳桶
-                        output.accept(ECElementItems.LIQUID_NITROGEN_BUCKET.get()); // 氮桶
-                        output.accept(ECElementItems.LIQUID_OXYGEN_BUCKET.get()); // 氧桶
-                        output.accept(ECElementItems.LIQUID_FLUORINE_BUCKET.get()); // 氟桶
-                        output.accept(ECElementItems.LIQUID_NEON_BUCKET.get()); // 氖桶
-                        output.accept(ECElementItems.LIQUID_SODIUM_BUCKET.get()); // 钠桶
-                        output.accept(ECElementItems.LIQUID_MAGNESIUM_BUCKET.get()); // 镁桶
-                        output.accept(ECElementItems.LIQUID_ALUMINUM_BUCKET.get()); // 铝桶
-                        output.accept(ECElementItems.LIQUID_SILICON_BUCKET.get()); // 硅桶
-                        output.accept(ECElementItems.LIQUID_PHOSPHORUS_BUCKET.get()); // 磷桶
-                        output.accept(ECElementItems.LIQUID_SULFUR_BUCKET.get()); // 硫桶
-                        output.accept(ECElementItems.LIQUID_CHLORINE_BUCKET.get()); // 氯桶
-                        output.accept(ECElementItems.LIQUID_ARGON_BUCKET.get()); // 氩桶
-                        output.accept(ECElementItems.LIQUID_POTASSIUM_BUCKET.get()); // 钾桶
-                        output.accept(ECElementItems.LIQUID_CALCIUM_BUCKET.get()); // 钙桶
-                        output.accept(ECElementItems.LIQUID_SCANDIUM_BUCKET.get()); // 钪桶
-                        output.accept(ECElementItems.LIQUID_TITANIUM_BUCKET.get()); // 钛桶
-                        output.accept(ECElementItems.LIQUID_VANADIUM_BUCKET.get()); // 钒桶
-                        output.accept(ECElementItems.LIQUID_CHROMIUM_BUCKET.get()); // 铬桶
-                        output.accept(ECElementItems.LIQUID_MANGANESE_BUCKET.get()); // 锰桶
-                        output.accept(ECElementItems.LIQUID_IRON_BUCKET.get()); // 铁桶
-                        output.accept(ECElementItems.LIQUID_COBALT_BUCKET.get()); // 钴桶
-                        output.accept(ECElementItems.LIQUID_NICKEL_BUCKET.get()); // 镍桶
-                        output.accept(ECElementItems.LIQUID_COPPER_BUCKET.get()); // 铜桶
-                        output.accept(ECElementItems.LIQUID_ZINC_BUCKET.get()); // 锌桶
-                        output.accept(ECElementItems.LIQUID_GALLIUM_BUCKET.get()); // 镓桶
-                        output.accept(ECElementItems.LIQUID_GERMANIUM_BUCKET.get()); // 锗桶
-                        output.accept(ECElementItems.LIQUID_ARSENIC_BUCKET.get()); // 砷桶
-                        output.accept(ECElementItems.LIQUID_SELENIUM_BUCKET.get()); // 硒桶
-                        output.accept(ECElementItems.BROMINE_BUCKET.get()); // 溴桶
-                        output.accept(ECElementItems.LIQUID_KRYPTON_BUCKET.get()); // 氪桶
-                        output.accept(ECElementItems.LIQUID_RUBIDIUM_BUCKET.get()); // 铷桶
-                        output.accept(ECElementItems.LIQUID_STRONTIUM_BUCKET.get()); // 锶桶
-                        output.accept(ECElementItems.LIQUID_YTTRIUM_BUCKET.get()); // 钇桶
-                        output.accept(ECElementItems.LIQUID_ZIRCONIUM_BUCKET.get()); // 锆桶
-                        output.accept(ECElementItems.LIQUID_NIOBIUM_BUCKET.get()); // 铌桶
-                        output.accept(ECElementItems.LIQUID_MOLYBDENUM_BUCKET.get()); // 钼桶
-                        output.accept(ECElementItems.LIQUID_TECHNETIUM_BUCKET.get()); // 锝桶
-                        output.accept(ECElementItems.LIQUID_RUTHENIUM_BUCKET.get()); // 钌桶
-                        output.accept(ECElementItems.LIQUID_RHODIUM_BUCKET.get()); // 铑桶
-                        output.accept(ECElementItems.LIQUID_PALLADIUM_BUCKET.get()); // 钯桶
-                        output.accept(ECElementItems.LIQUID_SILVER_BUCKET.get()); // 银桶
-                        output.accept(ECElementItems.LIQUID_CADMIUM_BUCKET.get()); // 镉桶
-                        output.accept(ECElementItems.LIQUID_INDIUM_BUCKET.get()); // 铟桶
-                        output.accept(ECElementItems.LIQUID_TIN_BUCKET.get()); // 锡桶
-                        output.accept(ECElementItems.LIQUID_ANTIMONY_BUCKET.get()); // 锑桶
-                        output.accept(ECElementItems.LIQUID_TELLURIUM_BUCKET.get()); // 碲桶
-                        output.accept(ECElementItems.LIQUID_IODINE_BUCKET.get()); // 碘桶
-                        output.accept(ECElementItems.LIQUID_XENON_BUCKET.get()); // 氙桶
-                        output.accept(ECElementItems.LIQUID_CESIUM_BUCKET.get()); // 铯桶
-                        output.accept(ECElementItems.LIQUID_BARIUM_BUCKET.get()); // 钡桶
-                        output.accept(ECElementItems.LIQUID_LANTHANUM_BUCKET.get()); // 镧桶
-                        output.accept(ECElementItems.LIQUID_CERIUM_BUCKET.get()); // 铈桶
-                        output.accept(ECElementItems.LIQUID_PRASEODYMIUM_BUCKET.get()); // 镨桶
-                        output.accept(ECElementItems.LIQUID_NEODYMIUM_BUCKET.get()); // 钕桶
-                        output.accept(ECElementItems.LIQUID_PROMETHIUM_BUCKET.get()); // 钷桶
-                        output.accept(ECElementItems.LIQUID_SAMARIUM_BUCKET.get()); // 钐桶
-                        output.accept(ECElementItems.LIQUID_EUROPIUM_BUCKET.get()); // 铕桶
-                        output.accept(ECElementItems.LIQUID_GADOLINIUM_BUCKET.get()); // 钆桶
-                        output.accept(ECElementItems.LIQUID_TERBIUM_BUCKET.get()); // 铽桶
-                        output.accept(ECElementItems.LIQUID_DYSPROSIUM_BUCKET.get()); // 镝桶
-                        output.accept(ECElementItems.LIQUID_HOLMIUM_BUCKET.get()); // 钬桶
-                        output.accept(ECElementItems.LIQUID_ERBIUM_BUCKET.get()); // 铒桶
-                        output.accept(ECElementItems.LIQUID_THULIUM_BUCKET.get()); // 铥桶
-                        output.accept(ECElementItems.LIQUID_YTTERBIUM_BUCKET.get()); // 镱桶
-                        output.accept(ECElementItems.LIQUID_LUTETIUM_BUCKET.get()); // 镥桶
-                        output.accept(ECElementItems.LIQUID_HAFNIUM_BUCKET.get()); // 铪桶
-                        output.accept(ECElementItems.LIQUID_TANTALUM_BUCKET.get()); // 钽桶
-                        output.accept(ECElementItems.LIQUID_TUNGSTEN_BUCKET.get()); // 钨桶
-                        output.accept(ECElementItems.LIQUID_RHENIUM_BUCKET.get()); // 铼桶
-                        output.accept(ECElementItems.LIQUID_OSMIUM_BUCKET.get()); // 锇桶
-                        output.accept(ECElementItems.LIQUID_IRIDIUM_BUCKET.get()); // 铱桶
-                        output.accept(ECElementItems.LIQUID_PLATINUM_BUCKET.get()); // 铂桶
-                        output.accept(ECElementItems.LIQUID_GOLD_BUCKET.get()); // 金桶
-                        output.accept(ECElementItems.MERCURY_BUCKET.get()); // 汞桶
-                        output.accept(ECElementItems.LIQUID_THALLIUM_BUCKET.get()); // 铊桶
-                        output.accept(ECElementItems.LIQUID_LEAD_BUCKET.get()); // 铅桶
-                        output.accept(ECElementItems.LIQUID_BISMUTH_BUCKET.get()); // 铋桶
-                        output.accept(ECElementItems.LIQUID_POLONIUM_BUCKET.get()); // 钋桶
-                        output.accept(ECElementItems.LIQUID_ASTATINE_BUCKET.get()); // 砹桶
-                        output.accept(ECElementItems.LIQUID_RADON_BUCKET.get()); // 氡桶
-                        output.accept(ECElementItems.LIQUID_FRANCIUM_BUCKET.get()); // 钫桶
-                        output.accept(ECElementItems.LIQUID_RADIUM_BUCKET.get()); // 镭桶
-                        output.accept(ECElementItems.LIQUID_ACTINIUM_BUCKET.get()); // 锕桶
-                        output.accept(ECElementItems.LIQUID_THORIUM_BUCKET.get()); // 钍桶
-                        output.accept(ECElementItems.LIQUID_PROTACTINIUM_BUCKET.get()); // 镤桶
-                        output.accept(ECElementItems.LIQUID_URANIUM_BUCKET.get()); // 铀桶
-                        output.accept(ECElementItems.LIQUID_NEPTUNIUM_BUCKET.get()); // 镎桶
-                        output.accept(ECElementItems.LIQUID_PLUTONIUM_BUCKET.get()); // 钚桶
-                        output.accept(ECElementItems.LIQUID_AMERICIUM_BUCKET.get()); // 镅桶
-                        output.accept(ECElementItems.LIQUID_CURIUM_BUCKET.get()); // 锔桶
-                        output.accept(ECElementItems.LIQUID_BERKELIUM_BUCKET.get()); // 锫桶
-                        output.accept(ECElementItems.LIQUID_CALIFORNIUM_BUCKET.get()); // 锎桶
-                        output.accept(ECElementItems.LIQUID_EINSTEINIUM_BUCKET.get()); // 锿桶
-                        output.accept(ECElementItems.LIQUID_FERMIUM_BUCKET.get()); // 镄桶
-                        output.accept(ECElementItems.LIQUID_MENDELEVIUM_BUCKET.get()); // 钔桶
-                        output.accept(ECElementItems.LIQUID_NOBELIUM_BUCKET.get()); // 锘桶
-                        output.accept(ECElementItems.LIQUID_LAWRENCIUM_BUCKET.get()); // 铹桶
-                        output.accept(ECElementItems.LIQUID_RUTHERFORDIUM_BUCKET.get()); // 𬬻桶
-                        output.accept(ECElementItems.LIQUID_DUBNIUM_BUCKET.get()); // 𬭊桶
-                        output.accept(ECElementItems.LIQUID_SEABORGIUM_BUCKET.get()); // 𬭳桶
-                        output.accept(ECElementItems.LIQUID_BOHRIUM_BUCKET.get()); // 𬭛桶
-                        output.accept(ECElementItems.LIQUID_HASSIUM_BUCKET.get()); // 𬭶桶
-                        output.accept(ECElementItems.LIQUID_MEITNERIUM_BUCKET.get()); // 鿏桶
-                        output.accept(ECElementItems.LIQUID_DARMSTADTIUM_BUCKET.get()); // 𫟼桶
-                        output.accept(ECElementItems.LIQUID_ROENTGENIUM_BUCKET.get()); // 𬬭桶
-                        output.accept(ECElementItems.LIQUID_COPERNICIUM_BUCKET.get()); // 鿔桶
-                        output.accept(ECElementItems.LIQUID_NIHONIUM_BUCKET.get()); // 鿭桶
-                        output.accept(ECElementItems.LIQUID_FLEROVIUM_BUCKET.get()); // 𫓧桶
-                        output.accept(ECElementItems.LIQUID_MOSCOVIUM_BUCKET.get()); // 镆桶
-                        output.accept(ECElementItems.LIQUID_LIVERMORIUM_BUCKET.get()); // 𫟷桶
-                        output.accept(ECElementItems.LIQUID_TENNESSINE_BUCKET.get()); // 鿬桶
-                        output.accept(ECElementItems.LIQUID_OGANESSON_BUCKET.get()); // 鿫桶
-                        output.accept(ECElementItems.LIQUID_LONGIUM_BUCKET.get()); // 鑨桶
-                        output.accept(ECElementItems.LIQUID_MYSTERIUM_BUCKET.get()); // 镾桶
+                        // ==================== 120个元素流体 ====================
+                        output.accept(ECElementItems.LIQUID_HYDROGEN_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_HELIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_LITHIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_BERYLLIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_BORON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_CARBON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_NITROGEN_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_OXYGEN_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_FLUORINE_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_NEON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_SODIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_MAGNESIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ALUMINUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_SILICON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_PHOSPHORUS_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_SULFUR_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_CHLORINE_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ARGON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_POTASSIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_CALCIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_SCANDIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_TITANIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_VANADIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_CHROMIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_MANGANESE_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_IRON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_COBALT_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_NICKEL_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_COPPER_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ZINC_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_GALLIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_GERMANIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ARSENIC_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_SELENIUM_BUCKET.get());
+                        output.accept(ECElementItems.BROMINE_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_KRYPTON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_RUBIDIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_STRONTIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_YTTRIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ZIRCONIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_NIOBIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_MOLYBDENUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_TECHNETIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_RUTHENIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_RHODIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_PALLADIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_SILVER_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_CADMIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_INDIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_TIN_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ANTIMONY_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_TELLURIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_IODINE_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_XENON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_CESIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_BARIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_LANTHANUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_CERIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_PRASEODYMIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_NEODYMIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_PROMETHIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_SAMARIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_EUROPIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_GADOLINIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_TERBIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_DYSPROSIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_HOLMIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ERBIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_THULIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_YTTERBIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_LUTETIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_HAFNIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_TANTALUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_TUNGSTEN_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_RHENIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_OSMIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_IRIDIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_PLATINUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_GOLD_BUCKET.get());
+                        output.accept(ECElementItems.MERCURY_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_THALLIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_LEAD_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_BISMUTH_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_POLONIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ASTATINE_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_RADON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_FRANCIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_RADIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ACTINIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_THORIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_PROTACTINIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_URANIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_NEPTUNIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_PLUTONIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_AMERICIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_CURIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_BERKELIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_CALIFORNIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_EINSTEINIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_FERMIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_MENDELEVIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_NOBELIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_LAWRENCIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_RUTHERFORDIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_DUBNIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_SEABORGIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_BOHRIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_HASSIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_MEITNERIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_DARMSTADTIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_ROENTGENIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_COPERNICIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_NIHONIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_FLEROVIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_MOSCOVIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_LIVERMORIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_TENNESSINE_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_OGANESSON_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_LONGIUM_BUCKET.get());
+                        output.accept(ECElementItems.LIQUID_MYSTERIUM_BUCKET.get());
+
 
                     })
                     .build());
-
 
     // 化学元素核心：元素气体
     public static final Supplier<CreativeModeTab> RCE_ELEMENT_GAS_TAB =
             CREATIVE_MODE_TAB.register("rce_element_gas_tab", () -> CreativeModeTab.builder()
                     .icon(() -> new ItemStack(ECElementItems.HYDROGEN_GAS_BUCKET.get()))
-                    .title(Component.translatable("itemGroup.elementum_core.rce_element_gas_tab"))
+                    .title(Component.translatable("itemGroup." + ElementumCore.MODID + ".element_gas"))
                     .displayItems((parameters, output) -> {
 
+                        // ==================== 120个元素气体 ====================
                         output.accept(ECElementItems.HYDROGEN_GAS_BUCKET.get());
                         output.accept(ECElementItems.HELIUM_GAS_BUCKET.get());
                         output.accept(ECElementItems.LITHIUM_VAPOR_BUCKET.get());
@@ -587,8 +591,202 @@ public class ECCreativeTabs {
                         output.accept(ECElementItems.LONGIUM_VAPOR_BUCKET.get());
                         output.accept(ECElementItems.MYSTERIUM_VAPOR_BUCKET.get());
 
+
+
                     })
                     .build());
+
+    // 化学元素核心：同位素
+    public static final Supplier<CreativeModeTab> RCE_ISOTOPES_TAB =
+            CREATIVE_MODE_TAB.register("rce_isotope_tab", () -> CreativeModeTab.builder()
+                    .icon(() -> new ItemStack(ECIsotopeItems.LITHIUM_6.get()))
+                    .title(Component.translatable("itemGroup." + ElementumCore.MODID + ".isotope"))
+                    .displayItems((parameters, output) -> {
+
+                        output.accept(ECIsotopeItems.LITHIUM_6.get());
+                        output.accept(ECIsotopeItems.LITHIUM_7.get());
+                        output.accept(ECIsotopeItems.BERYLLIUM_9.get());
+                        output.accept(ECIsotopeItems.BORON_11.get());
+                        output.accept(ECIsotopeItems.CARBON_12.get());
+                        output.accept(ECIsotopeItems.CARBON_13.get());
+                        output.accept(ECIsotopeItems.CARBON_14.get());
+                        output.accept(ECIsotopeItems.POTASSIUM_39.get());
+                        output.accept(ECIsotopeItems.POTASSIUM_40.get());
+                        output.accept(ECIsotopeItems.CALCIUM_40.get());
+                        output.accept(ECIsotopeItems.CALCIUM_48.get());
+                        output.accept(ECIsotopeItems.TITANIUM_48.get());
+                        output.accept(ECIsotopeItems.TITANIUM_50.get());
+                        output.accept(ECIsotopeItems.VANADIUM_51.get());
+                        output.accept(ECIsotopeItems.CHROMIUM_54.get());
+                        output.accept(ECIsotopeItems.MANGANESE_55.get());
+                        output.accept(ECIsotopeItems.IRON_58.get());
+                        output.accept(ECIsotopeItems.COBALT_59.get());
+                        output.accept(ECIsotopeItems.COBALT_60.get());
+                        output.accept(ECIsotopeItems.NICKEL_64.get());
+                        output.accept(ECIsotopeItems.ZINC_64.get());
+                        output.accept(ECIsotopeItems.ZINC_70.get());
+                        output.accept(ECIsotopeItems.GALLIUM_69.get());
+                        output.accept(ECIsotopeItems.GERMANIUM_74.get());
+                        output.accept(ECIsotopeItems.ARSENIC_75.get());
+                        output.accept(ECIsotopeItems.SELENIUM_80.get());
+                        output.accept(ECIsotopeItems.RUBIDIUM_85.get());
+                        output.accept(ECIsotopeItems.STRONTIUM_88.get());
+                        output.accept(ECIsotopeItems.YTTRIUM_88.get());
+                        output.accept(ECIsotopeItems.YTTRIUM_89.get());
+                        output.accept(ECIsotopeItems.ZIRCONIUM_90.get());
+                        output.accept(ECIsotopeItems.NIOBIUM_93.get());
+                        output.accept(ECIsotopeItems.MOLYBDENUM_98.get());
+                        output.accept(ECIsotopeItems.MOLYBDENUM_99.get());
+                        output.accept(ECIsotopeItems.TECHNETIUM_98.get());
+                        output.accept(ECIsotopeItems.TECHNETIUM_99.get());
+                        output.accept(ECIsotopeItems.RUTHENIUM_102.get());
+                        output.accept(ECIsotopeItems.RHODIUM_103.get());
+                        output.accept(ECIsotopeItems.PALLADIUM_106.get());
+                        output.accept(ECIsotopeItems.SILVER_107.get());
+                        output.accept(ECIsotopeItems.CADMIUM_114.get());
+                        output.accept(ECIsotopeItems.INDIUM_113.get());
+                        output.accept(ECIsotopeItems.TIN_120.get());
+                        output.accept(ECIsotopeItems.ANTIMONY_121.get());
+                        output.accept(ECIsotopeItems.TELLURIUM_129.get());
+                        output.accept(ECIsotopeItems.TELLURIUM_130.get());
+                        output.accept(ECIsotopeItems.IODINE_127.get());
+                        output.accept(ECIsotopeItems.CESIUM_133.get());
+                        output.accept(ECIsotopeItems.CESIUM_137.get());
+                        output.accept(ECIsotopeItems.BARIUM_133.get());
+                        output.accept(ECIsotopeItems.LANTHANUM_138.get());
+                        output.accept(ECIsotopeItems.LANTHANUM_139.get());
+                        output.accept(ECIsotopeItems.CERIUM_140.get());
+                        output.accept(ECIsotopeItems.PRASEODYMIUM_141.get());
+                        output.accept(ECIsotopeItems.NEODYMIUM_145.get());
+                        output.accept(ECIsotopeItems.PROMETHIUM_145.get());
+                        output.accept(ECIsotopeItems.PROMETHIUM_147.get());
+                        output.accept(ECIsotopeItems.SAMARIUM_145.get());
+                        output.accept(ECIsotopeItems.SAMARIUM_152.get());
+                        output.accept(ECIsotopeItems.EUROPIUM_153.get());
+                        output.accept(ECIsotopeItems.GADOLINIUM_158.get());
+                        output.accept(ECIsotopeItems.TERBIUM_159.get());
+                        output.accept(ECIsotopeItems.DYSPROSIUM_164.get());
+                        output.accept(ECIsotopeItems.HOLMIUM_165.get());
+                        output.accept(ECIsotopeItems.ERBIUM_166.get());
+                        output.accept(ECIsotopeItems.THULIUM_169.get());
+                        output.accept(ECIsotopeItems.YTTERBIUM_174.get());
+                        output.accept(ECIsotopeItems.LUTETIUM_175.get());
+                        output.accept(ECIsotopeItems.HAFNIUM_180.get());
+                        output.accept(ECIsotopeItems.TANTALUM_181.get());
+                        output.accept(ECIsotopeItems.TUNGSTEN_184.get());
+                        output.accept(ECIsotopeItems.RHENIUM_185.get());
+                        output.accept(ECIsotopeItems.OSMIUM_192.get());
+                        output.accept(ECIsotopeItems.IRIDIUM_192.get());
+                        output.accept(ECIsotopeItems.IRIDIUM_193.get());
+                        output.accept(ECIsotopeItems.PLATINUM_195.get());
+                        output.accept(ECIsotopeItems.GOLD_197.get());
+                        output.accept(ECIsotopeItems.THALLIUM_205.get());
+                        output.accept(ECIsotopeItems.LEAD_208.get());
+                        output.accept(ECIsotopeItems.BISMUTH_209.get());
+                        output.accept(ECIsotopeItems.POLONIUM_209.get());
+                        output.accept(ECIsotopeItems.ASTATINE_210.get());
+                        output.accept(ECIsotopeItems.FRANCIUM_223.get());
+                        output.accept(ECIsotopeItems.RADIUM_226.get());
+                        output.accept(ECIsotopeItems.ACTINIUM_227.get());
+                        output.accept(ECIsotopeItems.THORIUM_229.get());
+                        output.accept(ECIsotopeItems.THORIUM_230.get());
+                        output.accept(ECIsotopeItems.THORIUM_232.get());
+                        output.accept(ECIsotopeItems.THORIUM_233.get());
+                        output.accept(ECIsotopeItems.PROTACTINIUM_231.get());
+                        output.accept(ECIsotopeItems.PROTACTINIUM_233.get());
+                        output.accept(ECIsotopeItems.URANIUM_233.get());
+                        output.accept(ECIsotopeItems.URANIUM_234.get());
+                        output.accept(ECIsotopeItems.URANIUM_235.get());
+                        output.accept(ECIsotopeItems.URANIUM_237.get());
+                        output.accept(ECIsotopeItems.URANIUM_238.get());
+                        output.accept(ECIsotopeItems.URANIUM_239.get());
+                        output.accept(ECIsotopeItems.NEPTUNIUM_237.get());
+                        output.accept(ECIsotopeItems.NEPTUNIUM_239.get());
+                        output.accept(ECIsotopeItems.PLUTONIUM_239.get());
+                        output.accept(ECIsotopeItems.PLUTONIUM_242.get());
+                        output.accept(ECIsotopeItems.PLUTONIUM_244.get());
+                        output.accept(ECIsotopeItems.AMERICIUM_243.get());
+                        output.accept(ECIsotopeItems.CURIUM_244.get());
+                        output.accept(ECIsotopeItems.CURIUM_247.get());
+                        output.accept(ECIsotopeItems.CURIUM_248.get());
+                        output.accept(ECIsotopeItems.BERKELIUM_247.get());
+                        output.accept(ECIsotopeItems.BERKELIUM_249.get());
+                        output.accept(ECIsotopeItems.CALIFORNIUM_249.get());
+                        output.accept(ECIsotopeItems.CALIFORNIUM_251.get());
+                        output.accept(ECIsotopeItems.CALIFORNIUM_252.get());
+                        output.accept(ECIsotopeItems.EINSTEINIUM_252.get());
+                        output.accept(ECIsotopeItems.EINSTEINIUM_253.get());
+                        output.accept(ECIsotopeItems.EINSTEINIUM_254.get());
+                        output.accept(ECIsotopeItems.FERMIUM_257.get());
+                        output.accept(ECIsotopeItems.MENDELEVIUM_258.get());
+                        output.accept(ECIsotopeItems.NOBELIUM_259.get());
+                        output.accept(ECIsotopeItems.LAWRENCIUM_266.get());
+                        output.accept(ECIsotopeItems.RUTHERFORDIUM_267.get());
+                        output.accept(ECIsotopeItems.DUBNIUM_268.get());
+                        output.accept(ECIsotopeItems.SEABORGIUM_268.get());
+                        output.accept(ECIsotopeItems.BOHRIUM_270.get());
+                        output.accept(ECIsotopeItems.HASSIUM_270.get());
+                        output.accept(ECIsotopeItems.MEITNERIUM_276.get());
+                        output.accept(ECIsotopeItems.DARMSTADTIUM_281.get());
+                        output.accept(ECIsotopeItems.ROENTGENIUM_282.get());
+                        output.accept(ECIsotopeItems.NIHONIUM_286.get());
+                        output.accept(ECIsotopeItems.FLEROVIUM_289.get());
+                        output.accept(ECIsotopeItems.MOSCOVIUM_290.get());
+                        output.accept(ECIsotopeItems.LIVERMORIUM_293.get());
+                        output.accept(ECIsotopeItems.TENNESSINE_294.get());
+                        output.accept(ECIsotopeItems.LONGIUM_299.get());
+                        output.accept(ECIsotopeItems.LONGIUM_302.get());
+                        output.accept(ECIsotopeItems.MYSTERIUM_299.get());
+
+                        // ==================== 同位素气体桶 ====================
+                        output.accept(ECIsotopeItems.HYDROGEN_2_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.HYDROGEN_3_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.HELIUM_4_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.NITROGEN_14_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.NITROGEN_15_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.OXYGEN_18_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.NEON_20_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.ARGON_40_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.TITANIUM_48_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.TITANIUM_50_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.KRYPTON_84_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.XENON_132_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.RADON_222_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.COPERNICIUM_285_GAS_BUCKET.get());
+                        output.accept(ECIsotopeItems.OGANESSON_294_BUCKET.get());
+
+                        // ==================== 同位素液体桶 ====================
+                        output.accept(ECIsotopeItems.LIQUID_LITHIUM_7_BUCKET.get());
+                        output.accept(ECIsotopeItems.BROMINE_79_BUCKET.get());
+                        output.accept(ECIsotopeItems.STRONTIUM_88_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_MOLYBDENUM_98_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_MOLYBDENUM_99_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_TELLURIUM_129_BUCKET.get());
+                        output.accept(ECIsotopeItems.CESIUM_137_SOLUTION_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_GOLD_197_BUCKET.get());
+                        output.accept(ECIsotopeItems.HYDRARGYRUM_196_BUCKET.get());
+                        output.accept(ECIsotopeItems.HYDRARGYRUM_197_BUCKET.get());
+                        output.accept(ECIsotopeItems.HYDRARGYRUM_198_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_LEAD_208_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_BISMUTH_209_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_RADIUM_226_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_THORIUM_230_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_URANIUM_235_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_URANIUM_238_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_PLUTONIUM_239_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_PLUTONIUM_244_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_AMERICIUM_243_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_CURIUM_244_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_CURIUM_248_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_BERKELIUM_249_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_CALIFORNIUM_249_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_CALIFORNIUM_252_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_EINSTEINIUM_253_BUCKET.get());
+                        output.accept(ECIsotopeItems.LIQUID_EINSTEINIUM_254_BUCKET.get());
+
+                    })
+                    .build());
+
 
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TAB.register(eventBus);
