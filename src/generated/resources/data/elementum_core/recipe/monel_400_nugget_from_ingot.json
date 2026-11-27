@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:ingots/monel_400"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "elementum_core:monel_400_nugget"
+  }
+}
