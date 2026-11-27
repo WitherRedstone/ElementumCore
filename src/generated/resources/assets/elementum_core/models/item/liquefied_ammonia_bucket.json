@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket",
+  "flip_gas": false,
+  "fluid": "elementum_core:liquefied_ammonia",
+  "loader": "neoforge:fluid_container"
+}

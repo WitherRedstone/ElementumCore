@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket",
+  "flip_gas": false,
+  "fluid": "elementum_core:europium-rich_organic_phase",
+  "loader": "neoforge:fluid_container"
+}

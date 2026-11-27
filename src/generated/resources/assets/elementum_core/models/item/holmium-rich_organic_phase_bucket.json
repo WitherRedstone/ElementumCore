@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket",
+  "flip_gas": false,
+  "fluid": "elementum_core:holmium-rich_organic_phase",
+  "loader": "neoforge:fluid_container"
+}

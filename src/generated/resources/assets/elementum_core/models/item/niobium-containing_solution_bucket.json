@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket",
+  "flip_gas": false,
+  "fluid": "elementum_core:niobium-containing_solution",
+  "loader": "neoforge:fluid_container"
+}

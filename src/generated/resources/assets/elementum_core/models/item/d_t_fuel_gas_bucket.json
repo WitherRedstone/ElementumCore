@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket_drip",
+  "flip_gas": true,
+  "fluid": "elementum_core:d-t_fuel",
+  "loader": "neoforge:fluid_container"
+}

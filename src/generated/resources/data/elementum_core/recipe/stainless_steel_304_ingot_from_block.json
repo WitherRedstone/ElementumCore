@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/stainless_steel_304"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "elementum_core:stainless_steel_304_ingot"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket",
+  "flip_gas": false,
+  "fluid": "elementum_core:high-level_liquid_waste",
+  "loader": "neoforge:fluid_container"
+}
