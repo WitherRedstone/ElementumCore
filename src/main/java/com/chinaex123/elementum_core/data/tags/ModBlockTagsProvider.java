@@ -1,6 +1,7 @@
 package com.chinaex123.elementum_core.data.tags;
 
 import com.chinaex123.elementum_core.ElementumCore;
+import com.chinaex123.elementum_core.init.ECAlloys;
 import com.chinaex123.elementum_core.init.ECElementBlocks;
 import com.chinaex123.elementum_core.init.ECMaterialBlocks;
 import com.chinaex123.elementum_core.init.tags.ECBlockTags;
@@ -117,6 +118,15 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
             this.tag(ECBlockTags.deepslateOreTag()).add(specialOre.DEEPSLATE_ORE.get());
             this.tag(ECBlockTags.netherOreTag()).add(specialOre.NETHER_ORE.get());
             this.tag(ECBlockTags.endOreTag()).add(specialOre.END_ORE.get());
+        }
+
+        // ==================== 合金块 ====================
+        for (ECAlloys.Alloy alloy : ECAlloys.ALL) {
+            pickaxeTag.add(alloy.BLOCK.get());
+            ironToolTag.add(alloy.BLOCK.get());
+            beaconBaseTag.add(alloy.BLOCK.get());
+            storageBlockTag.add(alloy.BLOCK.get());
+            this.tag(ECBlockTags.storageBlockTag(alloy.name)).add(alloy.BLOCK.get());
         }
     }
 }

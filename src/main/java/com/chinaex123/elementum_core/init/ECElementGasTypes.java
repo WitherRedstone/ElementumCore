@@ -2,7 +2,9 @@ package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
 import net.neoforged.neoforge.fluids.FluidType;
-import net.neoforged.neoforge.registries.*;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.NeoForgeRegistries;
 
 import static com.chinaex123.elementum_core.util.FluidTypesUtil.registerGas;
 
@@ -284,5 +286,52 @@ public interface ECElementGasTypes {
     DeferredHolder<FluidType, FluidType> COPERNICIUM_285_GAS_TYPE = registerGas("copernicium-285_gas", 0, 0, -12715, 340, 22, 0.014, false, false, false, false, false, false, false);
     /** 鿫-294 */
     DeferredHolder<FluidType, FluidType> OGANESSON_294_TYPE = registerGas("oganesson-294_gas", 0, 0, -13117, 450, 29, 0.014, false, false, false, false, false, false, false);
+
+
+    // ==================== 化合物 ====================
+    /** 氯化氢 */
+    DeferredHolder<FluidType, FluidType> HYDROGEN_CHLORIDE_GAS_TYPE = registerGas("hydrogen_chloride_gas", 0, 0, -1639, 293, 15, 0.014, false, false, false, false, false, false, false);
+    /** 甲烷 */
+    DeferredHolder<FluidType, FluidType> METHANE_GAS_TYPE = registerGas("methane_gas", 0, 0, -717, 293, 11, 0.014, false, false, false, false, false, false, false);
+    /** 乙烷 */
+    DeferredHolder<FluidType, FluidType> ETHANE_GAS_TYPE = registerGas("ethane_gas", 0, 0, -1356, 293, 9, 0.014, false, false, false, false, false, false, false);
+    /** 乙烯 */
+    DeferredHolder<FluidType, FluidType> ETHYLENE_GAS_TYPE = registerGas("ethylene_gas", 0, 0, -1260, 293, 10, 0.014, false, false, false, false, false, false, false);
+    /** 丙烷 */
+    DeferredHolder<FluidType, FluidType> PROPANE_GAS_TYPE = registerGas("propane_gas", 0, 0, -2009, 293, 8, 0.014, false, false, false, false, false, false, false);
+    /** 正丁烷 */
+    DeferredHolder<FluidType, FluidType> N_BUTANE_GAS_TYPE = registerGas("n_butane_gas", 0, 0, -2589, 293, 7, 0.014, false, false, false, false, false, false, false);
+    /** 一氧化碳 */
+    DeferredHolder<FluidType, FluidType> CARBON_MONOXIDE_GAS_TYPE = registerGas("carbon_monoxide_gas", 0, 0, -1250, 293, 18, 0.014, false, false, false, false, false, false, false);
+    /** 二氧化碳 */
+    DeferredHolder<FluidType, FluidType> CARBON_DIOXIDE_GAS_TYPE = registerGas("carbon_dioxide_gas", 0, 0, -1977, 293, 15, 0.014, false, false, false, false, false, true, false);
+    /** 一氧化氮 */
+    DeferredHolder<FluidType, FluidType> NITROGEN_MONOXIDE_GAS_TYPE = registerGas("nitrogen_monoxide_gas", 0, 0, -1340, 293, 19, 0.014, false, false, false, false, false, false, false);
+    /** 二氧化氮 */
+    DeferredHolder<FluidType, FluidType> NITROGEN_DIOXIDE_GAS_TYPE = registerGas("nitrogen_dioxide_gas", 0, 0, -2050, 294, 13, 0.014, false, false, false, false, false, false, false);
+    /** 氟化氢 */
+    DeferredHolder<FluidType, FluidType> HYDROGEN_FLUORIDE_GAS_TYPE = registerGas("hydrogen_fluoride_gas", 0, 0, -893, 293, 15, 0.014, false, false, false, false, false, false, false);
+    /** 三氧化二砷 */
+    DeferredHolder<FluidType, FluidType> ARSENIC_TRIOXIDE_GAS_TYPE = registerGas("arsenic_trioxide_gas", 0, 0, -8830, 887, 18, 0.014, false, false, false, false, false, false, false);
+    /** 二氧化硒 */
+    DeferredHolder<FluidType, FluidType> SELENIUM_DIOXIDE_GAS_TYPE = registerGas("selenium_dioxide_gas", 0, 0, -4950, 588, 12, 0.014, false, false, false, false, false, false, false);
+    /** 铷 */
+    DeferredHolder<FluidType, FluidType> RUBIDIUM_GAS_TYPE = registerGas("rubidium_gas", 0, 0, -1084, 961, 20, 0.014, false, false, false, false, false, false, false);
+    /** 铯 */
+    DeferredHolder<FluidType, FluidType> CESIUM_GAS_TYPE = registerGas("cesium_gas", 0, 0, -1716, 944, 22, 0.014, false, false, false, false, false, false, false);
+    /** 铕 */
+    DeferredHolder<FluidType, FluidType> EUROPIUM_GAS_TYPE = registerGas("europium_gas", 0, 0, -1028, 1802, 25, 0.014, false, false, false, false, false, false, false);
+    /** 汞 */
+    DeferredHolder<FluidType, FluidType> MERCURY_GAS_TYPE = registerGas("mercury_gas", 0, 0, -8343, 293, 26, 0.014, false, false, false, false, false, false, false);
+    /** 氨 */
+    DeferredHolder<FluidType, FluidType> AMMONIA_GAS_TYPE = registerGas("ammonia_gas", 0, 0, -771, 293, 10, 0.014, false, false, false, false, false, false, false);
+    /** 石油气 */
+    DeferredHolder<FluidType, FluidType> PETROLEUM_GAS_TYPE = registerGas("petroleum_gas", 0, 0, -2200, 293, 8, 0.014, false, false, false, false, false, false, false);
+    /** 天然气 */
+    DeferredHolder<FluidType, FluidType> NATURAL_GAS_TYPE = registerGas("natural_gas", 0, 0, -750, 293, 11, 0.014, false, false, false, false, false, false, false);
+    /** 氘氚燃料 */
+    DeferredHolder<FluidType, FluidType> D_T_FUEL_GAS_TYPE = registerGas("d_t_fuel_gas", 0, 0, -225, 293, 8, 0.014, false, false, false, false, false, false, false);
+    /** 中子流 */
+    DeferredHolder<FluidType, FluidType> NEUTRON_FLUX_GAS_TYPE = registerGas("neutron_flux_gas", 0, 0, -1, 293, 6, 0.014, false, false, false, false, false, false, false);
 
 }

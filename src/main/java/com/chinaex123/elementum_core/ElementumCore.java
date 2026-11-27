@@ -1,11 +1,6 @@
 package com.chinaex123.elementum_core;
 
 import com.chinaex123.elementum_core.init.*;
-import com.chinaex123.elementum_core.init.ECElementBlocks;
-import com.chinaex123.elementum_core.init.ECElementFluids;
-import com.chinaex123.elementum_core.init.ECElementGases;
-import com.chinaex123.elementum_core.init.ECElementItems;
-import com.chinaex123.elementum_core.init.ECMaterialItems;
 import com.mojang.logging.LogUtils;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.bus.api.IEventBus;
@@ -24,6 +19,7 @@ public class ElementumCore {
         ECElementItems.register(modEventBus);
         ECElementFluids.register(modEventBus);
         ECElementGases.register(modEventBus);
+        ECAlloys.register(modEventBus);
 
         ECCreativeTabs.register(modEventBus);
     }

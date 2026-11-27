@@ -860,5 +860,6 @@ public class ECElementItems {
         ITEMS.register(eventBus);
         ECMaterialItems.ITEMS.register(eventBus);
         ECIsotopeItems.ITEMS.register(eventBus);
+        ECCompoundItems.ITEMS.register(eventBus);
     }
 }

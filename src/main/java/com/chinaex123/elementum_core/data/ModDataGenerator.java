@@ -4,6 +4,7 @@ import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.data.lang.ModEnUsLangProvider;
 import com.chinaex123.elementum_core.data.lang.ModZhCnLangProvider;
 import com.chinaex123.elementum_core.data.tags.ModBlockTagsProvider;
+import com.chinaex123.elementum_core.data.tags.ModFluidTagsProvider;
 import com.chinaex123.elementum_core.data.tags.ModItemTagsProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -32,13 +33,13 @@ public class ModDataGenerator {
 
         generator.addProvider(event.includeServer(), new ModRecipesProvider(packOutput, lookupProvider));
         generator.addProvider(event.includeClient(), new ModItemModelsProvider(packOutput, event.getExistingFileHelper()));
-        generator.addProvider(event.includeServer(), new ModItemTagsProvider(packOutput, lookupProvider, CompletableFuture.completedFuture(TagsProvider.TagLookup.empty()), existingFileHelper));
+        generator.addProvider(event.includeServer(), new ModItemTagsProvider(packOutput, lookupProvider,
+                CompletableFuture.completedFuture(TagsProvider.TagLookup.empty()), existingFileHelper));
         generator.addProvider(event.includeServer(), new ModBlockTagsProvider(packOutput, lookupProvider, existingFileHelper));
-//        generator.addProvider(event.includeClient(), new ModFluidTagsProvider(packOutput, lookupProvider, existingFileHelper));
+        generator.addProvider(event.includeServer(), new ModFluidTagsProvider(packOutput, lookupProvider, existingFileHelper));
         generator.addProvider(event.includeClient(), new ModBlockStatesProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeServer(), new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(ModBlockLootTablesProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
-
         generator.addProvider(event.includeClient(), new ModZhCnLangProvider(packOutput));
         generator.addProvider(event.includeClient(), new ModEnUsLangProvider(packOutput));
     }

@@ -341,7 +341,6 @@ public interface ECIsotopeItems {
     DeferredItem<BucketItem> LIQUID_EINSTEINIUM_254_BUCKET = ITEMS.register("liquid_einsteinium-254_bucket", () -> new BucketItem(ECIsotopeFluids.LIQUID_EINSTEINIUM_254.source.get(), BUCKET));
 
 
-
     // ==================== 同位素气体桶 ====================
     /** 氘（氢-2）桶 */
     DeferredItem<GasBucketItem> HYDROGEN_2_GAS_BUCKET = ITEMS.register("hydrogen-2_gas_bucket", () -> new GasBucketItem(ECIsotopeGases.HYDROGEN_2_GAS.get(), BUCKET));

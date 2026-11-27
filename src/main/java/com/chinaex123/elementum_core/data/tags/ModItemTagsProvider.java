@@ -1,6 +1,7 @@
 package com.chinaex123.elementum_core.data.tags;
 
 import com.chinaex123.elementum_core.ElementumCore;
+import com.chinaex123.elementum_core.init.ECAlloys;
 import com.chinaex123.elementum_core.init.ECElementBlocks;
 import com.chinaex123.elementum_core.init.ECElementItems;
 import com.chinaex123.elementum_core.init.ECMaterialBlocks;
@@ -125,6 +126,46 @@ public class ModItemTagsProvider extends ItemTagsProvider {
             this.tag(ECItemTags.deepslateOreTag()).add(specialOre.DEEPSLATE_ORE.get().asItem());
             this.tag(ECItemTags.netherOreTag()).add(specialOre.NETHER_ORE.get().asItem());
             this.tag(ECItemTags.endOreTag()).add(specialOre.END_ORE.get().asItem());
+        }
+
+        for (ECAlloys.Alloy alloy : ECAlloys.ALL) {
+            String alloyName = alloy.name;
+
+            if (alloy.INGOT != null) {
+                ingotsTag.add(alloy.INGOT.get());
+                this.tag(ECItemTags.ingotTag(alloyName)).add(alloy.INGOT.get());
+            }
+
+            nuggetsTag.add(alloy.NUGGET.get());
+            this.tag(ECItemTags.nuggetTag(alloyName)).add(alloy.NUGGET.get());
+
+            if (alloy.GEAR != null) {
+                gearsTag.add(alloy.GEAR.get());
+                this.tag(ECItemTags.gearTag(alloyName)).add(alloy.GEAR.get());
+            }
+
+            if (alloy.DUST != null) {
+                dustsTag.add(alloy.DUST.get());
+                this.tag(ECItemTags.dustTag(alloyName)).add(alloy.DUST.get());
+            }
+
+            if (alloy.PLATE != null) {
+                platesTag.add(alloy.PLATE.get());
+                this.tag(ECItemTags.plateTag(alloyName)).add(alloy.PLATE.get());
+            }
+
+            if (alloy.ROD != null) {
+                rodsTag.add(alloy.ROD.get());
+                this.tag(ECItemTags.rodTag(alloyName)).add(alloy.ROD.get());
+            }
+
+            if (alloy.WIRE != null) {
+                wiresTag.add(alloy.WIRE.get());
+                this.tag(ECItemTags.wireTag(alloyName)).add(alloy.WIRE.get());
+            }
+
+            storageBlocksTag.add(alloy.BLOCK.get().asItem());
+            this.tag(ECItemTags.storageBlockTag(alloyName)).add(alloy.BLOCK.get().asItem());
         }
 
     }

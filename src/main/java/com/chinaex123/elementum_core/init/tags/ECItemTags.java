@@ -7,15 +7,15 @@ import net.minecraft.world.item.Item;
 
 public interface ECItemTags {
 
-    TagKey<Item> INGOTS = neoforgeItemTag("ingots"); // c:ingots
-    TagKey<Item> NUGGETS = neoforgeItemTag("nuggets"); // c:nuggets
-    TagKey<Item> GEARS = neoforgeItemTag("gears"); // c:gears
-    TagKey<Item> DUSTS = neoforgeItemTag("dusts"); // c:dusts
-    TagKey<Item> PLATES = neoforgeItemTag("plates"); // c:plates
-    TagKey<Item> RODS = neoforgeItemTag("rods"); // c:rods
-    TagKey<Item> WIRES = neoforgeItemTag("wires"); // c:wire/wires
-    TagKey<Item> RAW_MATERIALS = neoforgeItemTag("raw_materials"); // c:raw_materials
-    TagKey<Item> CRUSHED_RAW = neoforgeItemTag("crushed_raw"); // c:crushed_raw
+    TagKey<Item> INGOTS = neoforgeItemTag("ingots");
+    TagKey<Item> NUGGETS = neoforgeItemTag("nuggets");
+    TagKey<Item> GEARS = neoforgeItemTag("gears");
+    TagKey<Item> DUSTS = neoforgeItemTag("dusts");
+    TagKey<Item> PLATES = neoforgeItemTag("plates");
+    TagKey<Item> RODS = neoforgeItemTag("rods");
+    TagKey<Item> WIRES = neoforgeItemTag("wires");
+    TagKey<Item> RAW_MATERIALS = neoforgeItemTag("raw_materials");
+    TagKey<Item> CRUSHED_RAW = neoforgeItemTag("crushed_raw");
 
     static TagKey<Item> neoforgeItemTag(String name) {
         return TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", name));

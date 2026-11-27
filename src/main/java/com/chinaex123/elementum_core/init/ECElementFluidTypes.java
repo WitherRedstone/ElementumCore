@@ -311,4 +311,242 @@ public interface ECElementFluidTypes {
     /** 液态锿-254 */
     DeferredHolder<FluidType, FluidType> LIQUID_EINSTEINIUM_254_TYPE = registerFluid("liquid_einsteinium-254", 0, 0, 8840, 1133, 3500, 0.014, false, false, false, false, true, false, false);
 
+
+    // ==================== 化合物 ====================
+    /** 盐酸 */
+    DeferredHolder<FluidType, FluidType> HYDROCHLORIC_ACID_TYPE = registerFluid("hydrochloric_acid", 0, 0, 1160, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 稀盐酸 */
+    DeferredHolder<FluidType, FluidType> DILUTE_HYDROCHLORIC_ACID_TYPE = registerFluid("dilute_hydrochloric_acid", 0, 0, 1050, 293, 1200, 0.014, false, false, false, false, true, false, false);
+    /** 浓盐酸 */
+    DeferredHolder<FluidType, FluidType> CONCENTRATED_HYDROCHLORIC_ACID_TYPE = registerFluid("concentrated_hydrochloric_acid", 0, 0, 1190, 293, 2300, 0.014, false, false, false, false, true, false, false);
+    /** 过氧化氢 */
+    DeferredHolder<FluidType, FluidType> HYDROGEN_PEROXIDE_TYPE = registerFluid("hydrogen_peroxide", 0, 0, 1110, 293, 1200, 0.014, false, false, false, false, true, false, false);
+    /** 硫酸锂溶液 */
+    DeferredHolder<FluidType, FluidType> LITHIUM_SULFATE_SOLUTION_TYPE = registerFluid("lithium_sulfate_solution", 0, 0, 1100, 293, 1500, 0.014, false, false, false, false, true, false, false);
+    /** 碳酸锂溶液 */
+    DeferredHolder<FluidType, FluidType> LITHIUM_CARBONATE_SOLUTION_TYPE = registerFluid("lithium_carbonate_solution", 0, 0, 1090, 293, 1500, 0.014, false, false, false, false, true, false, false);
+    /** 氯化锂溶液 */
+    DeferredHolder<FluidType, FluidType> LITHIUM_CHLORIDE_SOLUTION_TYPE = registerFluid("lithium_chloride_solution", 0, 0, 1110, 293, 1600, 0.014, false, false, false, false, true, false, false);
+    /** 硼酸溶液 */
+    DeferredHolder<FluidType, FluidType> BORIC_ACID_SOLUTION_TYPE = registerFluid("boric_acid_solution", 0, 0, 1020, 293, 1000, 0.014, false, false, false, false, true, false, false);
+    /** 氢氟酸 */
+    DeferredHolder<FluidType, FluidType> HYDROFLUORIC_ACID_TYPE = registerFluid("hydrofluoric_acid", 0, 0, 1130, 293, 1300, 0.014, false, false, false, false, true, false, false);
+    /** 碳酸钠溶液 */
+    DeferredHolder<FluidType, FluidType> SODIUM_CARBONATE_SOLUTION_TYPE = registerFluid("sodium_carbonate_solution", 0, 0, 1150, 293, 1800, 0.014, false, false, false, false, true, false, false);
+    /** 氢氧化钠溶液 */
+    DeferredHolder<FluidType, FluidType> SODIUM_HYDROXIDE_SOLUTION_TYPE = registerFluid("sodium_hydroxide_solution", 0, 0, 1350, 293, 5000, 0.014, false, false, false, false, true, false, false);
+    /** 饱和氯化钠溶液 */
+    DeferredHolder<FluidType, FluidType> SATURATED_SODIUM_CHLORIDE_SOLUTION_TYPE = registerFluid("saturated_sodium_chloride_solution", 0, 0, 1200, 293, 1900, 0.014, false, false, false, false, true, false, false);
+    /** 过氧化钠-氢氧化钠混合液 */
+    DeferredHolder<FluidType, FluidType> SODIUM_PEROXIDE_SODIUM_HYDROXIDE_MIXED_SOLUTION_TYPE = registerFluid("sodium_peroxide_sodium_hydroxide_mixed_solution", 0, 0, 1400, 293, 8000, 0.014, false, false, false, false, true, false, false);
+    /** 氯化镁溶液 */
+    DeferredHolder<FluidType, FluidType> MAGNESIUM_CHLORIDE_SOLUTION_TYPE = registerFluid("magnesium_chloride_solution", 0, 0, 1200, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 液态白磷 */
+    DeferredHolder<FluidType, FluidType> LIQUID_WHITE_PHOSPHORUS_TYPE = registerFluid("liquid_white_phosphorus", 0, 0, 1820, 317, 600, 0.014, false, false, false, false, true, false, false);
+    /** 硫酸 */
+    DeferredHolder<FluidType, FluidType> SULFURIC_ACID_TYPE = registerFluid("sulfuric_acid", 0, 0, 1840, 293, 25000, 0.014, false, false, false, false, true, false, false);
+    /** 稀硫酸 */
+    DeferredHolder<FluidType, FluidType> DILUTE_SULFURIC_ACID_TYPE = registerFluid("dilute_sulfuric_acid", 0, 0, 1060, 293, 1300, 0.014, false, false, false, false, true, false, false);
+    /** 浓硫酸 */
+    DeferredHolder<FluidType, FluidType> CONCENTRATED_SULFURIC_ACID_TYPE = registerFluid("concentrated_sulfuric_acid", 0, 0, 1840, 293, 25000, 0.014, false, false, false, false, true, false, false);
+    /** 液态二氧化硫 */
+    DeferredHolder<FluidType, FluidType> SULFUR_DIOXIDE_TYPE = registerFluid("sulfur_dioxide", 0, 0, 1460, 263, 430, 0.014, false, false, false, false, true, false, false);
+    /** 液态三氧化硫 */
+    DeferredHolder<FluidType, FluidType> SULFUR_TRIOXIDE_TYPE = registerFluid("sulfur_trioxide", 0, 0, 1920, 318, 1400, 0.014, false, false, false, false, true, false, false);
+    /** 氯化钾溶液 */
+    DeferredHolder<FluidType, FluidType> POTASSIUM_CHLORIDE_SOLUTION_TYPE = registerFluid("potassium_chloride_solution", 0, 0, 1150, 293, 1600, 0.014, false, false, false, false, true, false, false);
+    /** 四氯化钛溶液 */
+    DeferredHolder<FluidType, FluidType> TITANIUM_TETRACHLORIDE_SOLUTION_TYPE = registerFluid("titanium_tetrachloride_solution", 0, 0, 1400, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 铬酸钠溶液 */
+    DeferredHolder<FluidType, FluidType> SODIUM_CHROMATE_SOLUTION_TYPE = registerFluid("sodium_chromate_solution", 0, 0, 1200, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 硫酸锰溶液 */
+    DeferredHolder<FluidType, FluidType> MANGANESE_SULFATE_SOLUTION_TYPE = registerFluid("manganese_sulfate_solution", 0, 0, 1200, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 硫酸钴溶液 */
+    DeferredHolder<FluidType, FluidType> COBALTOUS_SULFATE_SOLUTION_TYPE = registerFluid("cobaltous_sulfate_solution", 0, 0, 1200, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 氢氧化镓溶液 */
+    DeferredHolder<FluidType, FluidType> GALLIUM_HYDROXIDE_SOLUTION_TYPE = registerFluid("gallium_hydroxide_solution", 0, 0, 1100, 293, 1500, 0.014, false, false, false, false, true, false, false);
+    /** 四氯化锗 */
+    DeferredHolder<FluidType, FluidType> GERMANIUM_TETRACHLORIDE_TYPE = registerFluid("germanium_tetrachloride", 0, 0, 1880, 293, 1000, 0.014, false, false, false, false, true, false, false);
+    /** 亚硒酸溶液 */
+    DeferredHolder<FluidType, FluidType> SELENIOUS_ACID_SOLUTION_TYPE = registerFluid("selenious_acid_solution", 0, 0, 1100, 293, 1500, 0.014, false, false, false, false, true, false, false);
+    /** 氢溴酸 */
+    DeferredHolder<FluidType, FluidType> HYDROBROMIC_ACID_TYPE = registerFluid("hydrobromic_acid", 0, 0, 1490, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 溴苯 */
+    DeferredHolder<FluidType, FluidType> BROMOBENZENE_TYPE = registerFluid("bromobenzene", 0, 0, 1495, 293, 1200, 0.014, false, false, false, false, true, false, false);
+    /** 四氯化锆 */
+    DeferredHolder<FluidType, FluidType> ZIRCONIUM_TETRACHLORIDE_TYPE = registerFluid("zirconium_tetrachloride", 0, 0, 2800, 293, 1500, 0.014, false, false, false, false, true, false, false);
+    /** 氟氧铌酸 */
+    DeferredHolder<FluidType, FluidType> FLUORONIOBIC_ACID_TYPE = registerFluid("fluoroniobic_acid", 0, 0, 1300, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 含铌溶液 */
+    DeferredHolder<FluidType, FluidType> NIOBIUM_CONTAINING_SOLUTION_TYPE = registerFluid("niobium_containing_solution", 0, 0, 1300, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 氯钯酸 */
+    DeferredHolder<FluidType, FluidType> CHLOROPALLADIC_ACID_TYPE = registerFluid("chloropalladic_acid", 0, 0, 1200, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 富镧有机相 */
+    DeferredHolder<FluidType, FluidType> LANTHANUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("lanthanum_rich_organic_phase", 0, 0, 840, 293, 2800, 0.014, false, false, false, false, true, false, false);
+    /** 富铈有机相 */
+    DeferredHolder<FluidType, FluidType> CERIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("cerium_rich_organic_phase", 0, 0, 850, 293, 2900, 0.014, false, false, false, false, true, false, false);
+    /** 富镨有机相 */
+    DeferredHolder<FluidType, FluidType> PRASEODYMIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("praseodymium_rich_organic_phase", 0, 0, 860, 293, 3000, 0.014, false, false, false, false, true, false, false);
+    /** 富钕有机相 */
+    DeferredHolder<FluidType, FluidType> NEODYMIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("neodymium_rich_organic_phase", 0, 0, 870, 293, 3100, 0.014, false, false, false, false, true, false, false);
+    /** 富钐有机相 */
+    DeferredHolder<FluidType, FluidType> SAMARIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("samarium_rich_organic_phase", 0, 0, 875, 293, 3200, 0.014, false, false, false, false, true, false, false);
+    /** 富铕有机相 */
+    DeferredHolder<FluidType, FluidType> EUROPIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("europium_rich_organic_phase", 0, 0, 880, 293, 3300, 0.014, false, false, false, false, true, false, false);
+    /** 富钆有机相 */
+    DeferredHolder<FluidType, FluidType> GADOLINIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("gadolinium_rich_organic_phase", 0, 0, 885, 293, 3400, 0.014, false, false, false, false, true, false, false);
+    /** 富铽有机相 */
+    DeferredHolder<FluidType, FluidType> TERBIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("terbium_rich_organic_phase", 0, 0, 890, 293, 3500, 0.014, false, false, false, false, true, false, false);
+    /** 富镝有机相 */
+    DeferredHolder<FluidType, FluidType> DYSPROSIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("dysprosium_rich_organic_phase", 0, 0, 895, 293, 3600, 0.014, false, false, false, false, true, false, false);
+    /** 富钬有机相 */
+    DeferredHolder<FluidType, FluidType> HOLMIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("holmium_rich_organic_phase", 0, 0, 900, 293, 3700, 0.014, false, false, false, false, true, false, false);
+    /** 富铒有机相 */
+    DeferredHolder<FluidType, FluidType> ERBIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("erbium_rich_organic_phase", 0, 0, 905, 293, 3800, 0.014, false, false, false, false, true, false, false);
+    /** 富铥有机相 */
+    DeferredHolder<FluidType, FluidType> THULIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("thulium_rich_organic_phase", 0, 0, 910, 293, 3900, 0.014, false, false, false, false, true, false, false);
+    /** 富镱有机相 */
+    DeferredHolder<FluidType, FluidType> YTTERBIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("ytterbium_rich_organic_phase", 0, 0, 915, 293, 4000, 0.014, false, false, false, false, true, false, false);
+    /** 富镥有机相 */
+    DeferredHolder<FluidType, FluidType> LUTETIUM_RICH_ORGANIC_PHASE_TYPE = registerFluid("lutetium_rich_organic_phase", 0, 0, 920, 293, 4200, 0.014, false, false, false, false, true, false, false);
+    /** 四氯化铪 */
+    DeferredHolder<FluidType, FluidType> HAFNIUM_TETRACHLORIDE_TYPE = registerFluid("hafnium_tetrachloride", 0, 0, 2800, 293, 1500, 0.014, false, false, false, false, true, false, false);
+    /** 氟氧钽酸 */
+    DeferredHolder<FluidType, FluidType> FLUOROTANTALIC_ACID_TYPE = registerFluid("fluorotantalic_acid", 0, 0, 1300, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 含钽溶液 */
+    DeferredHolder<FluidType, FluidType> TANTALUM_CONTAINING_SOLUTION_TYPE = registerFluid("tantalum_containing_solution", 0, 0, 1300, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 钨酸铵溶液 */
+    DeferredHolder<FluidType, FluidType> AMMONIUM_TUNGSTATE_SOLUTION_TYPE = registerFluid("ammonium_tungstate_solution", 0, 0, 1300, 293, 2500, 0.014, false, false, false, false, true, false, false);
+    /** 氯铂酸 */
+    DeferredHolder<FluidType, FluidType> CHLOROPLATINIC_ACID_TYPE = registerFluid("chloroplatinic_acid", 0, 0, 1300, 293, 2500, 0.014, false, false, false, false, true, false, false);
+    /** 液态汞 */
+    DeferredHolder<FluidType, FluidType> LIQUID_MERCURY_TYPE = registerFluid("liquid_mercury", 0, 0, 13530, 234, 1500, 0.014, false, false, false, false, true, false, false);
+    /** 硫酸铊溶液 */
+    DeferredHolder<FluidType, FluidType> THALLIUM_SULFATE_SOLUTION_TYPE = registerFluid("thallium_sulfate_solution", 0, 0, 1300, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 砹化银溶液 */
+    DeferredHolder<FluidType, FluidType> SILVER_ASTATIDE_SOLUTION_TYPE = registerFluid("silver_astatide_solution", 0, 0, 1200, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 溴化镭溶液 */
+    DeferredHolder<FluidType, FluidType> RADIUM_BROMIDE_SOLUTION_TYPE = registerFluid("radium_bromide_solution", 0, 0, 1300, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 铀滤液 */
+    DeferredHolder<FluidType, FluidType> URANIUM_FILTRATE_TYPE = registerFluid("uranium_filtrate", 0, 0, 1200, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 铀-238溶液 */
+    DeferredHolder<FluidType, FluidType> URANIUM_238_SOLUTION_TYPE = registerFluid("uranium_238_solution", 0, 0, 1300, 293, 2500, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸锔 */
+    DeferredHolder<FluidType, FluidType> CURIUM_NITRATE_TYPE = registerFluid("curium_nitrate", 0, 0, 1450, 293, 3500, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸锫 */
+    DeferredHolder<FluidType, FluidType> BERKELIUM_NITRATE_TYPE = registerFluid("berkelium_nitrate", 0, 0, 1460, 293, 3600, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸锎 */
+    DeferredHolder<FluidType, FluidType> CALIFORNIUM_NITRATE_TYPE = registerFluid("californium_nitrate", 0, 0, 1470, 293, 3700, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸锿 */
+    DeferredHolder<FluidType, FluidType> EINSTEINIUM_NITRATE_TYPE = registerFluid("einsteinium_nitrate", 0, 0, 1480, 293, 3800, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸镄 */
+    DeferredHolder<FluidType, FluidType> FERMIUM_NITRATE_TYPE = registerFluid("fermium_nitrate", 0, 0, 1490, 293, 3900, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸钔 */
+    DeferredHolder<FluidType, FluidType> MENDELEVIUM_NITRATE_TYPE = registerFluid("mendelevium_nitrate", 0, 0, 1500, 293, 4000, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸锘 */
+    DeferredHolder<FluidType, FluidType> NOBELIUM_NITRATE_TYPE = registerFluid("nobelium_nitrate", 0, 0, 1510, 293, 4100, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸铹 */
+    DeferredHolder<FluidType, FluidType> LAWRENCIUM_NITRATE_TYPE = registerFluid("lawrencium_nitrate", 0, 0, 1520, 293, 4200, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸𬬻 */
+    DeferredHolder<FluidType, FluidType> RUTHERFORDIUM_NITRATE_TYPE = registerFluid("rutherfordium_nitrate", 0, 0, 1530, 293, 4300, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸𬭊 */
+    DeferredHolder<FluidType, FluidType> DUBNIUM_NITRATE_TYPE = registerFluid("dubnium_nitrate", 0, 0, 1540, 293, 4400, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸𬭳 */
+    DeferredHolder<FluidType, FluidType> SEABORGIUM_NITRATE_TYPE = registerFluid("seaborgium_nitrate", 0, 0, 1550, 293, 4500, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸𬭛 */
+    DeferredHolder<FluidType, FluidType> BOHRIUM_NITRATE_TYPE = registerFluid("bohrium_nitrate", 0, 0, 1560, 293, 4600, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸𬭶 */
+    DeferredHolder<FluidType, FluidType> HASSIUM_NITRATE_TYPE = registerFluid("hassium_nitrate", 0, 0, 1570, 293, 4700, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸鿏 */
+    DeferredHolder<FluidType, FluidType> MEITNERIUM_NITRATE_TYPE = registerFluid("meitnerium_nitrate", 0, 0, 1580, 293, 4800, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸𫟼 */
+    DeferredHolder<FluidType, FluidType> DARMSTADTIUM_NITRATE_TYPE = registerFluid("darmstadtium_nitrate", 0, 0, 1590, 293, 4900, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸𬬭 */
+    DeferredHolder<FluidType, FluidType> ROENTGENIUM_NITRATE_TYPE = registerFluid("roentgenium_nitrate", 0, 0, 1600, 293, 5000, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸鿔 */
+    DeferredHolder<FluidType, FluidType> COPERNICIUM_NITRATE_TYPE = registerFluid("copernicium_nitrate", 0, 0, 1610, 293, 5100, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸鿭 */
+    DeferredHolder<FluidType, FluidType> NIHONIUM_NITRATE_TYPE = registerFluid("nihonium_nitrate", 0, 0, 1620, 293, 5200, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸𫓧 */
+    DeferredHolder<FluidType, FluidType> FLEROVIUM_NITRATE_TYPE = registerFluid("flerovium_nitrate", 0, 0, 1630, 293, 5300, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸镆 */
+    DeferredHolder<FluidType, FluidType> MOSCOVIUM_NITRATE_TYPE = registerFluid("moscovium_nitrate", 0, 0, 1640, 293, 5400, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸𫟷 */
+    DeferredHolder<FluidType, FluidType> LIVERMORIUM_NITRATE_TYPE = registerFluid("livermorium_nitrate", 0, 0, 1650, 293, 5500, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸鿬 */
+    DeferredHolder<FluidType, FluidType> TENNESSINE_NITRATE_TYPE = registerFluid("tennessine_nitrate", 0, 0, 1660, 293, 5600, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸鿫 */
+    DeferredHolder<FluidType, FluidType> OGANESSON_NITRATE_TYPE = registerFluid("oganesson_nitrate", 0, 0, 1670, 293, 5700, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸鑨 */
+    DeferredHolder<FluidType, FluidType> LONGIUM_NITRATE_TYPE = registerFluid("longium_nitrate", 0, 0, 1680, 293, 5800, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸镾 */
+    DeferredHolder<FluidType, FluidType> MYSTERIUM_NITRATE_TYPE = registerFluid("mysterium_nitrate", 0, 0, 1690, 293, 5900, 0.014, false, false, false, false, true, false, false);
+    /** 液氨 */
+    DeferredHolder<FluidType, FluidType> LIQUEFIED_AMMONIA_TYPE = registerFluid("liquefied_ammonia", 0, 0, 682, 240, 250, 0.014, false, false, false, false, true, false, false);
+    /** 硝酸 */
+    DeferredHolder<FluidType, FluidType> NITRIC_ACID_TYPE = registerFluid("nitric_acid", 0, 0, 1410, 293, 1600, 0.014, false, false, false, false, true, false, false);
+    /** 稀硝酸 */
+    DeferredHolder<FluidType, FluidType> DILUTE_NITRIC_ACID_TYPE = registerFluid("dilute_nitric_acid", 0, 0, 1050, 293, 1200, 0.014, false, false, false, false, true, false, false);
+    /** 浓硝酸 */
+    DeferredHolder<FluidType, FluidType> CONCENTRATED_NITRIC_ACID_TYPE = registerFluid("concentrated_nitric_acid", 0, 0, 1510, 293, 2000, 0.014, false, false, false, false, true, false, false);
+    /** 王水 */
+    DeferredHolder<FluidType, FluidType> AQUA_REGIA_TYPE = registerFluid("aqua_regia", 0, 0, 1200, 293, 1800, 0.014, false, false, false, false, true, false, false);
+    /** 环氧乙烷 */
+    DeferredHolder<FluidType, FluidType> ETHYLENE_OXIDE_TYPE = registerFluid("ethylene_oxide", 0, 0, 882, 284, 300, 0.014, false, false, false, false, true, false, false);
+    /** 乙二醇 */
+    DeferredHolder<FluidType, FluidType> ETHYLENE_GLYCOL_TYPE = registerFluid("ethylene_glycol", 0, 0, 1113, 293, 16000, 0.014, false, false, false, false, true, false, false);
+    /** 酒精(100%) */
+    DeferredHolder<FluidType, FluidType> ALCOHOL_TYPE = registerFluid("alcohol", 0, 0, 789, 293, 1200, 0.014, false, false, false, false, true, false, false);
+    /** 酒精(95%) */
+    DeferredHolder<FluidType, FluidType> ALCOHOL_95_TYPE = registerFluid("alcohol_95", 0, 0, 806, 293, 1400, 0.014, false, false, false, false, true, false, false);
+    /** 酒精(75%) */
+    DeferredHolder<FluidType, FluidType> ALCOHOL_75_TYPE = registerFluid("alcohol_75", 0, 0, 866, 293, 2200, 0.014, false, false, false, false, true, false, false);
+    /** 甲苯 */
+    DeferredHolder<FluidType, FluidType> METHYLBENZENE_TYPE = registerFluid("methylbenzene", 0, 0, 867, 293, 590, 0.014, false, false, false, false, true, false, false);
+    /** 二甲苯 */
+    DeferredHolder<FluidType, FluidType> XYLENES_TYPE = registerFluid("xylenes", 0, 0, 864, 293, 800, 0.014, false, false, false, false, true, false, false);
+    /** 苯 */
+    DeferredHolder<FluidType, FluidType> BENZENE_TYPE = registerFluid("benzene", 0, 0, 876, 293, 650, 0.014, false, false, false, false, true, false, false);
+    /** 苯乙烯 */
+    DeferredHolder<FluidType, FluidType> STYRENE_TYPE = registerFluid("styrene", 0, 0, 909, 293, 750, 0.014, false, false, false, false, true, false, false);
+    /** 汽油 */
+    DeferredHolder<FluidType, FluidType> GASOLINE_TYPE = registerFluid("gasoline", 0, 0, 740, 293, 600, 0.014, false, false, false, false, true, false, false);
+    /** 石脑油 */
+    DeferredHolder<FluidType, FluidType> NAPHTHA_TYPE = registerFluid("naphtha", 0, 0, 700, 293, 500, 0.014, false, false, false, false, true, false, false);
+    /** 煤油 */
+    DeferredHolder<FluidType, FluidType> KEROSENE_TYPE = registerFluid("kerosene", 0, 0, 800, 293, 1600, 0.014, false, false, false, false, true, false, false);
+    /** 柴油 */
+    DeferredHolder<FluidType, FluidType> DIESEL_OIL_TYPE = registerFluid("diesel_oil", 0, 0, 850, 293, 3000, 0.014, false, false, false, false, true, false, false);
+    /** 重油 */
+    DeferredHolder<FluidType, FluidType> HEAVY_FUEL_OIL_TYPE = registerFluid("heavy_fuel_oil", 0, 0, 950, 293, 300000, 0.014, false, false, false, false, true, false, false);
+    /** 润滑油 */
+    DeferredHolder<FluidType, FluidType> LUBRICATING_OIL_TYPE = registerFluid("lubricating_oil", 0, 0, 870, 293, 150000, 0.014, false, false, false, false, true, false, false);
+    /** 液化天然气 */
+    DeferredHolder<FluidType, FluidType> LIQUEFIED_NATURAL_GAS_TYPE = registerFluid("liquefied_natural_gas", 0, 0, 450, 111, 150, 0.014, false, false, false, false, true, false, false);
+    /** 萃取剂(t-BAMBP) */
+    DeferredHolder<FluidType, FluidType> T_BAMBP_TYPE = registerFluid("t_bambp", 0, 0, 930, 293, 4000, 0.014, false, false, false, false, true, false, false);
+    /** 蒸馏水 */
+    DeferredHolder<FluidType, FluidType> DISTILLED_WATER_TYPE = registerFluid("distilled_water", 0, 0, 1000, 293, 1000, 0.014, false, false, false, false, true, false, false);
+    /** 液态络合剂 */
+    DeferredHolder<FluidType, FluidType> LIQUID_CHELATING_AGENT_TYPE = registerFluid("liquid_chelating_agent", 0, 0, 1050, 293, 5000, 0.014, false, false, false, false, true, false, false);
+    /** 冷却液 */
+    DeferredHolder<FluidType, FluidType> COOLANT_TYPE = registerFluid("coolant", 0, 0, 1070, 293, 3000, 0.014, false, false, false, false, true, false, false);
+    /** 苯甲醚 */
+    DeferredHolder<FluidType, FluidType> ANISOLE_TYPE = registerFluid("anisole", 0, 0, 995, 293, 1100, 0.014, false, false, false, false, true, false, false);
+    /** 去离子水 */
+    DeferredHolder<FluidType, FluidType> DEIONIZED_WATER_TYPE = registerFluid("deionized_water", 0, 0, 1000, 293, 1000, 0.014, false, false, false, false, true, false, false);
+    /** 甲基异丁基酮 */
+    DeferredHolder<FluidType, FluidType> METHYL_ISOBUTYL_KETONE_TYPE = registerFluid("methyl_isobutyl_ketone", 0, 0, 800, 293, 580, 0.014, false, false, false, false, true, false, false);
+    /** 丙酮 */
+    DeferredHolder<FluidType, FluidType> ACETONE_TYPE = registerFluid("acetone", 0, 0, 784, 293, 320, 0.014, false, false, false, false, true, false, false);
+    /** 磷酸三丁酯 */
+    DeferredHolder<FluidType, FluidType> TRIBUTYL_PHOSPHATE_TYPE = registerFluid("tributyl_phosphate", 0, 0, 973, 293, 3400, 0.014, false, false, false, false, true, false, false);
+    /** 氯化稀土 */
+    DeferredHolder<FluidType, FluidType> RARE_EARTH_CHLORIDE_TYPE = registerFluid("rare_earth_chloride", 0, 0, 1600, 293, 5000, 0.014, false, false, false, false, true, false, false);
+    /** 乙基己基磷酸单-2-乙基己酯 */
+    DeferredHolder<FluidType, FluidType> P507_TYPE = registerFluid("p507", 0, 0, 950, 293, 5000, 0.014, false, false, false, false, true, false, false);
+    /** 高放废液 */
+    DeferredHolder<FluidType, FluidType> HIGH_LEVEL_LIQUID_WASTE_TYPE = registerFluid("high_level_liquid_waste", 0, 0, 1300, 353, 10000, 0.014, false, false, false, false, true, false, false);
+
+
 }

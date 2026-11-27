@@ -1,14 +1,11 @@
 package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
-import com.chinaex123.elementum_core.util.ECColors;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.material.Fluid;
-import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import static com.chinaex123.elementum_core.init.ECElementFluids.registerFluid;
-import static com.chinaex123.elementum_core.init.ECElementFluids.registerFluidType;
 
 /** 同位素流体 */
 public interface ECIsotopeFluids {
@@ -97,33 +94,4 @@ public interface ECIsotopeFluids {
             ECElementFluidTypes.LIQUID_EINSTEINIUM_254_TYPE, 100.0F, 4, 1, 10);
 
 
-    static void onRegisterFluidType(RegisterClientExtensionsEvent e) {
-        registerFluidType(e, ECElementFluidTypes.LIQUID_LITHIUM_7_TYPE, ECColors.LIQUID_LITHIUM_7_FOG);
-        registerFluidType(e, ECElementFluidTypes.BROMINE_79_TYPE, ECColors.BROMINE_79_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_STRONTIUM_88_TYPE, ECColors.LIQUID_STRONTIUM_88_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_MOLYBDENUM_98_TYPE, ECColors.LIQUID_MOLYBDENUM_98_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_TELLURIUM_129_TYPE, ECColors.LIQUID_TELLURIUM_129_FOG);
-        registerFluidType(e, ECElementFluidTypes.CESIUM_137_SOLUTION_TYPE, ECColors.CESIUM_137_SOLUTION_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_GOLD_197_TYPE, ECColors.LIQUID_GOLD_197_FOG);
-        registerFluidType(e, ECElementFluidTypes.HYDRARGYRUM_196_TYPE, ECColors.HYDRARGYRUM_196_FOG);
-        registerFluidType(e, ECElementFluidTypes.HYDRARGYRUM_197_TYPE, ECColors.HYDRARGYRUM_197_FOG);
-        registerFluidType(e, ECElementFluidTypes.HYDRARGYRUM_198_TYPE, ECColors.HYDRARGYRUM_198_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_LEAD_208_TYPE, ECColors.LIQUID_LEAD_208_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_BISMUTH_209_TYPE, ECColors.LIQUID_BISMUTH_209_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_RADIUM_226_TYPE, ECColors.LIQUID_RADIUM_226_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_THORIUM_230_TYPE, ECColors.LIQUID_THORIUM_230_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_URANIUM_235_TYPE, ECColors.LIQUID_URANIUM_235_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_URANIUM_238_TYPE, ECColors.LIQUID_URANIUM_238_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_PLUTONIUM_239_TYPE, ECColors.LIQUID_PLUTONIUM_239_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_PLUTONIUM_244_TYPE, ECColors.LIQUID_PLUTONIUM_244_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_AMERICIUM_243_TYPE, ECColors.LIQUID_AMERICIUM_243_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CURIUM_244_TYPE, ECColors.LIQUID_CURIUM_244_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CURIUM_248_TYPE, ECColors.LIQUID_CURIUM_248_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_BERKELIUM_249_TYPE, ECColors.LIQUID_BERKELIUM_249_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CALIFORNIUM_249_TYPE, ECColors.LIQUID_CALIFORNIUM_249_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CALIFORNIUM_252_TYPE, ECColors.LIQUID_CALIFORNIUM_252_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_EINSTEINIUM_253_TYPE, ECColors.LIQUID_EINSTEINIUM_253_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_EINSTEINIUM_254_TYPE, ECColors.LIQUID_EINSTEINIUM_254_FOG);
-
-    }
 }

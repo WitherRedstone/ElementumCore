@@ -2,14 +2,11 @@ package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.fluid.GasFluid;
-import com.chinaex123.elementum_core.util.ECColors;
-import com.chinaex123.elementum_core.util.SimpleFluidExtension;
+import com.chinaex123.elementum_core.util.FluidTypesUtil;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.material.Fluid;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
-import net.neoforged.neoforge.fluids.FluidType;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -139,147 +136,13 @@ public interface ECElementGases {
     DeferredHolder<Fluid, GasFluid> MYSTERIUM_VAPOR = GASID.register("mysterium_vapor", () -> new GasFluid(ECElementGasTypes.MYSTERIUM_VAPOR_TYPE, ECElementItems.MYSTERIUM_VAPOR_BUCKET));
 
     static void onRegisterGasType(RegisterClientExtensionsEvent e) {
-        registerGas(e, ECElementGasTypes.HYDROGEN_GAS_TYPE, ECColors.HYDROGEN_FOG);
-        registerGas(e, ECElementGasTypes.HELIUM_GAS_TYPE, ECColors.HELIUM_FOG);
-        registerGas(e, ECElementGasTypes.LITHIUM_VAPOR_TYPE, ECColors.LITHIUM_FOG);
-        registerGas(e, ECElementGasTypes.BERYLLIUM_VAPOR_TYPE, ECColors.BERYLLIUM_FOG);
-        registerGas(e, ECElementGasTypes.BORON_VAPOR_TYPE, ECColors.BORON_FOG);
-        registerGas(e, ECElementGasTypes.CARBON_VAPOR_TYPE, ECColors.CARBON_FOG);
-        registerGas(e, ECElementGasTypes.NITROGEN_GAS_TYPE, ECColors.NITROGEN_FOG);
-        registerGas(e, ECElementGasTypes.OXYGEN_GAS_TYPE, ECColors.OXYGEN_FOG);
-        registerGas(e, ECElementGasTypes.FLUORINE_GAS_TYPE, ECColors.FLUORINE_FOG);
-        registerGas(e, ECElementGasTypes.NEON_GAS_TYPE, ECColors.NEON_FOG);
-        registerGas(e, ECElementGasTypes.SODIUM_VAPOR_TYPE, ECColors.SODIUM_FOG);
-        registerGas(e, ECElementGasTypes.MAGNESIUM_VAPOR_TYPE, ECColors.MAGNESIUM_FOG);
-        registerGas(e, ECElementGasTypes.ALUMINUM_VAPOR_TYPE, ECColors.ALUMINUM_FOG);
-        registerGas(e, ECElementGasTypes.SILICON_VAPOR_TYPE, ECColors.SILICON_FOG);
-        registerGas(e, ECElementGasTypes.PHOSPHORUS_VAPOR_TYPE, ECColors.PHOSPHORUS_FOG);
-        registerGas(e, ECElementGasTypes.SULFUR_VAPOR_TYPE, ECColors.SULFUR_FOG);
-        registerGas(e, ECElementGasTypes.CHLORINE_GAS_TYPE, ECColors.CHLORINE_FOG);
-        registerGas(e, ECElementGasTypes.ARGON_GAS_TYPE, ECColors.ARGON_FOG);
-        registerGas(e, ECElementGasTypes.POTASSIUM_VAPOR_TYPE, ECColors.POTASSIUM_FOG);
-        registerGas(e, ECElementGasTypes.CALCIUM_VAPOR_TYPE, ECColors.CALCIUM_FOG);
-        registerGas(e, ECElementGasTypes.SCANDIUM_VAPOR_TYPE, ECColors.SCANDIUM_FOG);
-        registerGas(e, ECElementGasTypes.TITANIUM_VAPOR_TYPE, ECColors.TITANIUM_FOG);
-        registerGas(e, ECElementGasTypes.VANADIUM_VAPOR_TYPE, ECColors.VANADIUM_FOG);
-        registerGas(e, ECElementGasTypes.CHROMIUM_VAPOR_TYPE, ECColors.CHROMIUM_FOG);
-        registerGas(e, ECElementGasTypes.MANGANESE_VAPOR_TYPE, ECColors.MANGANESE_FOG);
-        registerGas(e, ECElementGasTypes.IRON_VAPOR_TYPE, ECColors.IRON_FOG);
-        registerGas(e, ECElementGasTypes.COBALT_VAPOR_TYPE, ECColors.COBALT_FOG);
-        registerGas(e, ECElementGasTypes.NICKEL_VAPOR_TYPE, ECColors.NICKEL_FOG);
-        registerGas(e, ECElementGasTypes.COPPER_VAPOR_TYPE, ECColors.COPPER_FOG);
-        registerGas(e, ECElementGasTypes.ZINC_VAPOR_TYPE, ECColors.ZINC_FOG);
-        registerGas(e, ECElementGasTypes.GALLIUM_VAPOR_TYPE, ECColors.GALLIUM_FOG);
-        registerGas(e, ECElementGasTypes.GERMANIUM_VAPOR_TYPE, ECColors.GERMANIUM_FOG);
-        registerGas(e, ECElementGasTypes.ARSENIC_VAPOR_TYPE, ECColors.ARSENIC_FOG);
-        registerGas(e, ECElementGasTypes.SELENIUM_VAPOR_TYPE, ECColors.SELENIUM_FOG);
-        registerGas(e, ECElementGasTypes.BROMINE_VAPOR_TYPE, ECColors.BROMINE_FOG);
-        registerGas(e, ECElementGasTypes.KRYPTON_GAS_TYPE, ECColors.KRYPTON_FOG);
-        registerGas(e, ECElementGasTypes.RUBIDIUM_VAPOR_TYPE, ECColors.RUBIDIUM_FOG);
-        registerGas(e, ECElementGasTypes.STRONTIUM_VAPOR_TYPE, ECColors.STRONTIUM_FOG);
-        registerGas(e, ECElementGasTypes.YTTRIUM_VAPOR_TYPE, ECColors.YTTRIUM_FOG);
-        registerGas(e, ECElementGasTypes.ZIRCONIUM_VAPOR_TYPE, ECColors.ZIRCONIUM_FOG);
-        registerGas(e, ECElementGasTypes.NIOBIUM_VAPOR_TYPE, ECColors.NIOBIUM_FOG);
-        registerGas(e, ECElementGasTypes.MOLYBDENUM_VAPOR_TYPE, ECColors.MOLYBDENUM_FOG);
-        registerGas(e, ECElementGasTypes.TECHNETIUM_VAPOR_TYPE, ECColors.TECHNETIUM_FOG);
-        registerGas(e, ECElementGasTypes.RUTHENIUM_VAPOR_TYPE, ECColors.RUTHENIUM_FOG);
-        registerGas(e, ECElementGasTypes.RHODIUM_VAPOR_TYPE, ECColors.RHODIUM_FOG);
-        registerGas(e, ECElementGasTypes.PALLADIUM_VAPOR_TYPE, ECColors.PALLADIUM_FOG);
-        registerGas(e, ECElementGasTypes.SILVER_VAPOR_TYPE, ECColors.SILVER_FOG);
-        registerGas(e, ECElementGasTypes.CADMIUM_VAPOR_TYPE, ECColors.CADMIUM_FOG);
-        registerGas(e, ECElementGasTypes.INDIUM_VAPOR_TYPE, ECColors.INDIUM_FOG);
-        registerGas(e, ECElementGasTypes.TIN_VAPOR_TYPE, ECColors.TIN_FOG);
-        registerGas(e, ECElementGasTypes.ANTIMONY_VAPOR_TYPE, ECColors.ANTIMONY_FOG);
-        registerGas(e, ECElementGasTypes.TELLURIUM_VAPOR_TYPE, ECColors.TELLURIUM_FOG);
-        registerGas(e, ECElementGasTypes.IODINE_VAPOR_TYPE, ECColors.IODINE_FOG);
-        registerGas(e, ECElementGasTypes.XENON_GAS_TYPE, ECColors.XENON_FOG);
-        registerGas(e, ECElementGasTypes.CESIUM_VAPOR_TYPE, ECColors.CESIUM_FOG);
-        registerGas(e, ECElementGasTypes.BARIUM_VAPOR_TYPE, ECColors.BARIUM_FOG);
-        registerGas(e, ECElementGasTypes.LANTHANUM_VAPOR_TYPE, ECColors.LANTHANUM_FOG);
-        registerGas(e, ECElementGasTypes.CERIUM_VAPOR_TYPE, ECColors.CERIUM_FOG);
-        registerGas(e, ECElementGasTypes.PRASEODYMIUM_VAPOR_TYPE, ECColors.PRASEODYMIUM_FOG);
-        registerGas(e, ECElementGasTypes.NEODYMIUM_VAPOR_TYPE, ECColors.NEODYMIUM_FOG);
-        registerGas(e, ECElementGasTypes.PROMETHIUM_VAPOR_TYPE, ECColors.PROMETHIUM_FOG);
-        registerGas(e, ECElementGasTypes.SAMARIUM_VAPOR_TYPE, ECColors.SAMARIUM_FOG);
-        registerGas(e, ECElementGasTypes.EUROPIUM_VAPOR_TYPE, ECColors.EUROPIUM_FOG);
-        registerGas(e, ECElementGasTypes.GADOLINIUM_VAPOR_TYPE, ECColors.GADOLINIUM_FOG);
-        registerGas(e, ECElementGasTypes.TERBIUM_VAPOR_TYPE, ECColors.TERBIUM_FOG);
-        registerGas(e, ECElementGasTypes.DYSPROSIUM_VAPOR_TYPE, ECColors.DYSPROSIUM_FOG);
-        registerGas(e, ECElementGasTypes.HOLMIUM_VAPOR_TYPE, ECColors.HOLMIUM_FOG);
-        registerGas(e, ECElementGasTypes.ERBIUM_VAPOR_TYPE, ECColors.ERBIUM_FOG);
-        registerGas(e, ECElementGasTypes.THULIUM_VAPOR_TYPE, ECColors.THULIUM_FOG);
-        registerGas(e, ECElementGasTypes.YTTERBIUM_VAPOR_TYPE, ECColors.YTTERBIUM_FOG);
-        registerGas(e, ECElementGasTypes.LUTETIUM_VAPOR_TYPE, ECColors.LUTETIUM_FOG);
-        registerGas(e, ECElementGasTypes.HAFNIUM_VAPOR_TYPE, ECColors.HAFNIUM_FOG);
-        registerGas(e, ECElementGasTypes.TANTALUM_VAPOR_TYPE, ECColors.TANTALUM_FOG);
-        registerGas(e, ECElementGasTypes.TUNGSTEN_VAPOR_TYPE, ECColors.TUNGSTEN_FOG);
-        registerGas(e, ECElementGasTypes.RHENIUM_VAPOR_TYPE, ECColors.RHENIUM_FOG);
-        registerGas(e, ECElementGasTypes.OSMIUM_VAPOR_TYPE, ECColors.OSMIUM_FOG);
-        registerGas(e, ECElementGasTypes.IRIDIUM_VAPOR_TYPE, ECColors.IRIDIUM_FOG);
-        registerGas(e, ECElementGasTypes.PLATINUM_VAPOR_TYPE, ECColors.PLATINUM_FOG);
-        registerGas(e, ECElementGasTypes.GOLD_VAPOR_TYPE, ECColors.GOLD_FOG);
-        registerGas(e, ECElementGasTypes.MERCURY_VAPOR_TYPE, ECColors.MERCURY_FOG);
-        registerGas(e, ECElementGasTypes.THALLIUM_VAPOR_TYPE, ECColors.THALLIUM_FOG);
-        registerGas(e, ECElementGasTypes.LEAD_VAPOR_TYPE, ECColors.LEAD_FOG);
-        registerGas(e, ECElementGasTypes.BISMUTH_VAPOR_TYPE, ECColors.BISMUTH_FOG);
-        registerGas(e, ECElementGasTypes.POLONIUM_VAPOR_TYPE, ECColors.POLONIUM_FOG);
-        registerGas(e, ECElementGasTypes.ASTATINE_VAPOR_TYPE, ECColors.ASTATINE_FOG);
-        registerGas(e, ECElementGasTypes.RADON_GAS_TYPE, ECColors.RADON_FOG);
-        registerGas(e, ECElementGasTypes.FRANCIUM_VAPOR_TYPE, ECColors.FRANCIUM_FOG);
-        registerGas(e, ECElementGasTypes.RADIUM_VAPOR_TYPE, ECColors.RADIUM_FOG);
-        registerGas(e, ECElementGasTypes.ACTINIUM_VAPOR_TYPE, ECColors.ACTINIUM_FOG);
-        registerGas(e, ECElementGasTypes.THORIUM_VAPOR_TYPE, ECColors.THORIUM_FOG);
-        registerGas(e, ECElementGasTypes.PROTACTINIUM_VAPOR_TYPE, ECColors.PROTACTINIUM_FOG);
-        registerGas(e, ECElementGasTypes.URANIUM_VAPOR_TYPE, ECColors.URANIUM_FOG);
-        registerGas(e, ECElementGasTypes.NEPTUNIUM_VAPOR_TYPE, ECColors.NEPTUNIUM_FOG);
-        registerGas(e, ECElementGasTypes.PLUTONIUM_VAPOR_TYPE, ECColors.PLUTONIUM_FOG);
-        registerGas(e, ECElementGasTypes.AMERICIUM_VAPOR_TYPE, ECColors.AMERICIUM_FOG);
-        registerGas(e, ECElementGasTypes.CURIUM_VAPOR_TYPE, ECColors.CURIUM_FOG);
-        registerGas(e, ECElementGasTypes.BERKELIUM_VAPOR_TYPE, ECColors.BERKELIUM_FOG);
-        registerGas(e, ECElementGasTypes.CALIFORNIUM_VAPOR_TYPE, ECColors.CALIFORNIUM_FOG);
-        registerGas(e, ECElementGasTypes.EINSTEINIUM_VAPOR_TYPE, ECColors.EINSTEINIUM_FOG);
-        registerGas(e, ECElementGasTypes.FERMIUM_VAPOR_TYPE, ECColors.FERMIUM_FOG);
-        registerGas(e, ECElementGasTypes.MENDELEVIUM_VAPOR_TYPE, ECColors.MENDELEVIUM_FOG);
-        registerGas(e, ECElementGasTypes.NOBELIUM_VAPOR_TYPE, ECColors.NOBELIUM_FOG);
-        registerGas(e, ECElementGasTypes.LAWRENCIUM_VAPOR_TYPE, ECColors.LAWRENCIUM_FOG);
-        registerGas(e, ECElementGasTypes.RUTHERFORDIUM_VAPOR_TYPE, ECColors.RUTHERFORDIUM_FOG);
-        registerGas(e, ECElementGasTypes.DUBNIUM_VAPOR_TYPE, ECColors.DUBNIUM_FOG);
-        registerGas(e, ECElementGasTypes.SEABORGIUM_VAPOR_TYPE, ECColors.SEABORGIUM_FOG);
-        registerGas(e, ECElementGasTypes.BOHRIUM_VAPOR_TYPE, ECColors.BOHRIUM_FOG);
-        registerGas(e, ECElementGasTypes.HASSIUM_VAPOR_TYPE, ECColors.HASSIUM_FOG);
-        registerGas(e, ECElementGasTypes.MEITNERIUM_VAPOR_TYPE, ECColors.MEITNERIUM_FOG);
-        registerGas(e, ECElementGasTypes.DARMSTADTIUM_VAPOR_TYPE, ECColors.DARMSTADTIUM_FOG);
-        registerGas(e, ECElementGasTypes.ROENTGENIUM_VAPOR_TYPE, ECColors.ROENTGENIUM_FOG);
-        registerGas(e, ECElementGasTypes.COPERNICIUM_VAPOR_TYPE, ECColors.COPERNICIUM_FOG);
-        registerGas(e, ECElementGasTypes.NIHONIUM_VAPOR_TYPE, ECColors.NIHONIUM_FOG);
-        registerGas(e, ECElementGasTypes.FLEROVIUM_VAPOR_TYPE, ECColors.FLEROVIUM_FOG);
-        registerGas(e, ECElementGasTypes.MOSCOVIUM_VAPOR_TYPE, ECColors.MOSCOVIUM_FOG);
-        registerGas(e, ECElementGasTypes.LIVERMORIUM_VAPOR_TYPE, ECColors.LIVERMORIUM_FOG);
-        registerGas(e, ECElementGasTypes.TENNESSINE_VAPOR_TYPE, ECColors.TENNESSINE_FOG);
-        registerGas(e, ECElementGasTypes.OGANESSON_GAS_TYPE, ECColors.OGANESSON_FOG);
-        registerGas(e, ECElementGasTypes.LONGIUM_VAPOR_TYPE, ECColors.LONGIUM_FOG);
-        registerGas(e, ECElementGasTypes.MYSTERIUM_VAPOR_TYPE, ECColors.MYSTERIUM_FOG);
-    }
-
-    static void registerGas(
-            RegisterClientExtensionsEvent e,
-            DeferredHolder<FluidType, FluidType> type,
-            ECColors.Fog fog
-    ) {
-        e.registerFluidType(
-                new SimpleFluidExtension(
-                        ResourceLocation.withDefaultNamespace("block/water_still"),
-                        ResourceLocation.withDefaultNamespace("block/water_flow"),
-                        fog.color(),
-                        fog.distance()
-                ),
-                type
-        );
+        FluidTypesUtil.registerAll(e, ECElementGasTypes.GAS_TYPES);
     }
 
     static void register(IEventBus eventBus) {
         ECElementGasTypes.GAS_TYPES.register(eventBus);
         GASID.register(eventBus);
         ECIsotopeGases.GASID.register(eventBus);
+        ECCompoundGases.GASID.register(eventBus);
     }
 }

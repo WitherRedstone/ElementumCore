@@ -3,12 +3,33 @@ package com.chinaex123.elementum_core.util;
 import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.init.ECElementFluidTypes;
 import com.chinaex123.elementum_core.init.ECElementGasTypes;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
+import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
 import net.neoforged.neoforge.common.SoundActions;
 import net.neoforged.neoforge.fluids.FluidType;
 import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
 
 public class FluidTypesUtil {
+
+    private static final ResourceLocation WATER_STILL = ResourceLocation.withDefaultNamespace("block/water_still");
+    private static final ResourceLocation WATER_FLOW = ResourceLocation.withDefaultNamespace("block/water_flow");
+
+    public static void registerAll(RegisterClientExtensionsEvent event, DeferredRegister<FluidType> types) {
+        for (DeferredHolder<FluidType, ? extends FluidType> holder : types.getEntries()) {
+            String path = holder.getId().getPath();
+            ECColors.Fog fog = ECColors.FOGS.get(path);
+            if (fog == null) {
+                ElementumCore.LOGGER.warn("流体类型 {} 未在 ECColors.FOGS 中登记颜色，已使用默认雾色", path);
+                fog = ECColors.DEFAULT_FOG;
+            }
+            event.registerFluidType(
+                    new SimpleFluidExtension(WATER_STILL, WATER_FLOW, fog.color(), fog.distance()),
+                    holder
+            );
+        }
+    }
 
     /**
      * @param name            流体名称

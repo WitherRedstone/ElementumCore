@@ -1,6 +1,7 @@
 package com.chinaex123.elementum_core.data;
 
 import com.chinaex123.elementum_core.ElementumCore;
+import com.chinaex123.elementum_core.init.ECAlloys;
 import com.chinaex123.elementum_core.init.ECElementBlocks;
 import com.chinaex123.elementum_core.init.ECMaterialBlocks;
 import com.chinaex123.elementum_core.util.MaterialName;
@@ -17,16 +18,19 @@ public class ModBlockStatesProvider extends BlockStateProvider {
     }
 
     protected void registerStatesAndModels() {
-        // 元素矿石（含原版链接的铁/金矿石会被 ALL_BLOCKS 排除）
+        // 元素矿石
         ECElementBlocks.OreBlocks.ALL_BLOCKS.forEach(this::simpleBlock);
 
-        // 特殊矿物方块（锂云母、磷灰石等）：主世界 / 深层 / 下界 / 末地 四种变体
+        // 特殊矿物方块
         for (ECMaterialBlocks.SpecialOreBlocks ore : ECMaterialBlocks.SpecialOreBlocks.ALL_SPECIAL_ORE_BLOCKS) {
             simpleBlock(ore.ORE);
             simpleBlock(ore.DEEPSLATE_ORE);
             simpleBlock(ore.NETHER_ORE);
             simpleBlock(ore.END_ORE);
         }
+
+        // 合金块（贴图未绘制，画好后取消注释；贴图路径：textures/block/elements/<合金>/<合金>_block.png）
+        // ECAlloys.ALL.forEach(alloy -> simpleBlock(alloy.BLOCK));
     }
 
     private void simpleBlock(DeferredBlock<?> block) {

@@ -1,5 +1,6 @@
 package com.chinaex123.elementum_core.data;
 
+import com.chinaex123.elementum_core.init.ECAlloys;
 import com.chinaex123.elementum_core.init.ECElementBlocks;
 import com.chinaex123.elementum_core.init.ECElementItems;
 import com.chinaex123.elementum_core.init.ECMaterialBlocks;
@@ -21,6 +22,7 @@ import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.Set;
+import java.util.stream.Stream;
 
 public class ModBlockLootTablesProvider extends BlockLootSubProvider {
     public ModBlockLootTablesProvider(HolderLookup.Provider registries) {
@@ -56,12 +58,15 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
             }
         }
 
-        // 特殊矿物方块（锂云母、磷灰石等）：直接掉落自身
         for (ECMaterialBlocks.SpecialOreBlocks specialOre : ECMaterialBlocks.SpecialOreBlocks.ALL_SPECIAL_ORE_BLOCKS) {
             this.dropSelf(specialOre.ORE.get());
             this.dropSelf(specialOre.DEEPSLATE_ORE.get());
             this.dropSelf(specialOre.NETHER_ORE.get());
             this.dropSelf(specialOre.END_ORE.get());
+        }
+
+        for (ECAlloys.Alloy alloy : ECAlloys.ALL) {
+            this.dropSelf(alloy.BLOCK.get());
         }
     }
 
@@ -86,9 +91,8 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
 
     @Override
     protected @NotNull Iterable<Block> getKnownBlocks() {
-        return java.util.stream.Stream.concat(
-                        ECElementBlocks.BLOCKS.getEntries().stream(),
-                        ECMaterialBlocks.BLOCKS.getEntries().stream())
-                .map(Holder::value)::iterator;
+        return Stream.concat(Stream.concat(
+                ECElementBlocks.BLOCKS.getEntries().stream(), ECMaterialBlocks.BLOCKS.getEntries().stream()), ECAlloys.BLOCKS.getEntries().stream()
+        ).map(Holder::value)::iterator;
     }
 }

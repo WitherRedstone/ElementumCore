@@ -1,10 +1,8 @@
 package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
-import com.chinaex123.elementum_core.util.ECColors;
-import com.chinaex123.elementum_core.util.SimpleFluidExtension;
+import com.chinaex123.elementum_core.util.FluidTypesUtil;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.level.block.LiquidBlock;
 import net.minecraft.world.level.material.Fluid;
@@ -443,148 +441,14 @@ public interface ECElementFluids {
     }
 
     static void onRegisterFluidType(RegisterClientExtensionsEvent e) {
-        registerFluidType(e, ECElementFluidTypes.LIQUID_HYDROGEN_TYPE, ECColors.HYDROGEN_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_HELIUM_TYPE, ECColors.HELIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_LITHIUM_TYPE, ECColors.LITHIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_BERYLLIUM_TYPE, ECColors.BERYLLIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_BORON_TYPE, ECColors.BORON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CARBON_TYPE, ECColors.CARBON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_NITROGEN_TYPE, ECColors.NITROGEN_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_OXYGEN_TYPE, ECColors.OXYGEN_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_FLUORINE_TYPE, ECColors.FLUORINE_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_NEON_TYPE, ECColors.NEON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_SODIUM_TYPE, ECColors.SODIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_MAGNESIUM_TYPE, ECColors.MAGNESIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ALUMINUM_TYPE, ECColors.ALUMINUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_SILICON_TYPE, ECColors.SILICON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_PHOSPHORUS_TYPE, ECColors.PHOSPHORUS_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_SULFUR_TYPE, ECColors.SULFUR_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CHLORINE_TYPE, ECColors.CHLORINE_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ARGON_TYPE, ECColors.ARGON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_POTASSIUM_TYPE, ECColors.POTASSIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CALCIUM_TYPE, ECColors.CALCIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_SCANDIUM_TYPE, ECColors.SCANDIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_TITANIUM_TYPE, ECColors.TITANIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_VANADIUM_TYPE, ECColors.VANADIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CHROMIUM_TYPE, ECColors.CHROMIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_MANGANESE_TYPE, ECColors.MANGANESE_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_IRON_TYPE, ECColors.IRON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_COBALT_TYPE, ECColors.COBALT_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_NICKEL_TYPE, ECColors.NICKEL_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_COPPER_TYPE, ECColors.COPPER_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ZINC_TYPE, ECColors.ZINC_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_GALLIUM_TYPE, ECColors.GALLIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_GERMANIUM_TYPE, ECColors.GERMANIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ARSENIC_TYPE, ECColors.ARSENIC_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_SELENIUM_TYPE, ECColors.SELENIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.BROMINE_TYPE, ECColors.BROMINE_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_KRYPTON_TYPE, ECColors.KRYPTON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_RUBIDIUM_TYPE, ECColors.RUBIDIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_STRONTIUM_TYPE, ECColors.STRONTIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_YTTRIUM_TYPE, ECColors.YTTRIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ZIRCONIUM_TYPE, ECColors.ZIRCONIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_NIOBIUM_TYPE, ECColors.NIOBIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_MOLYBDENUM_TYPE, ECColors.MOLYBDENUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_TECHNETIUM_TYPE, ECColors.TECHNETIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_RUTHENIUM_TYPE, ECColors.RUTHENIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_RHODIUM_TYPE, ECColors.RHODIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_PALLADIUM_TYPE, ECColors.PALLADIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_SILVER_TYPE, ECColors.SILVER_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CADMIUM_TYPE, ECColors.CADMIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_INDIUM_TYPE, ECColors.INDIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_TIN_TYPE, ECColors.TIN_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ANTIMONY_TYPE, ECColors.ANTIMONY_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_TELLURIUM_TYPE, ECColors.TELLURIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_IODINE_TYPE, ECColors.IODINE_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_XENON_TYPE, ECColors.XENON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CESIUM_TYPE, ECColors.CESIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_BARIUM_TYPE, ECColors.BARIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_LANTHANUM_TYPE, ECColors.LANTHANUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CERIUM_TYPE, ECColors.CERIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_PRASEODYMIUM_TYPE, ECColors.PRASEODYMIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_NEODYMIUM_TYPE, ECColors.NEODYMIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_PROMETHIUM_TYPE, ECColors.PROMETHIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_SAMARIUM_TYPE, ECColors.SAMARIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_EUROPIUM_TYPE, ECColors.EUROPIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_GADOLINIUM_TYPE, ECColors.GADOLINIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_TERBIUM_TYPE, ECColors.TERBIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_DYSPROSIUM_TYPE, ECColors.DYSPROSIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_HOLMIUM_TYPE, ECColors.HOLMIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ERBIUM_TYPE, ECColors.ERBIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_THULIUM_TYPE, ECColors.THULIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_YTTERBIUM_TYPE, ECColors.YTTERBIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_LUTETIUM_TYPE, ECColors.LUTETIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_HAFNIUM_TYPE, ECColors.HAFNIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_TANTALUM_TYPE, ECColors.TANTALUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_TUNGSTEN_TYPE, ECColors.TUNGSTEN_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_RHENIUM_TYPE, ECColors.RHENIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_OSMIUM_TYPE, ECColors.OSMIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_IRIDIUM_TYPE, ECColors.IRIDIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_PLATINUM_TYPE, ECColors.PLATINUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_GOLD_TYPE, ECColors.GOLD_FOG);
-        registerFluidType(e, ECElementFluidTypes.MERCURY_TYPE, ECColors.MERCURY_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_THALLIUM_TYPE, ECColors.THALLIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_LEAD_TYPE, ECColors.LEAD_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_BISMUTH_TYPE, ECColors.BISMUTH_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_POLONIUM_TYPE, ECColors.POLONIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ASTATINE_TYPE, ECColors.ASTATINE_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_RADON_TYPE, ECColors.RADON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_FRANCIUM_TYPE, ECColors.FRANCIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_RADIUM_TYPE, ECColors.RADIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ACTINIUM_TYPE, ECColors.ACTINIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_THORIUM_TYPE, ECColors.THORIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_PROTACTINIUM_TYPE, ECColors.PROTACTINIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_URANIUM_TYPE, ECColors.URANIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_NEPTUNIUM_TYPE, ECColors.NEPTUNIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_PLUTONIUM_TYPE, ECColors.PLUTONIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_AMERICIUM_TYPE, ECColors.AMERICIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CURIUM_TYPE, ECColors.CURIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_BERKELIUM_TYPE, ECColors.BERKELIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_CALIFORNIUM_TYPE, ECColors.CALIFORNIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_EINSTEINIUM_TYPE, ECColors.EINSTEINIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_FERMIUM_TYPE, ECColors.FERMIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_MENDELEVIUM_TYPE, ECColors.MENDELEVIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_NOBELIUM_TYPE, ECColors.NOBELIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_LAWRENCIUM_TYPE, ECColors.LAWRENCIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_RUTHERFORDIUM_TYPE, ECColors.RUTHERFORDIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_DUBNIUM_TYPE, ECColors.DUBNIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_SEABORGIUM_TYPE, ECColors.SEABORGIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_BOHRIUM_TYPE, ECColors.BOHRIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_HASSIUM_TYPE, ECColors.HASSIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_MEITNERIUM_TYPE, ECColors.MEITNERIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_DARMSTADTIUM_TYPE, ECColors.DARMSTADTIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_ROENTGENIUM_TYPE, ECColors.ROENTGENIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_COPERNICIUM_TYPE, ECColors.COPERNICIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_NIHONIUM_TYPE, ECColors.NIHONIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_FLEROVIUM_TYPE, ECColors.FLEROVIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_MOSCOVIUM_TYPE, ECColors.MOSCOVIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_LIVERMORIUM_TYPE, ECColors.LIVERMORIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_TENNESSINE_TYPE, ECColors.TENNESSINE_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_OGANESSON_TYPE, ECColors.OGANESSON_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_LONGIUM_TYPE, ECColors.LONGIUM_FOG);
-        registerFluidType(e, ECElementFluidTypes.LIQUID_MYSTERIUM_TYPE, ECColors.MYSTERIUM_FOG);
-    }
-
-    static void registerFluidType(
-            RegisterClientExtensionsEvent e,
-            DeferredHolder<FluidType, FluidType> type,
-            ECColors.Fog fog
-    ) {
-        e.registerFluidType(
-                new SimpleFluidExtension(
-                        ResourceLocation.withDefaultNamespace("block/water_still"),
-                        ResourceLocation.withDefaultNamespace("block/water_flow"),
-                        fog.color(),
-                        fog.distance()
-                ),
-                type
-        );
+        FluidTypesUtil.registerAll(e, ECElementFluidTypes.FLUID_TYPES);
     }
 
     static void register(IEventBus eventBus) {
         ECElementFluidTypes.FLUID_TYPES.register(eventBus);
         FLUIDS.register(eventBus);
         ECIsotopeFluids.FLUIDS.register(eventBus);
+        ECCompoundFluids.FLUIDS.register(eventBus);
     }
 
     class FluidHolder {

@@ -2,14 +2,11 @@ package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.fluid.GasFluid;
-import com.chinaex123.elementum_core.util.ECColors;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.material.Fluid;
-import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-import static com.chinaex123.elementum_core.init.ECElementGases.registerGas;
 
 /** 同位素气体 */
 public interface ECIsotopeGases {
@@ -47,21 +44,4 @@ public interface ECIsotopeGases {
     DeferredHolder<Fluid, GasFluid> OGANESSON_294_GAS = GASID.register("oganesson-294_gas", () -> new GasFluid(ECElementGasTypes.OGANESSON_294_TYPE, ECIsotopeItems.OGANESSON_294_BUCKET));
 
 
-    static void onRegisterGasType(RegisterClientExtensionsEvent e) {
-        registerGas(e, ECElementGasTypes.HYDROGEN_2_TYPE, ECColors.HYDROGEN_2_FOG);
-        registerGas(e, ECElementGasTypes.HYDROGEN_3_TYPE, ECColors.HYDROGEN_3_FOG);
-        registerGas(e, ECElementGasTypes.HELIUM_4_TYPE, ECColors.HELIUM_4_FOG);
-        registerGas(e, ECElementGasTypes.NITROGEN_14_TYPE, ECColors.NITROGEN_14_FOG);
-        registerGas(e, ECElementGasTypes.NITROGEN_15_TYPE, ECColors.NITROGEN_15_FOG);
-        registerGas(e, ECElementGasTypes.OXYGEN_18_TYPE, ECColors.OXYGEN_18_FOG);
-        registerGas(e, ECElementGasTypes.NEON_20_TYPE, ECColors.NEON_20_FOG);
-        registerGas(e, ECElementGasTypes.ARGON_40_TYPE, ECColors.ARGON_40_FOG);
-        registerGas(e, ECElementGasTypes.TITANIUM_48_GAS_TYPE, ECColors.TITANIUM_48_GAS_FOG);
-        registerGas(e, ECElementGasTypes.TITANIUM_50_GAS_TYPE, ECColors.TITANIUM_50_GAS_FOG);
-        registerGas(e, ECElementGasTypes.KRYPTON_84_TYPE, ECColors.KRYPTON_84_FOG);
-        registerGas(e, ECElementGasTypes.XENON_132_TYPE, ECColors.XENON_132_FOG);
-        registerGas(e, ECElementGasTypes.RADON_222_TYPE, ECColors.RADON_222_FOG);
-        registerGas(e, ECElementGasTypes.COPERNICIUM_285_GAS_TYPE, ECColors.COPERNICIUM_285_GAS_FOG);
-        registerGas(e, ECElementGasTypes.OGANESSON_294_TYPE, ECColors.OGANESSON_294_FOG);
-    }
 }
