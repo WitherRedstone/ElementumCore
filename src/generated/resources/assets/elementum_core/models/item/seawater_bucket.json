@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket_drip",
+  "flip_gas": false,
+  "fluid": "elementum_core:seawater",
+  "loader": "neoforge:fluid_container"
+}

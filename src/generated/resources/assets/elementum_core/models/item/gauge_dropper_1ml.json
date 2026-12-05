@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "elementum_core:item/gauge_dropper_1ml_empty",
+      "predicate": {
+        "elementum_core:fill": 0.0
+      }
+    },
+    {
+      "model": "elementum_core:item/gauge_dropper_1ml_1",
+      "predicate": {
+        "elementum_core:fill": 0.001
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "elementum_core:item/labware/gauge_dropper_1ml"
+  }
+}

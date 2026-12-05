@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/labware/graduated_cylinder_25ml_fluid_2",
+    "layer1": "elementum_core:item/labware/graduated_cylinder_25ml"
+  }
+}

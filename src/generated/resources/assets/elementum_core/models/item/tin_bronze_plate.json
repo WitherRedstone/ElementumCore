@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/alloy/tin_bronze/tin_bronze_plate"
+  }
+}

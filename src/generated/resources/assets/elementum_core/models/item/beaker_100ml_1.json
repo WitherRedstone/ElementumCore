@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/labware/beaker_100ml_fluid_1",
+    "layer1": "elementum_core:item/labware/beaker_100ml"
+  }
+}

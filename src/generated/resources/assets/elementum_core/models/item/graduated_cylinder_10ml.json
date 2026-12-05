@@ -1,0 +1,62 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/labware/graduated_cylinder_10ml"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "elementum_core:fill": 0.0
+      },
+      "model": "elementum_core:item/graduated_cylinder_10ml_empty"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.125
+      },
+      "model": "elementum_core:item/graduated_cylinder_10ml_1"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.25
+      },
+      "model": "elementum_core:item/graduated_cylinder_10ml_2"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.375
+      },
+      "model": "elementum_core:item/graduated_cylinder_10ml_3"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.5
+      },
+      "model": "elementum_core:item/graduated_cylinder_10ml_4"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.625
+      },
+      "model": "elementum_core:item/graduated_cylinder_10ml_5"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.75
+      },
+      "model": "elementum_core:item/graduated_cylinder_10ml_6"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.875
+      },
+      "model": "elementum_core:item/graduated_cylinder_10ml_7"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 1.0
+      },
+      "model": "elementum_core:item/graduated_cylinder_10ml_8"
+    }
+  ]
+}

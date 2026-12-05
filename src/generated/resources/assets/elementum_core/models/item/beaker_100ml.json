@@ -1,0 +1,62 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/labware/beaker_100ml"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "elementum_core:fill": 0.0
+      },
+      "model": "elementum_core:item/beaker_100ml_empty"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.125
+      },
+      "model": "elementum_core:item/beaker_100ml_1"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.25
+      },
+      "model": "elementum_core:item/beaker_100ml_2"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.375
+      },
+      "model": "elementum_core:item/beaker_100ml_3"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.5
+      },
+      "model": "elementum_core:item/beaker_100ml_4"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.625
+      },
+      "model": "elementum_core:item/beaker_100ml_5"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.75
+      },
+      "model": "elementum_core:item/beaker_100ml_6"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.875
+      },
+      "model": "elementum_core:item/beaker_100ml_7"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 1.0
+      },
+      "model": "elementum_core:item/beaker_100ml_8"
+    }
+  ]
+}

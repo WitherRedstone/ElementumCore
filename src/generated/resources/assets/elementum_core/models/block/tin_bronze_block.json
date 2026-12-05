@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "elementum_core:block/alloy/tin_bronze/tin_bronze_block"
+  }
+}

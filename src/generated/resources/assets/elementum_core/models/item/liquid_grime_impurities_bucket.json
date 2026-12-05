@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket_drip",
+  "flip_gas": false,
+  "fluid": "elementum_core:liquid_grime_impurities",
+  "loader": "neoforge:fluid_container"
+}

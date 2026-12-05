@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket",
+  "flip_gas": true,
+  "fluid": "elementum_core:ethylene_oxide",
+  "loader": "neoforge:fluid_container"
+}

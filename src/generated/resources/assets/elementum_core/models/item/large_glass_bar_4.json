@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/labware/large_glass_bar_fluid_4",
+    "layer1": "elementum_core:item/labware/large_glass_bar"
+  }
+}

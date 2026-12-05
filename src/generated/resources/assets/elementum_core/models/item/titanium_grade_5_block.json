@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "elementum_core:block/alloy/titanium_grade_5/titanium_grade_5_block"
+  }
+}

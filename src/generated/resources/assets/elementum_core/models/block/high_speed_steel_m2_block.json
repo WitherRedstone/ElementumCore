@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "elementum_core:block/alloy/high_speed_steel_m2/high_speed_steel_m2_block"
+  }
+}

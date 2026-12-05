@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/alloy/aluminum_7075/aluminum_7075_dust"
+  }
+}

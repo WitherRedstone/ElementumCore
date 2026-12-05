@@ -1,0 +1,6 @@
+{
+  "parent": "neoforge:item/bucket_drip",
+  "flip_gas": false,
+  "fluid": "elementum_core:liquefied_petroleum_gas",
+  "loader": "neoforge:fluid_container"
+}

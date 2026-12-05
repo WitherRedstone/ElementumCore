@@ -1,0 +1,62 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/labware/large_glass_bar"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "elementum_core:fill": 0.0
+      },
+      "model": "elementum_core:item/large_glass_bar_empty"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.125
+      },
+      "model": "elementum_core:item/large_glass_bar_1"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.25
+      },
+      "model": "elementum_core:item/large_glass_bar_2"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.375
+      },
+      "model": "elementum_core:item/large_glass_bar_3"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.5
+      },
+      "model": "elementum_core:item/large_glass_bar_4"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.625
+      },
+      "model": "elementum_core:item/large_glass_bar_5"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.75
+      },
+      "model": "elementum_core:item/large_glass_bar_6"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 0.875
+      },
+      "model": "elementum_core:item/large_glass_bar_7"
+    },
+    {
+      "predicate": {
+        "elementum_core:fill": 1.0
+      },
+      "model": "elementum_core:item/large_glass_bar_8"
+    }
+  ]
+}

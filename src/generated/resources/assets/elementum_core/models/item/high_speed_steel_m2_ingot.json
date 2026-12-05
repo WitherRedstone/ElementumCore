@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/alloy/high_speed_steel_m2/high_speed_steel_m2_ingot"
+  }
+}
