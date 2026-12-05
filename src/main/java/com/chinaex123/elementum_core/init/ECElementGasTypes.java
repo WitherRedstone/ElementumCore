@@ -297,6 +297,8 @@ public interface ECElementGasTypes {
     DeferredHolder<FluidType, FluidType> ETHANE_GAS_TYPE = registerGas("ethane_gas", 0, 0, -1356, 293, 9, 0.014, false, false, false, false, false, false, false);
     /** 乙烯 */
     DeferredHolder<FluidType, FluidType> ETHYLENE_GAS_TYPE = registerGas("ethylene_gas", 0, 0, -1260, 293, 10, 0.014, false, false, false, false, false, false, false);
+    /** 环氧乙烷 */
+    DeferredHolder<FluidType, FluidType> ETHYLENE_OXIDE_GAS_TYPE = registerGas("ethylene_oxide_gas", 0, 0, -882, 284, 12, 0.014, false, false, false, false, false, false, false);
     /** 丙烷 */
     DeferredHolder<FluidType, FluidType> PROPANE_GAS_TYPE = registerGas("propane_gas", 0, 0, -2009, 293, 8, 0.014, false, false, false, false, false, false, false);
     /** 正丁烷 */
@@ -334,4 +336,11 @@ public interface ECElementGasTypes {
     /** 中子流 */
     DeferredHolder<FluidType, FluidType> NEUTRON_FLUX_GAS_TYPE = registerGas("neutron_flux_gas", 0, 0, -1, 293, 6, 0.014, false, false, false, false, false, false, false);
 
+    // ==================== 材料气体 ====================
+    /** 水蒸气 */
+    DeferredHolder<FluidType, FluidType> STEAM_GAS_TYPE = registerGas("steam_gas", 0, 0, -600, 373, 13, 0.014, false, false, false, false, false, false, false);
+    /** 乙醇 */
+    DeferredHolder<FluidType, FluidType> ETHANOL_GAS_TYPE = registerGas("ethanol_gas", 0, 0, -785, 351, 12, 0.014, false, false, false, false, false, false, false);
+    /** 气态尘垢杂质 */
+    DeferredHolder<FluidType, FluidType> GRIME_IMPURITIES_GAS_TYPE = registerGas("grime_impurities_gas", 0, 0, -1400, 293, 40, 0.014, false, false, false, false, false, false, false);
 }

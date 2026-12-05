@@ -6,10 +6,14 @@ import com.chinaex123.elementum_core.util.MaterialName;
 import com.chinaex123.elementum_core.util.ModelProviderUtil;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.packs.PackType;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.client.model.generators.ItemModelBuilder;
 import net.neoforged.neoforge.client.model.generators.ItemModelProvider;
+import net.neoforged.neoforge.client.model.generators.ModelFile;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 
@@ -23,7 +27,7 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ECElementItems.OreItems.ALL_ITEMS.forEach(this::basicMaterialItem);
         ECElementBlocks.OreBlocks.ALL_ITEMS.forEach(this::blockItem);
 
-        // ==================== 材料 ====================
+        // ==================== 气瓶 ====================
         basicItem(ECMaterialItems.GAS_CYLINDER.get());
         gasCylinderItem(ECMaterialItems.HYDROGEN_CYLINDER);
         gasCylinderItem(ECMaterialItems.HELIUM_CYLINDER);
@@ -37,22 +41,33 @@ public class ModItemModelsProvider extends ItemModelProvider {
         gasCylinderItem(ECMaterialItems.XENON_CYLINDER);
         gasCylinderItem(ECMaterialItems.RADON_CYLINDER);
         gasCylinderItem(ECMaterialItems.OGANESSON_CYLINDER);
-
-//        basicItem(ECMaterialItems.HELIUM_NUCLEI.get());
-//        basicItem(ECMaterialItems.DEUTERON.get());
-//        basicItem(ECMaterialItems.TRITON.get());
-//        basicItem(ECMaterialItems.PROTON_BEAM.get());
-//        basicItem(ECMaterialItems.TRITIUM_NUCLEUS.get());
-//        basicItem(ECMaterialItems.HELIUM_4_NUCLEUS.get());
-//        basicItem(ECMaterialItems.D_T_NEUTRON_SOURCE.get());
-
+        // ==================== 实验器皿 ====================
+        labwareItem(ECMaterialItems.GAUGE_DROPPER_1ML);
+        labwareItem(ECMaterialItems.GRADUATED_CYLINDER_5ML);
+        labwareItem(ECMaterialItems.GRADUATED_CYLINDER_10ML);
+        labwareItem(ECMaterialItems.GRADUATED_CYLINDER_25ML);
+        labwareItem(ECMaterialItems.BEAKER_50ML);
+        labwareItem(ECMaterialItems.BEAKER_100ML);
+        labwareItem(ECMaterialItems.BEAKER_250ML);
+        labwareItem(ECMaterialItems.BEAKER_500ML);
+        labwareItem(ECMaterialItems.GLASS_BAR);
+        labwareItem(ECMaterialItems.LARGE_GLASS_BAR);
+        // ==================== 核素 ====================
+materialItem(ECMaterialItems.HELIUM_NUCLEI);
+materialItem(ECMaterialItems.DEUTERON);
+materialItem(ECMaterialItems.TRITON);
+materialItem(ECMaterialItems.PROTON_BEAM);
+materialItem(ECMaterialItems.TRITIUM_NUCLEUS);
+materialItem(ECMaterialItems.HELIUM_4_NUCLEUS);
+materialItem(ECMaterialItems.D_T_NEUTRON_SOURCE);
+        // ==================== 精矿 ====================
 //        basicConcentrateItem(ECMaterialItems.NICKEL_CONCENTRATE.get());
 //        basicConcentrateItem(ECMaterialItems.COPPER_CONCENTRATE.get());
 //        basicConcentrateItem(ECMaterialItems.ZINC_CONCENTRATE.get());
 //        basicConcentrateItem(ECMaterialItems.SILVER_CONCENTRATE.get());
 //        basicConcentrateItem(ECMaterialItems.ANTIMONY_CONCENTRATE.get());
 //        basicConcentrateItem(ECMaterialItems.PLATINUM_CONCENTRATE.get());
-
+        // ==================== 靶材 ====================
 //        basicTargetItem(ECMaterialItems.TARGET_MATERIAL_LITHIUM_7);
 //        basicTargetItem(ECMaterialItems.TARGET_MATERIAL_CALCIUM_DUST);
 //        basicTargetItem(ECMaterialItems.TARGET_MATERIAL_CHROMIUM_DUST);
@@ -84,6 +99,174 @@ public class ModItemModelsProvider extends ItemModelProvider {
 //        basicTargetItem(ECMaterialItems.TARGET_MATERIAL_EINSTEINIUM_253);
 //        basicTargetItem(ECMaterialItems.TARGET_MATERIAL_EINSTEINIUM_254);
 //        basicTargetItem(ECMaterialItems.TARGET_MATERIAL_TRITIUM_NUCLEUS);
+        // ==================== 材料 ====================
+        materialItem(ECMaterialItems.RUBBER);
+        materialItem(ECMaterialItems.T_BAMBP);
+        materialItem(ECMaterialItems.BIOMASS);
+        materialItem(ECMaterialItems.TREE_BARK);
+        materialItem(ECMaterialItems.GRIME_IMPURITIES);
+        materialItem(ECMaterialItems.RARE_EARTH);
+        materialItem(ECMaterialItems.RARE_EARTH_CHLORIDE);
+        materialItem(ECMaterialItems.LANTHANUM_RARE_EARTH);
+        materialItem(ECMaterialItems.CERIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.PRASEODYMIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.NEODYMIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.SAMARIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.EUROPIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.GADOLINIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.TERBIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.DYSPROSIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.HOLMIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.ERBIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.THULIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.YTTERBIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.LUTETIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.THORIUM_RARE_EARTH);
+        materialItem(ECMaterialItems.STERILE_NEUTRINO);
+
+        // ==================== 化工材料 ====================
+        materialItem(ECMaterialItems.BIPHENYL_2_OL);
+        materialItem(ECMaterialItems.COMPLEXING_AGENT);
+        materialItem(ECMaterialItems.MONOCRYSTALLINE_SILICON_STICK_PURE);
+        materialItem(ECMaterialItems.CURED_RUBBER);
+        materialItem(ECMaterialItems.POLYVINYL_CHLORIDE);
+        materialItem(ECMaterialItems.NUCLEAR_FUEL_ROD);
+        materialItem(ECMaterialItems.NUCLEAR_FUEL_ROD_U_PU_NP);
+        materialItem(ECMaterialItems.TANNIC_ACID);
+        materialItem(ECMaterialItems.TANNIC_ACID_GERMANIUM_COMPLEX);
+        materialItem(ECMaterialItems.JAROSITE);
+        materialItem(ECMaterialItems.RARE_EARTH_EARTH_HYDROXIDE);
+        materialItem(ECMaterialItems.RESIN);
+        materialItem(ECMaterialItems.ION_EXCHANGE_RESIN);
+        materialItem(ECMaterialItems.DIAMMONIUM_PHOSPHATE);
+        // materialItem(ECMaterialItems.UREA);
+        // materialItem(ECMaterialItems.SODIUM_TUNGSTATE);
+        materialItem(ECMaterialItems.CALCIUM_TUNGSTATE);
+        materialItem(ECMaterialItems.CRUDE_TUNGSTIC_ACID);
+        materialItem(ECMaterialItems.AMMONIUM_PARATUNGSTATE);
+        materialItem(ECMaterialItems.TUNGSTEN_OXIDE);
+        materialItem(ECMaterialItems.TUNGSTEN_CARBIDE);
+        // ==================== 元素块 ====================
+        basicElementBlockItem(ECMaterialBlocks.HYDROGEN_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.HELIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.LITHIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.BERYLLIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.BORON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.CARBON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.NITROGEN_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.OXYGEN_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.FLUORINE_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.NEON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.SODIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.MAGNESIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ALUMINUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.SILICON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.PHOSPHORUS_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.SULFUR_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.CHLORINE_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ARGON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.POTASSIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.CALCIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.SCANDIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.TITANIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.VANADIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.CHROMIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.MANGANESE_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.IRON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.COBALT_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.NICKEL_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.COPPER_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ZINC_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.GALLIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.GERMANIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ARSENIC_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.SELENIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.BROMINE_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.KRYPTON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.RUBIDIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.STRONTIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.YTTRIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ZIRCONIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.NIOBIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.MOLYBDENUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.TECHNETIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.RUTHENIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.RHODIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.PALLADIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.SILVER_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.CADMIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.INDIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.TIN_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ANTIMONY_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.TELLURIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.IODINE_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.XENON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.CESIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.BARIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.LANTHANUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.CERIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.PRASEODYMIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.NEODYMIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.PROMETHIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.SAMARIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.EUROPIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.GADOLINIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.TERBIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.DYSPROSIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.HOLMIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ERBIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.THULIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.YTTERBIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.LUTETIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.HAFNIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.TANTALUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.TUNGSTEN_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.RHENIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.OSMIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.IRIDIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.PLATINUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.GOLD_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.MERCURY_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.THALLIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.LEAD_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.BISMUTH_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.POLONIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ASTATINE_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.RADON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.FRANCIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.RADIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ACTINIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.THORIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.PROTACTINIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.URANIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.NEPTUNIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.PLUTONIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.AMERICIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.CURIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.BERKELIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.CALIFORNIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.EINSTEINIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.FERMIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.MENDELEVIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.NOBELIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.LAWRENCIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.RUTHERFORDIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.DUBNIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.SEABORGIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.BOHRIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.HASSIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.MEITNERIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.DARMSTADTIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.ROENTGENIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.COPERNICIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.NIHONIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.FLEROVIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.MOSCOVIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.LIVERMORIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.TENNESSINE_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.OGANESSON_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.LONGIUM_ELEMENT);
+        basicElementBlockItem(ECMaterialBlocks.MYSTERIUM_ELEMENT);
 
 
         // ==================== 同位素 ====================
@@ -391,12 +574,6 @@ public class ModItemModelsProvider extends ItemModelProvider {
 //        basicCompoundItem(ECCompoundItems.HAFNIUM_OXYCHLORIDE);
 //        basicCompoundItem(ECCompoundItems.TANTALUM_HYDROXIDE);
 //        basicCompoundItem(ECCompoundItems.TANTALUM_PENTOXIDE);
-//        basicCompoundItem(ECCompoundItems.SODIUM_TUNGSTATE);
-//        basicCompoundItem(ECCompoundItems.CALCIUM_TUNGSTATE);
-//        basicCompoundItem(ECCompoundItems.CRUDE_TUNGSTIC_ACID);
-//        basicCompoundItem(ECCompoundItems.AMMONIUM_PARATUNGSTATE);
-//        basicCompoundItem(ECCompoundItems.TUNGSTEN_OXIDE);
-//        basicCompoundItem(ECCompoundItems.TUNGSTEN_CARBIDE);
 //        basicCompoundItem(ECCompoundItems.RHENIUM_HEPTOXIDE);
 //        basicCompoundItem(ECCompoundItems.RHENIUM_DIOXIDE);
 //        basicCompoundItem(ECCompoundItems.THALLIUM_RICH_FUME);
@@ -501,25 +678,7 @@ public class ModItemModelsProvider extends ItemModelProvider {
 //        basicCompoundItem(ECCompoundItems.MYSTERIUM_OXALATE);
 //        basicCompoundItem(ECCompoundItems.MYSTERIUM_DIFLUORIDE);
 //        basicCompoundItem(ECCompoundItems.OXALIC_ACID);
-//        basicCompoundItem(ECCompoundItems.BIPHENYL_2_OL);
-//        basicCompoundItem(ECCompoundItems.ASPHALT);
-//        basicCompoundItem(ECCompoundItems.COMPLEXING_AGENT);
-//        basicCompoundItem(ECCompoundItems.COMBUSTIBLE_ICE);
-//        basicCompoundItem(ECCompoundItems.MONOCRYSTALLINE_SILICON_STICK_PURE);
-//        basicCompoundItem(ECCompoundItems.CURED_RUBBER);
-//        basicCompoundItem(ECCompoundItems.POLYVINYL_CHLORIDE);
-//        basicCompoundItem(ECCompoundItems.ION_EXCHANGE_RESIN);
-//        basicCompoundItem(ECCompoundItems.NUCLEAR_FUEL_ROD);
-//        basicCompoundItem(ECCompoundItems.NUCLEAR_FUEL_ROD_U_PU_NP);
-//        basicCompoundItem(ECCompoundItems.TANNIC_ACID);
-//        basicCompoundItem(ECCompoundItems.TANNIC_ACID_GERMANIUM_COMPLEX);
 //        basicCompoundItem(ECCompoundItems.INSOLUBLE_RESIDUE_IR_RH_RU_OS);
-//        basicCompoundItem(ECCompoundItems.JAROSITE);
-//        basicCompoundItem(ECCompoundItems.RARE_EARTH_EARTH_HYDROXIDE);
-//        basicCompoundItem(ECCompoundItems.RESIN);
-//        basicCompoundItem(ECCompoundItems.DIAMMONIUM_PHOSPHATE);
-//        basicCompoundItem(ECCompoundItems.UREA);
-//        basicCompoundItem(ECCompoundItems.DRY_ICE);
 
 
         // ==================== 120个元素流体桶材质 ====================
@@ -723,7 +882,6 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ModelProviderUtil.bucketFluids(ECCompoundItems.HAFNIUM_TETRACHLORIDE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.FLUOROTANTALIC_ACID_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.TANTALUM_CONTAINING_SOLUTION_BUCKET, this);
-        ModelProviderUtil.bucketFluids(ECCompoundItems.AMMONIUM_TUNGSTATE_SOLUTION_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.CHLOROPLATINIC_ACID_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.LIQUID_MERCURY_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.THALLIUM_SULFATE_SOLUTION_BUCKET, this);
@@ -756,12 +914,6 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ModelProviderUtil.bucketFluids(ECCompoundItems.OGANESSON_NITRATE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.LONGIUM_NITRATE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.MYSTERIUM_NITRATE_BUCKET, this);
-        ModelProviderUtil.bucketFluids(ECCompoundItems.LIQUEFIED_AMMONIA_BUCKET, this);
-        ModelProviderUtil.bucketFluids(ECCompoundItems.NITRIC_ACID_BUCKET, this);
-        ModelProviderUtil.bucketFluids(ECCompoundItems.DILUTE_NITRIC_ACID_BUCKET, this);
-        ModelProviderUtil.bucketFluids(ECCompoundItems.CONCENTRATED_NITRIC_ACID_BUCKET, this);
-        ModelProviderUtil.bucketFluids(ECCompoundItems.AQUA_REGIA_BUCKET, this);
-        ModelProviderUtil.bucketFluids(ECCompoundItems.ETHYLENE_OXIDE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.ETHYLENE_GLYCOL_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.ALCOHOL_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.ALCOHOL_95_BUCKET, this);
@@ -786,9 +938,28 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ModelProviderUtil.bucketFluids(ECCompoundItems.METHYL_ISOBUTYL_KETONE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.ACETONE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.TRIBUTYL_PHOSPHATE_BUCKET, this);
-        ModelProviderUtil.bucketFluids(ECCompoundItems.RARE_EARTH_CHLORIDE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.P507_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.HIGH_LEVEL_LIQUID_WASTE_BUCKET, this);
+
+
+        // ==================== 材料液体 ====================
+        ModelProviderUtil.bucketFluids(ECMaterialItems.HEAVY_OXYGEN_WATER_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.SEAWATER_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.BRINE_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.LIQUID_AIR_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.NUCLEAR_WASTE_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.PETROLEUM_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.LIQUEFIED_PETROLEUM_GAS_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.ASPHALT_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.LIQUID_ETHYLENE_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.DICHLOROETHANE_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.LIQUEFIED_AMMONIA_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.NITRIC_ACID_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.DILUTE_NITRIC_ACID_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.CONCENTRATED_NITRIC_ACID_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.AQUA_REGIA_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.AMMONIUM_TUNGSTATE_SOLUTION_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.LIQUID_GRIME_IMPURITIES_BUCKET, this);
 
 
         // ==================== 120个元素气体桶材质 ====================
@@ -933,6 +1104,7 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ModelProviderUtil.bucketGas(ECCompoundItems.METHANE_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.ETHANE_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.ETHYLENE_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECCompoundItems.ETHYLENE_OXIDE_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.PROPANE_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.N_BUTANE_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.CARBON_MONOXIDE_GAS_BUCKET, this);
@@ -946,22 +1118,32 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ModelProviderUtil.bucketGas(ECCompoundItems.CESIUM_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.EUROPIUM_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.MERCURY_GAS_BUCKET, this);
-        ModelProviderUtil.bucketGas(ECCompoundItems.AMMONIA_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.PETROLEUM_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.NATURAL_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.D_T_FUEL_GAS_BUCKET, this);
         ModelProviderUtil.bucketGas(ECCompoundItems.NEUTRON_FLUX_GAS_BUCKET, this);
 
-        // ==================== 合金材料（贴图未绘制，画好后取消注释） ====================
-        // 贴图路径：textures/item/elements/<合金>/<物品>.png、textures/block/elements/<合金>/<方块>.png
-        // ECAlloys.ALL_ITEMS.forEach(item -> {
-        //     if (item.getId().getPath().endsWith("_block")) {
-        //         blockItem(item);
-        //     } else {
-        //         basicMaterialItem(item);
-        //     }
-        // });
+        // ==================== 材料气体 ====================
+        ModelProviderUtil.bucketGas(ECMaterialItems.STEAM_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECMaterialItems.ETHANOL_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECMaterialItems.AMMONIA_GAS_BUCKET, this);
+        ModelProviderUtil.bucketGas(ECMaterialItems.GRIME_IMPURITIES_GAS_BUCKET, this);
 
+        // ==================== 合金材料 ====================
+        ECAlloys.ALL_ITEMS.forEach(item -> {
+            if (item.getId().getPath().endsWith("_block")) {
+                alloyBlockItem(item);
+            } else {
+                basicAlloyItem(item);
+            }
+        });
+
+    }
+
+    private void materialItem(DeferredItem<?> item) {
+        String itemName = item.getId().getPath();
+        this.withExistingParent(itemName, ResourceLocation.withDefaultNamespace("item/generated"))
+                .texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "item/materials/" + itemName));
     }
 
     private void basicMaterialItem(DeferredItem<?> item) {
@@ -972,14 +1154,31 @@ public class ModItemModelsProvider extends ItemModelProvider {
         builder.texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "item/elements/" + materialName + "/" + itemName));
     }
 
+    private void basicAlloyItem(DeferredItem<?> item) {
+        String itemName = item.getId().getPath();
+        String materialName = MaterialName.extractMaterialName(itemName);
+
+        ItemModelBuilder builder = withExistingParent(itemName, ResourceLocation.withDefaultNamespace("item/generated"));
+        builder.texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "item/alloy/" + materialName + "/" + itemName));
+    }
+
+    private void alloyBlockItem(DeferredItem<?> item) {
+        String itemName = item.getId().getPath();
+        String materialName = MaterialName.extractBlockMaterialName(itemName);
+
+        ItemModelBuilder builder = withExistingParent(itemName, ResourceLocation.withDefaultNamespace("block/cube_all"));
+        builder.texture("all", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "block/alloy/" + materialName + "/" + itemName));
+    }
+
     private void blockItem(DeferredItem<?> item) {
         String itemName = item.getId().getPath();
         String materialName = MaterialName.extractBlockMaterialName(itemName);
 
         ItemModelBuilder builder = withExistingParent(itemName, ResourceLocation.withDefaultNamespace("block/cube_all"));
-        builder.texture("all", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "block/elements/" + materialName + "/" + itemName));
+        ResourceLocation special = ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "block/special/" + materialName + "/" + itemName);
+        ResourceLocation elements = ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "block/elements/" + materialName + "/" + itemName);
+        builder.texture("all", this.existingFileHelper.exists(special, PackType.CLIENT_RESOURCES, ".png", "textures") ? special : elements);
     }
-
 
     private void gasCylinderItem(DeferredHolder<Item, ? extends Item> item) {
         String itemName = item.getId().getPath();
@@ -987,6 +1186,44 @@ public class ModItemModelsProvider extends ItemModelProvider {
 
         ItemModelBuilder builder = withExistingParent(itemName, ResourceLocation.withDefaultNamespace("item/generated"));
         builder.texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "item/elements/" + materialName + "/" + itemName));
+    }
+
+    private static int labwareFillSteps(String itemName) {
+        return "gauge_dropper_1ml".equals(itemName) ? 1 : 8;
+    }
+
+    private void labwareItem(DeferredItem<?> item) {
+        String itemName = item.getId().getPath();
+        ResourceLocation base = ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "item/labware/" + itemName);
+
+        withExistingParent(itemName + "_empty", ResourceLocation.withDefaultNamespace("item/generated"))
+                .texture("layer0", base);
+
+        ItemModelBuilder main = withExistingParent(itemName, ResourceLocation.withDefaultNamespace("item/generated"));
+        main.texture("layer0", base);
+
+        ResourceLocation firstFluid = ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID,
+                "item/labware/" + itemName + "_fluid_1");
+        if (!this.existingFileHelper.exists(firstFluid, PackType.CLIENT_RESOURCES, ".png", "textures")) {
+            return;
+        }
+
+        int steps = labwareFillSteps(itemName);
+        for (int step = 1; step <= steps; step++) {
+            withExistingParent(itemName + "_" + step, ResourceLocation.withDefaultNamespace("item/generated"))
+                    .texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID,
+                            "item/labware/" + itemName + "_fluid_" + step))
+                    .texture("layer1", base);
+        }
+
+        main.override()
+                .predicate(ElementumCore.id("fill"), 0.0F)
+                .model(new ModelFile.UncheckedModelFile(ElementumCore.id("item/" + itemName + "_empty")));
+        for (int step = 1; step <= steps; step++) {
+            float threshold = steps == 1 ? 0.001F : (float) step / steps;
+            main.override().predicate(ElementumCore.id("fill"), threshold)
+                    .model(new ModelFile.UncheckedModelFile(ElementumCore.id("item/" + itemName + "_" + step)));
+        }
     }
 
     private void basicIsotopeItem(DeferredItem<?> item) {
@@ -1011,5 +1248,11 @@ public class ModItemModelsProvider extends ItemModelProvider {
         String itemName = item.getId().getPath();
         ItemModelBuilder builder = withExistingParent(itemName, ResourceLocation.withDefaultNamespace("item/generated"));
         builder.texture("layer0", ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "item/concentrate/" + itemName));
+    }
+
+    private void basicElementBlockItem(DeferredBlock<? extends Block> block) {
+        String blockName = block.getId().getPath();
+        getBuilder(blockName).parent(new ModelFile.UncheckedModelFile(
+                ResourceLocation.fromNamespaceAndPath(ElementumCore.MODID, "block/" + blockName)));
     }
 }

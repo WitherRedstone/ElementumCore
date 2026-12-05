@@ -577,7 +577,6 @@ public class ECColors {
     /** 磷酸三丁酯 */
     public static final Fog TRIBUTYL_PHOSPHATE_FOG = new Fog(0xE8E6D0, 2.0f);
     /** 氯化稀土 */
-    public static final Fog RARE_EARTH_CHLORIDE_FOG = new Fog(0xE0D8B0, 2.0f);
     /** 乙基己基磷酸单-2-乙基己酯 */
     public static final Fog P507_FOG = new Fog(0xE6E0BC, 2.0f);
     /** 高放废液 */
@@ -632,6 +631,23 @@ public class ECColors {
 
     // ==================== 流体客户端扩展配色表 ====================
     /** 未登记的流体使用的兜底雾（同时作为桶内流体的 tint 色） */
+
+    // ==================== 材料液体/气体 ====================
+    public static final Fog HEAVY_OXYGEN_WATER_FOG = new Fog(0xDCE8F0, 2.0f);
+    public static final Fog SEAWATER_FOG = new Fog(0x2F5F7A, 2.0f);
+    public static final Fog BRINE_FOG = new Fog(0xC9D6DC, 2.0f);
+    public static final Fog LIQUID_AIR_FOG = new Fog(0xC8DDF0, 2.0f);
+    public static final Fog NUCLEAR_WASTE_FOG = new Fog(0x7FCB6A, 2.0f);
+    public static final Fog PETROLEUM_FOG = new Fog(0x2E2A22, 2.0f);
+    public static final Fog LIQUEFIED_PETROLEUM_GAS_FOG = new Fog(0xE0D2A8, 2.0f);
+    /** 尘垢杂质（液态与气态同色） */
+    public static final Fog GRIME_IMPURITIES_FOG = new Fog(0x474747, 2.0f);
+    public static final Fog ASPHALT_FOG = new Fog(0x1E1A17, 2.0f);
+    public static final Fog LIQUID_ETHYLENE_FOG = new Fog(0xD8E4F2, 2.0f);
+    public static final Fog DICHLOROETHANE_FOG = new Fog(0xDCE6EC, 2.0f);
+    public static final Fog STEAM_GAS_FOG = new Fog(0xF0F4F6, 2.0f);
+    public static final Fog ETHANOL_GAS_FOG = new Fog(0xE6EEF2, 2.0f);
+
     public static final Fog DEFAULT_FOG = new Fog(0xFFFFFF, 2.0f);
 
     /** 流体类型注册名 → 雾色/雾距。新增流体时在此登记一行即可，颜色可自由修改。 */
@@ -875,7 +891,7 @@ public class ECColors {
         m.put("dilute_nitric_acid", DILUTE_NITRIC_ACID_FOG);
         m.put("concentrated_nitric_acid", CONCENTRATED_NITRIC_ACID_FOG);
         m.put("aqua_regia", AQUA_REGIA_FOG);
-        m.put("ethylene_oxide", ETHYLENE_OXIDE_FOG);
+        m.put("ethylene_oxide_gas", ETHYLENE_OXIDE_FOG);
         m.put("ethylene_glycol", ETHYLENE_GLYCOL_FOG);
         m.put("alcohol", ALCOHOL_FOG);
         m.put("alcohol_95", ALCOHOL_95_FOG);
@@ -900,7 +916,6 @@ public class ECColors {
         m.put("methyl_isobutyl_ketone", METHYL_ISOBUTYL_KETONE_FOG);
         m.put("acetone", ACETONE_FOG);
         m.put("tributyl_phosphate", TRIBUTYL_PHOSPHATE_FOG);
-        m.put("rare_earth_chloride", RARE_EARTH_CHLORIDE_FOG);
         m.put("p507", P507_FOG);
         m.put("high_level_liquid_waste", HIGH_LEVEL_LIQUID_WASTE_FOG);
         m.put("hydrogen_gas", HYDROGEN_FOG);
@@ -1060,6 +1075,22 @@ public class ECColors {
         m.put("natural_gas", NATURAL_GAS_FOG);
         m.put("d_t_fuel_gas", D_T_FUEL_GAS_FOG);
         m.put("neutron_flux_gas", NEUTRON_FLUX_GAS_FOG);
+
+        // 材料液体/气体
+        m.put("heavy_oxygen_water", HEAVY_OXYGEN_WATER_FOG);
+        m.put("seawater", SEAWATER_FOG);
+        m.put("brine", BRINE_FOG);
+        m.put("liquid_air", LIQUID_AIR_FOG);
+        m.put("nuclear_waste", NUCLEAR_WASTE_FOG);
+        m.put("petroleum", PETROLEUM_FOG);
+        m.put("liquefied_petroleum_gas", LIQUEFIED_PETROLEUM_GAS_FOG);
+        m.put("asphalt", ASPHALT_FOG);
+        m.put("liquid_ethylene", LIQUID_ETHYLENE_FOG);
+        m.put("dichloroethane", DICHLOROETHANE_FOG);
+        m.put("steam_gas", STEAM_GAS_FOG);
+        m.put("ethanol_gas", ETHANOL_GAS_FOG);
+        m.put("liquid_grime_impurities", GRIME_IMPURITIES_FOG);
+        m.put("grime_impurities_gas", GRIME_IMPURITIES_FOG);
         return Map.copyOf(m);
     }
 

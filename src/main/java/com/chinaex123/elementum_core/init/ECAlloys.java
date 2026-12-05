@@ -24,9 +24,9 @@ public final class ECAlloys {
 
     /** 所有合金。 */
     public static final List<Alloy> ALL = new ArrayList<>();
-    /** 所有由本类注册的物品（用于物品模型生成等批量处理）。 */
+    /** 所有由本类注册的物品。 */
     public static final List<DeferredItem<?>> ALL_ITEMS = new ArrayList<>();
-    /** 所有由本类注册的方块（用于方块状态 / 战利品表等批量处理）。 */
+    /** 所有由本类注册的方块。 */
     public static final List<DeferredBlock<Block>> ALL_BLOCKS = new ArrayList<>();
 
     // ==================== 钢 ====================
@@ -38,17 +38,13 @@ public final class ECAlloys {
     public static final Alloy FERRITIC_STAINLESS_STEEL_430 = new Alloy("ferritic_stainless_steel_430");
     /** 哈德菲尔德锰钢 */
     public static final Alloy HADFIELD_MANGANESE_STEEL = new Alloy("hadfield_manganese_steel");
-    /** 硅钢（电工钢） */
+    /** 硅钢 */
     public static final Alloy ELECTRICAL_STEEL = new Alloy("electrical_steel");
     /** 高速钢 M2 */
     public static final Alloy HIGH_SPEED_STEEL_M2 = new Alloy("high_speed_steel_m2");
-    /** 模具钢 */
-    public static final Alloy DIE_STEEL = new Alloy("die_steel");
-    /** 生铁 */
-    public static final Alloy PIG_IRON = new Alloy("pig_iron");
 
     // ==================== 铜合金 ====================
-    /** 黄铜（弹壳黄铜） */
+    /** 黄铜 */
     public static final Alloy CARTRIDGE_BRASS = new Alloy("cartridge_brass");
     /** 锡青铜 */
     public static final Alloy TIN_BRONZE = new Alloy("tin_bronze");
@@ -64,7 +60,7 @@ public final class ECAlloys {
     // ==================== 轻合金 ====================
     /** 超硬铝 7075 */
     public static final Alloy ALUMINUM_7075 = new Alloy("aluminum_7075");
-    /** 钛合金 TC4（Grade 5） */
+    /** 钛合金 TC4 */
     public static final Alloy TITANIUM_GRADE_5 = new Alloy("titanium_grade_5");
 
     // ==================== 镍基 / 锆基 ====================
@@ -72,7 +68,7 @@ public final class ECAlloys {
     public static final Alloy MONEL_400 = new Alloy("monel_400");
     /** 因康镍 600 */
     public static final Alloy INCONEL_600 = new Alloy("inconel_600");
-    /** 锆合金（Zircaloy） */
+    /** 锆合金 */
     public static final Alloy ZIRCALOY = new Alloy("zircaloy");
 
     // ==================== 贵金属 / 磁性 ====================
@@ -84,15 +80,9 @@ public final class ECAlloys {
     public static final Alloy NEODYMIUM_MAGNET = new Alloy("neodymium_magnet");
 
     // ==================== 只有粒 + 块 ====================
-    /** 磁铁（仅磁铁粒与磁铁块） */
+    /** 磁铁 */
     public static final Alloy MAGNET = new Alloy("magnet", false);
 
-    private ECAlloys() {
-    }
-
-    /**
-     * 一种合金材料。
-     */
     public static final class Alloy {
         /** 注册名（不含后缀）。 */
         public final String name;

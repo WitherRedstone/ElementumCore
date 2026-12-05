@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "elementum_core:block/elements/monazite/deepslate_monazite"
+    "all": "elementum_core:block/special/monazite/deepslate_monazite"
   }
 }

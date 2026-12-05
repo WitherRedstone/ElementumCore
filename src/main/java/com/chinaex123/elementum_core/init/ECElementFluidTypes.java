@@ -491,8 +491,6 @@ public interface ECElementFluidTypes {
     DeferredHolder<FluidType, FluidType> CONCENTRATED_NITRIC_ACID_TYPE = registerFluid("concentrated_nitric_acid", 0, 0, 1510, 293, 2000, 0.014, false, false, false, false, true, false, false);
     /** 王水 */
     DeferredHolder<FluidType, FluidType> AQUA_REGIA_TYPE = registerFluid("aqua_regia", 0, 0, 1200, 293, 1800, 0.014, false, false, false, false, true, false, false);
-    /** 环氧乙烷 */
-    DeferredHolder<FluidType, FluidType> ETHYLENE_OXIDE_TYPE = registerFluid("ethylene_oxide", 0, 0, 882, 284, 300, 0.014, false, false, false, false, true, false, false);
     /** 乙二醇 */
     DeferredHolder<FluidType, FluidType> ETHYLENE_GLYCOL_TYPE = registerFluid("ethylene_glycol", 0, 0, 1113, 293, 16000, 0.014, false, false, false, false, true, false, false);
     /** 酒精(100%) */
@@ -541,12 +539,32 @@ public interface ECElementFluidTypes {
     DeferredHolder<FluidType, FluidType> ACETONE_TYPE = registerFluid("acetone", 0, 0, 784, 293, 320, 0.014, false, false, false, false, true, false, false);
     /** 磷酸三丁酯 */
     DeferredHolder<FluidType, FluidType> TRIBUTYL_PHOSPHATE_TYPE = registerFluid("tributyl_phosphate", 0, 0, 973, 293, 3400, 0.014, false, false, false, false, true, false, false);
-    /** 氯化稀土 */
-    DeferredHolder<FluidType, FluidType> RARE_EARTH_CHLORIDE_TYPE = registerFluid("rare_earth_chloride", 0, 0, 1600, 293, 5000, 0.014, false, false, false, false, true, false, false);
     /** 乙基己基磷酸单-2-乙基己酯 */
     DeferredHolder<FluidType, FluidType> P507_TYPE = registerFluid("p507", 0, 0, 950, 293, 5000, 0.014, false, false, false, false, true, false, false);
     /** 高放废液 */
     DeferredHolder<FluidType, FluidType> HIGH_LEVEL_LIQUID_WASTE_TYPE = registerFluid("high_level_liquid_waste", 0, 0, 1300, 353, 10000, 0.014, false, false, false, false, true, false, false);
 
-
+    // ==================== 材料液体 ====================
+    /** 重氧水 */
+    DeferredHolder<FluidType, FluidType> HEAVY_OXYGEN_WATER_TYPE = registerFluid("heavy_oxygen_water", 0, 0, 1110, 293, 1300, 0.014, false, false, false, false, false, false, false);
+    /** 海水 */
+    DeferredHolder<FluidType, FluidType> SEAWATER_TYPE = registerFluid("seawater", 0, 0, 1025, 293, 1100, 0.014, false, false, false, false, false, false, false);
+    /** 盐水 */
+    DeferredHolder<FluidType, FluidType> BRINE_TYPE = registerFluid("brine", 0, 0, 1200, 293, 1600, 0.014, false, false, false, false, false, false, false);
+    /** 液化空气 */
+    DeferredHolder<FluidType, FluidType> LIQUID_AIR_TYPE = registerFluid("liquid_air", 0, 0, 870, 80, 200, 0.014, false, false, false, false, false, false, false);
+    /** 核废料 */
+    DeferredHolder<FluidType, FluidType> NUCLEAR_WASTE_TYPE = registerFluid("nuclear_waste", 0, 0, 1300, 353, 6000, 0.014, false, false, false, false, false, false, false);
+    /** 石油 */
+    DeferredHolder<FluidType, FluidType> PETROLEUM_TYPE = registerFluid("petroleum", 0, 0, 850, 293, 3000, 0.014, false, false, false, false, false, false, false);
+    /** 液化石油气 */
+    DeferredHolder<FluidType, FluidType> LIQUEFIED_PETROLEUM_GAS_TYPE = registerFluid("liquefied_petroleum_gas", 0, 0, 500, 231, 200, 0.014, false, false, false, false, false, false, false);
+    /** 沥青 */
+    DeferredHolder<FluidType, FluidType> ASPHALT_TYPE = registerFluid("asphalt", 0, 0, 1100, 373, 100000, 0.014, false, false, false, false, false, false, false);
+    /** 液态乙烯 */
+    DeferredHolder<FluidType, FluidType> LIQUID_ETHYLENE_TYPE = registerFluid("liquid_ethylene", 0, 0, 568, 169, 120, 0.014, false, false, false, false, false, false, false);
+    /** 二氯乙烷 */
+    DeferredHolder<FluidType, FluidType> DICHLOROETHANE_TYPE = registerFluid("dichloroethane", 0, 0, 1253, 293, 840, 0.014, false, false, false, false, false, false, false);
+    /** 液态尘垢杂质 */
+    DeferredHolder<FluidType, FluidType> LIQUID_GRIME_IMPURITIES_TYPE = registerFluid("liquid_grime_impurities", 0, 0, 1500, 293, 8000, 0.014, false, false, false, false, true, false, false);
 }

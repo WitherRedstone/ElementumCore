@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "elementum_core:block/elements/cinnabar/nether_cinnabar"
+    "all": "elementum_core:block/special/cinnabar/nether_cinnabar"
   }
 }

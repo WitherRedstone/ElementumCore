@@ -141,6 +141,7 @@ public interface ECElementGases {
 
     static void register(IEventBus eventBus) {
         ECElementGasTypes.GAS_TYPES.register(eventBus);
+        ECMaterialGases.GASID.register(eventBus);
         GASID.register(eventBus);
         ECIsotopeGases.GASID.register(eventBus);
         ECCompoundGases.GASID.register(eventBus);

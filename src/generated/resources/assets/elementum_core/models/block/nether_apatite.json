@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "elementum_core:block/elements/apatite/nether_apatite"
+    "all": "elementum_core:block/special/apatite/nether_apatite"
   }
 }

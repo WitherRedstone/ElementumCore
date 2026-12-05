@@ -164,9 +164,6 @@ public interface ECCompoundFluids {
     /** 含钽溶液 */
     ECElementFluids.FluidHolder TANTALUM_CONTAINING_SOLUTION = registerFluid("tantalum-containing_solution", () -> ECCompoundItems.TANTALUM_CONTAINING_SOLUTION_BUCKET, () -> ECElementFluidBlocks.TANTALUM_CONTAINING_SOLUTION,
             ECElementFluidTypes.TANTALUM_CONTAINING_SOLUTION_TYPE, 100.0F, 4, 1, 10);
-    /** 钨酸铵溶液 */
-    ECElementFluids.FluidHolder AMMONIUM_TUNGSTATE_SOLUTION = registerFluid("ammonium_tungstate_solution", () -> ECCompoundItems.AMMONIUM_TUNGSTATE_SOLUTION_BUCKET, () -> ECElementFluidBlocks.AMMONIUM_TUNGSTATE_SOLUTION,
-            ECElementFluidTypes.AMMONIUM_TUNGSTATE_SOLUTION_TYPE, 100.0F, 4, 1, 10);
     /** 氯铂酸 */
     ECElementFluids.FluidHolder CHLOROPLATINIC_ACID = registerFluid("chloroplatinic_acid", () -> ECCompoundItems.CHLOROPLATINIC_ACID_BUCKET, () -> ECElementFluidBlocks.CHLOROPLATINIC_ACID,
             ECElementFluidTypes.CHLOROPLATINIC_ACID_TYPE, 100.0F, 4, 1, 10);
@@ -263,24 +260,6 @@ public interface ECCompoundFluids {
     /** 硝酸镾 */
     ECElementFluids.FluidHolder MYSTERIUM_NITRATE = registerFluid("mysterium_nitrate", () -> ECCompoundItems.MYSTERIUM_NITRATE_BUCKET, () -> ECElementFluidBlocks.MYSTERIUM_NITRATE,
             ECElementFluidTypes.MYSTERIUM_NITRATE_TYPE, 100.0F, 4, 1, 10);
-    /** 氨水 */
-    ECElementFluids.FluidHolder LIQUEFIED_AMMONIA = registerFluid("liquefied_ammonia", () -> ECCompoundItems.LIQUEFIED_AMMONIA_BUCKET, () -> ECElementFluidBlocks.LIQUEFIED_AMMONIA,
-            ECElementFluidTypes.LIQUEFIED_AMMONIA_TYPE, 100.0F, 4, 1, 10);
-    /** 硝酸 */
-    ECElementFluids.FluidHolder NITRIC_ACID = registerFluid("nitric_acid", () -> ECCompoundItems.NITRIC_ACID_BUCKET, () -> ECElementFluidBlocks.NITRIC_ACID,
-            ECElementFluidTypes.NITRIC_ACID_TYPE, 100.0F, 4, 1, 10);
-    /** 稀硝酸 */
-    ECElementFluids.FluidHolder DILUTE_NITRIC_ACID = registerFluid("dilute_nitric_acid", () -> ECCompoundItems.DILUTE_NITRIC_ACID_BUCKET, () -> ECElementFluidBlocks.DILUTE_NITRIC_ACID,
-            ECElementFluidTypes.DILUTE_NITRIC_ACID_TYPE, 100.0F, 4, 1, 10);
-    /** 浓硝酸 */
-    ECElementFluids.FluidHolder CONCENTRATED_NITRIC_ACID = registerFluid("concentrated_nitric_acid", () -> ECCompoundItems.CONCENTRATED_NITRIC_ACID_BUCKET, () -> ECElementFluidBlocks.CONCENTRATED_NITRIC_ACID,
-            ECElementFluidTypes.CONCENTRATED_NITRIC_ACID_TYPE, 100.0F, 4, 1, 10);
-    /** 王水 */
-    ECElementFluids.FluidHolder AQUA_REGIA = registerFluid("aqua_regia", () -> ECCompoundItems.AQUA_REGIA_BUCKET, () -> ECElementFluidBlocks.AQUA_REGIA,
-            ECElementFluidTypes.AQUA_REGIA_TYPE, 100.0F, 4, 1, 10);
-    /** 环氧乙烷 */
-    ECElementFluids.FluidHolder ETHYLENE_OXIDE = registerFluid("ethylene_oxide", () -> ECCompoundItems.ETHYLENE_OXIDE_BUCKET, () -> ECElementFluidBlocks.ETHYLENE_OXIDE,
-            ECElementFluidTypes.ETHYLENE_OXIDE_TYPE, 100.0F, 4, 1, 10);
     /** 乙二醇 */
     ECElementFluids.FluidHolder ETHYLENE_GLYCOL = registerFluid("ethylene_glycol", () -> ECCompoundItems.ETHYLENE_GLYCOL_BUCKET, () -> ECElementFluidBlocks.ETHYLENE_GLYCOL,
             ECElementFluidTypes.ETHYLENE_GLYCOL_TYPE, 100.0F, 4, 1, 10);
@@ -353,9 +332,6 @@ public interface ECCompoundFluids {
     /** 磷酸三丁酯 */
     ECElementFluids.FluidHolder TRIBUTYL_PHOSPHATE = registerFluid("tributyl_phosphate", () -> ECCompoundItems.TRIBUTYL_PHOSPHATE_BUCKET, () -> ECElementFluidBlocks.TRIBUTYL_PHOSPHATE,
             ECElementFluidTypes.TRIBUTYL_PHOSPHATE_TYPE, 100.0F, 4, 1, 10);
-    /** 氯化稀土 */
-    ECElementFluids.FluidHolder RARE_EARTH_CHLORIDE = registerFluid("rare_earth_chloride", () -> ECCompoundItems.RARE_EARTH_CHLORIDE_BUCKET, () -> ECElementFluidBlocks.RARE_EARTH_CHLORIDE,
-            ECElementFluidTypes.RARE_EARTH_CHLORIDE_TYPE, 100.0F, 4, 1, 10);
     /** 乙基己基磷酸单-2-乙基己酯 */
     ECElementFluids.FluidHolder P507 = registerFluid("p507", () -> ECCompoundItems.P507_BUCKET, () -> ECElementFluidBlocks.P507,
             ECElementFluidTypes.P507_TYPE, 100.0F, 4, 1, 10);

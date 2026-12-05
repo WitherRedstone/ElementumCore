@@ -1,10 +1,7 @@
 package com.chinaex123.elementum_core.data.tags;
 
 import com.chinaex123.elementum_core.ElementumCore;
-import com.chinaex123.elementum_core.init.ECCompoundGases;
-import com.chinaex123.elementum_core.init.ECElementFluids;
-import com.chinaex123.elementum_core.init.ECElementGases;
-import com.chinaex123.elementum_core.init.ECIsotopeGases;
+import com.chinaex123.elementum_core.init.*;
 import com.chinaex123.elementum_core.init.tags.ECFluidTags;
 import com.chinaex123.elementum_core.util.FluidTagGroups;
 import net.minecraft.core.HolderLookup;
@@ -36,9 +33,11 @@ public class ModFluidTagsProvider extends FluidTagsProvider {
         List<Fluid> allGases = new ArrayList<>();
 
         collectLiquids(ECElementFluids.FLUIDS, liquids, allLiquids);
+        collectLiquids(ECMaterialFluids.FLUIDS, liquids, allLiquids);
         collectGases(ECElementGases.GASID, gases, allGases);
         collectGases(ECIsotopeGases.GASID, gases, allGases);
         collectGases(ECCompoundGases.GASID, gases, allGases);
+        collectGases(ECMaterialGases.GASID, gases, allGases);
 
         addAll(ECFluidTags.FLUIDS, allLiquids);
         addAll(ECFluidTags.GASES, allGases);

@@ -414,7 +414,7 @@ public interface ECElementFluidBlocks {
     /** 含钽溶液 流体方块 */
     DeferredBlock<LiquidBlock> TANTALUM_CONTAINING_SOLUTION = register("tantalum-containing_solution", ECCompoundFluids.TANTALUM_CONTAINING_SOLUTION.source, 100.0F, 0.89F, 0.91F, 0.93F, MapColor.SNOW);
     /** 钨酸铵溶液 流体方块 */
-    DeferredBlock<LiquidBlock> AMMONIUM_TUNGSTATE_SOLUTION = register("ammonium_tungstate_solution", ECCompoundFluids.AMMONIUM_TUNGSTATE_SOLUTION.source, 100.0F, 0.92F, 0.91F, 0.88F, MapColor.SNOW);
+    DeferredBlock<LiquidBlock> AMMONIUM_TUNGSTATE_SOLUTION = register("ammonium_tungstate_solution", ECMaterialFluids.AMMONIUM_TUNGSTATE_SOLUTION.source, 100.0F, 0.92F, 0.91F, 0.88F, MapColor.SNOW);
     /** 氯铂酸 流体方块 */
     DeferredBlock<LiquidBlock> CHLOROPLATINIC_ACID = register("chloroplatinic_acid", ECCompoundFluids.CHLOROPLATINIC_ACID.source, 100.0F, 0.85F, 0.54F, 0.16F, MapColor.COLOR_ORANGE);
     /** 液态汞 流体方块 */
@@ -480,17 +480,15 @@ public interface ECElementFluidBlocks {
     /** 硝酸镾 流体方块 */
     DeferredBlock<LiquidBlock> MYSTERIUM_NITRATE = register("mysterium_nitrate", ECCompoundFluids.MYSTERIUM_NITRATE.source, 100.0F, 0.71F, 0.49F, 0.19F, MapColor.COLOR_ORANGE);
     /** 液氨 流体方块 */
-    DeferredBlock<LiquidBlock> LIQUEFIED_AMMONIA = register("liquefied_ammonia", ECCompoundFluids.LIQUEFIED_AMMONIA.source, 100.0F, 0.78F, 0.88F, 0.91F, MapColor.SNOW);
+    DeferredBlock<LiquidBlock> LIQUEFIED_AMMONIA = register("liquefied_ammonia", ECMaterialFluids.LIQUEFIED_AMMONIA.source, 100.0F, 0.78F, 0.88F, 0.91F, MapColor.SNOW);
     /** 硝酸 流体方块 */
-    DeferredBlock<LiquidBlock> NITRIC_ACID = register("nitric_acid", ECCompoundFluids.NITRIC_ACID.source, 100.0F, 0.91F, 0.92F, 0.72F, MapColor.SAND);
+    DeferredBlock<LiquidBlock> NITRIC_ACID = register("nitric_acid", ECMaterialFluids.NITRIC_ACID.source, 100.0F, 0.91F, 0.92F, 0.72F, MapColor.SAND);
     /** 稀硝酸 流体方块 */
-    DeferredBlock<LiquidBlock> DILUTE_NITRIC_ACID = register("dilute_nitric_acid", ECCompoundFluids.DILUTE_NITRIC_ACID.source, 100.0F, 0.93F, 0.94F, 0.85F, MapColor.SNOW);
+    DeferredBlock<LiquidBlock> DILUTE_NITRIC_ACID = register("dilute_nitric_acid", ECMaterialFluids.DILUTE_NITRIC_ACID.source, 100.0F, 0.93F, 0.94F, 0.85F, MapColor.SNOW);
     /** 浓硝酸 流体方块 */
-    DeferredBlock<LiquidBlock> CONCENTRATED_NITRIC_ACID = register("concentrated_nitric_acid", ECCompoundFluids.CONCENTRATED_NITRIC_ACID.source, 100.0F, 0.89F, 0.89F, 0.63F, MapColor.SAND);
+    DeferredBlock<LiquidBlock> CONCENTRATED_NITRIC_ACID = register("concentrated_nitric_acid", ECMaterialFluids.CONCENTRATED_NITRIC_ACID.source, 100.0F, 0.89F, 0.89F, 0.63F, MapColor.SAND);
     /** 王水 流体方块 */
-    DeferredBlock<LiquidBlock> AQUA_REGIA = register("aqua_regia", ECCompoundFluids.AQUA_REGIA.source, 100.0F, 0.85F, 0.64F, 0.16F, MapColor.COLOR_ORANGE);
-    /** 环氧乙烷 流体方块 */
-    DeferredBlock<LiquidBlock> ETHYLENE_OXIDE = register("ethylene_oxide", ECCompoundFluids.ETHYLENE_OXIDE.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    DeferredBlock<LiquidBlock> AQUA_REGIA = register("aqua_regia", ECMaterialFluids.AQUA_REGIA.source, 100.0F, 0.85F, 0.64F, 0.16F, MapColor.COLOR_ORANGE);
     /** 乙二醇 流体方块 */
     DeferredBlock<LiquidBlock> ETHYLENE_GLYCOL = register("ethylene_glycol", ECCompoundFluids.ETHYLENE_GLYCOL.source, 100.0F, 0.90F, 0.92F, 0.93F, MapColor.SNOW);
     /** 酒精(100%) 流体方块 */
@@ -539,8 +537,6 @@ public interface ECElementFluidBlocks {
     DeferredBlock<LiquidBlock> ACETONE = register("acetone", ECCompoundFluids.ACETONE.source, 100.0F, 0.89F, 0.92F, 0.93F, MapColor.SNOW);
     /** 磷酸三丁酯 流体方块 */
     DeferredBlock<LiquidBlock> TRIBUTYL_PHOSPHATE = register("tributyl_phosphate", ECCompoundFluids.TRIBUTYL_PHOSPHATE.source, 100.0F, 0.91F, 0.90F, 0.82F, MapColor.SNOW);
-    /** 氯化稀土 流体方块 */
-    DeferredBlock<LiquidBlock> RARE_EARTH_CHLORIDE = register("rare_earth_chloride", ECCompoundFluids.RARE_EARTH_CHLORIDE.source, 100.0F, 0.88F, 0.85F, 0.69F, MapColor.SAND);
     /** 乙基己基磷酸单-2-乙基己酯 流体方块 */
     DeferredBlock<LiquidBlock> P507 = register("p507", ECCompoundFluids.P507.source, 100.0F, 0.90F, 0.88F, 0.74F, MapColor.SAND);
     /** 高放废液 流体方块 */
@@ -562,4 +558,28 @@ public interface ECElementFluidBlocks {
                 .noLootTable().liquid().replaceable().noCollission().strength(hardness).friction(friction)
                 .speedFactor(speedFactor).jumpFactor(jumpFactor).mapColor(mapColor).sound(SoundType.EMPTY)));
     }
+
+    // ==================== 材料液体 ====================
+    /** 重氧水 */
+    DeferredBlock<LiquidBlock> HEAVY_OXYGEN_WATER = register("heavy_oxygen_water", ECMaterialFluids.HEAVY_OXYGEN_WATER.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 海水 */
+    DeferredBlock<LiquidBlock> SEAWATER = register("seawater", ECMaterialFluids.SEAWATER.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 盐水 */
+    DeferredBlock<LiquidBlock> BRINE = register("brine", ECMaterialFluids.BRINE.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 液化空气 */
+    DeferredBlock<LiquidBlock> LIQUID_AIR = register("liquid_air", ECMaterialFluids.LIQUID_AIR.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 核废料 */
+    DeferredBlock<LiquidBlock> NUCLEAR_WASTE = register("nuclear_waste", ECMaterialFluids.NUCLEAR_WASTE.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 石油 */
+    DeferredBlock<LiquidBlock> PETROLEUM = register("petroleum", ECMaterialFluids.PETROLEUM.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 液化石油气 */
+    DeferredBlock<LiquidBlock> LIQUEFIED_PETROLEUM_GAS = register("liquefied_petroleum_gas", ECMaterialFluids.LIQUEFIED_PETROLEUM_GAS.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 沥青 */
+    DeferredBlock<LiquidBlock> ASPHALT = register("asphalt", ECMaterialFluids.ASPHALT.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 液态乙烯 */
+    DeferredBlock<LiquidBlock> LIQUID_ETHYLENE = register("liquid_ethylene", ECMaterialFluids.LIQUID_ETHYLENE.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 二氯乙烷 */
+    DeferredBlock<LiquidBlock> DICHLOROETHANE = register("dichloroethane", ECMaterialFluids.DICHLOROETHANE.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
+    /** 液态尘垢杂质 流体方块 */
+    DeferredBlock<LiquidBlock> LIQUID_GRIME_IMPURITIES = register("liquid_grime_impurities", ECMaterialFluids.LIQUID_GRIME_IMPURITIES.source, 100.0F, 0.75F, 0.7F, 0.6F, MapColor.COLOR_GRAY);
 }

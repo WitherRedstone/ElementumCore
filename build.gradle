@@ -96,7 +96,8 @@ configurations {
 
 dependencies {
 
-    implementation "curse.maven:jei-238222:7420587"
+    implementation "curse.maven:jei-238222:9882346"
+    implementation "curse.maven:mezzconfig-1689768:9527937"
     
     localRuntime "curse.maven:advanced-loot-info-1205426:7767452"
     localRuntime "curse.maven:jade-324717:7545219"

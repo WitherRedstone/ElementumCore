@@ -14,7 +14,7 @@ public class ModelProviderUtil {
     ) {
         provider.withExistingParent(
                 item.getId().getPath(),
-                ResourceLocation.parse("neoforge:item/bucket")
+                ResourceLocation.parse("neoforge:item/bucket_drip")
         ).customLoader((builder, helper) -> DynamicFluidContainerModelBuilder.begin(builder, helper)
                 .fluid(item.get().content)
                 .flipGas(false));
@@ -26,7 +26,7 @@ public class ModelProviderUtil {
     ) {
         provider.withExistingParent(
                 item.getId().getPath(),
-                ResourceLocation.parse("neoforge:item/bucket_drip")
+                ResourceLocation.parse("neoforge:item/bucket")
         ).customLoader((builder, helper) -> DynamicFluidContainerModelBuilder.begin(builder, helper)
                 .fluid(item.get().content)
                 .flipGas(true));

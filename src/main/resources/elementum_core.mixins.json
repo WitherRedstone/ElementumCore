@@ -2,7 +2,10 @@
   "required": true,
   "package": "com.chinaex123.elementum_core.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "AbstractContainerMenuMixin"
+  ],
+  "client": [],
   "injectors": {
     "defaultRequire": 1
   },

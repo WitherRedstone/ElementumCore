@@ -1,5 +1,5 @@
 {
-  "parent": "neoforge:item/bucket_drip",
+  "parent": "neoforge:item/bucket",
   "flip_gas": true,
   "fluid": "elementum_core:rubidium_vapor",
   "loader": "neoforge:fluid_container"

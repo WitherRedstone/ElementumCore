@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "ELEMENTUM_CORE_TRASH",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "com/chinaex123/elementum_core/util/CustomRarity",
+        "field": "TRASH"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "ELEMENTUM_CORE_LEGENDARY",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "com/chinaex123/elementum_core/util/CustomRarity",
+        "field": "LEGENDARY"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "ELEMENTUM_CORE_ANCIENT",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "com/chinaex123/elementum_core/util/CustomRarity",
+        "field": "ANCIENT"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/item/Rarity",
+      "name": "ELEMENTUM_CORE_MYTHIC",
+      "constructor": "(ILjava/lang/String;Ljava/util/function/UnaryOperator;)V",
+      "parameters": {
+        "class": "com/chinaex123/elementum_core/util/CustomRarity",
+        "field": "MYTHIC"
+      }
+    }
+  ]
+}

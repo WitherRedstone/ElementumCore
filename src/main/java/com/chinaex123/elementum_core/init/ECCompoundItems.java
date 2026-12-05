@@ -318,18 +318,6 @@ public interface ECCompoundItems {
     DeferredItem<Item> TANTALUM_HYDROXIDE = ITEMS.register("tantalum_hydroxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 五氧化二钽 */
     DeferredItem<Item> TANTALUM_PENTOXIDE = ITEMS.register("tantalum_pentoxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 钨酸钠 */
-    DeferredItem<Item> SODIUM_TUNGSTATE = ITEMS.register("sodium_tungstate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 钨酸钙 */
-    DeferredItem<Item> CALCIUM_TUNGSTATE = ITEMS.register("calcium_tungstate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 钨酸(粗) */
-    DeferredItem<Item> CRUDE_TUNGSTIC_ACID = ITEMS.register("crude_tungstic_acid", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 仲钨酸铵 */
-    DeferredItem<Item> AMMONIUM_PARATUNGSTATE = ITEMS.register("ammonium_paratungstate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 氧化钨 */
-    DeferredItem<Item> TUNGSTEN_OXIDE = ITEMS.register("tungsten_oxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 碳化钨 */
-    DeferredItem<Item> TUNGSTEN_CARBIDE = ITEMS.register("tungsten_carbide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 七氧化二铼 */
     DeferredItem<Item> RHENIUM_HEPTOXIDE = ITEMS.register("rhenium_heptoxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 二氧化铼 */
@@ -538,44 +526,8 @@ public interface ECCompoundItems {
     DeferredItem<Item> MYSTERIUM_DIFLUORIDE = ITEMS.register("mysterium_difluoride", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 草酸 */
     DeferredItem<Item> OXALIC_ACID = ITEMS.register("oxalic_acid", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 邻苯酚 */
-    DeferredItem<Item> BIPHENYL_2_OL = ITEMS.register("biphenyl-2-ol", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 沥青 */
-    DeferredItem<Item> ASPHALT = ITEMS.register("asphalt", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 络合剂 */
-    DeferredItem<Item> COMPLEXING_AGENT = ITEMS.register("complexing_agent", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 可燃冰 */
-    DeferredItem<Item> COMBUSTIBLE_ICE = ITEMS.register("combustible_ice", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 晶硅棒(高纯度) */
-    DeferredItem<Item> MONOCRYSTALLINE_SILICON_STICK_PURE = ITEMS.register("monocrystalline_silicon_stick-pure", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 硫化橡胶 */
-    DeferredItem<Item> CURED_RUBBER = ITEMS.register("cured_rubber", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 聚氯乙烯 */
-    DeferredItem<Item> POLYVINYL_CHLORIDE = ITEMS.register("polyvinyl_chloride", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 离子交换树脂 */
-    DeferredItem<Item> ION_EXCHANGE_RESIN = ITEMS.register("ion-exchange_resin", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 核燃料棒 */
-    DeferredItem<Item> NUCLEAR_FUEL_ROD = ITEMS.register("nuclear_fuel_rod", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 核燃料棒(铀钚镎) */
-    DeferredItem<Item> NUCLEAR_FUEL_ROD_U_PU_NP = ITEMS.register("nuclear_fuel_rod-u_pu_np", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 丹宁酸 */
-    DeferredItem<Item> TANNIC_ACID = ITEMS.register("tannic_acid", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 丹宁-锗络合物 */
-    DeferredItem<Item> TANNIC_ACID_GERMANIUM_COMPLEX = ITEMS.register("tannic_acid-germanium_complex", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 不溶金(铱铑钌锇) */
     DeferredItem<Item> INSOLUBLE_RESIDUE_IR_RH_RU_OS = ITEMS.register("insoluble_residue-ir_rh_ru_os", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 黄钾铁矾 */
-    DeferredItem<Item> JAROSITE = ITEMS.register("jarosite", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 富集氢氧化稀土 */
-    DeferredItem<Item> RARE_EARTH_EARTH_HYDROXIDE = ITEMS.register("rare_earth_earth_hydroxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 树脂 */
-    DeferredItem<Item> RESIN = ITEMS.register("resin", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 磷酸二铵 */
-    DeferredItem<Item> DIAMMONIUM_PHOSPHATE = ITEMS.register("diammonium_phosphate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 尿素 */
-    DeferredItem<Item> UREA = ITEMS.register("urea", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 干冰 */
-    DeferredItem<Item> DRY_ICE = ITEMS.register("dry_ice", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
 
 
     // ==================== 化合物气体桶 ====================
@@ -587,6 +539,8 @@ public interface ECCompoundItems {
     DeferredItem<GasBucketItem> ETHANE_GAS_BUCKET = ITEMS.register("ethane_gas_bucket", () -> new GasBucketItem(ECCompoundGases.ETHANE_GAS.get(), BUCKET));
     /** 乙烯桶 */
     DeferredItem<GasBucketItem> ETHYLENE_GAS_BUCKET = ITEMS.register("ethylene_gas_bucket", () -> new GasBucketItem(ECCompoundGases.ETHYLENE_GAS.get(), BUCKET));
+    /** 环氧乙烷 */
+    DeferredItem<GasBucketItem> ETHYLENE_OXIDE_GAS_BUCKET = ITEMS.register("ethylene_oxide_gas_bucket", () -> new GasBucketItem(ECCompoundGases.ETHYLENE_OXIDE_GAS.get(), BUCKET));
     /** 丙烷桶 */
     DeferredItem<GasBucketItem> PROPANE_GAS_BUCKET = ITEMS.register("propane_gas_bucket", () -> new GasBucketItem(ECCompoundGases.PROPANE_GAS.get(), BUCKET));
     /** 正丁烷桶 */
@@ -613,8 +567,6 @@ public interface ECCompoundItems {
     DeferredItem<GasBucketItem> EUROPIUM_GAS_BUCKET = ITEMS.register("europium_gas_bucket", () -> new GasBucketItem(ECCompoundGases.EUROPIUM_GAS.get(), BUCKET));
     /** 汞蒸气桶 */
     DeferredItem<GasBucketItem> MERCURY_GAS_BUCKET = ITEMS.register("mercury_gas_bucket", () -> new GasBucketItem(ECCompoundGases.MERCURY_GAS.get(), BUCKET));
-    /** 氨气桶 */
-    DeferredItem<GasBucketItem> AMMONIA_GAS_BUCKET = ITEMS.register("ammonia_gas_bucket", () -> new GasBucketItem(ECCompoundGases.AMMONIA_GAS.get(), BUCKET));
     /** 石油气桶 */
     DeferredItem<GasBucketItem> PETROLEUM_GAS_BUCKET = ITEMS.register("petroleum_gas_bucket", () -> new GasBucketItem(ECCompoundGases.PETROLEUM_GAS.get(), BUCKET));
     /** 天然气桶 */
@@ -728,8 +680,6 @@ public interface ECCompoundItems {
     DeferredItem<BucketItem> FLUOROTANTALIC_ACID_BUCKET = ITEMS.register("fluorotantalic_acid_bucket", () -> new BucketItem(ECCompoundFluids.FLUOROTANTALIC_ACID.source.get(), BUCKET));
     /** 含钽溶液桶 */
     DeferredItem<BucketItem> TANTALUM_CONTAINING_SOLUTION_BUCKET = ITEMS.register("tantalum-containing_solution_bucket", () -> new BucketItem(ECCompoundFluids.TANTALUM_CONTAINING_SOLUTION.source.get(), BUCKET));
-    /** 钨酸铵溶液桶 */
-    DeferredItem<BucketItem> AMMONIUM_TUNGSTATE_SOLUTION_BUCKET = ITEMS.register("ammonium_tungstate_solution_bucket", () -> new BucketItem(ECCompoundFluids.AMMONIUM_TUNGSTATE_SOLUTION.source.get(), BUCKET));
     /** 氯铂酸桶 */
     DeferredItem<BucketItem> CHLOROPLATINIC_ACID_BUCKET = ITEMS.register("chloroplatinic_acid_bucket", () -> new BucketItem(ECCompoundFluids.CHLOROPLATINIC_ACID.source.get(), BUCKET));
     /** 液态汞桶 */
@@ -794,18 +744,6 @@ public interface ECCompoundItems {
     DeferredItem<BucketItem> LONGIUM_NITRATE_BUCKET = ITEMS.register("longium_nitrate_bucket", () -> new BucketItem(ECCompoundFluids.LONGIUM_NITRATE.source.get(), BUCKET));
     /** 硝酸镾桶 */
     DeferredItem<BucketItem> MYSTERIUM_NITRATE_BUCKET = ITEMS.register("mysterium_nitrate_bucket", () -> new BucketItem(ECCompoundFluids.MYSTERIUM_NITRATE.source.get(), BUCKET));
-    /** 液氨桶 */
-    DeferredItem<BucketItem> LIQUEFIED_AMMONIA_BUCKET = ITEMS.register("liquefied_ammonia_bucket", () -> new BucketItem(ECCompoundFluids.LIQUEFIED_AMMONIA.source.get(), BUCKET));
-    /** 硝酸桶 */
-    DeferredItem<BucketItem> NITRIC_ACID_BUCKET = ITEMS.register("nitric_acid_bucket", () -> new BucketItem(ECCompoundFluids.NITRIC_ACID.source.get(), BUCKET));
-    /** 稀硝酸桶 */
-    DeferredItem<BucketItem> DILUTE_NITRIC_ACID_BUCKET = ITEMS.register("dilute_nitric_acid_bucket", () -> new BucketItem(ECCompoundFluids.DILUTE_NITRIC_ACID.source.get(), BUCKET));
-    /** 浓硝酸桶 */
-    DeferredItem<BucketItem> CONCENTRATED_NITRIC_ACID_BUCKET = ITEMS.register("concentrated_nitric_acid_bucket", () -> new BucketItem(ECCompoundFluids.CONCENTRATED_NITRIC_ACID.source.get(), BUCKET));
-    /** 王水桶 */
-    DeferredItem<BucketItem> AQUA_REGIA_BUCKET = ITEMS.register("aqua_regia_bucket", () -> new BucketItem(ECCompoundFluids.AQUA_REGIA.source.get(), BUCKET));
-    /** 环氧乙烷桶 */
-    DeferredItem<BucketItem> ETHYLENE_OXIDE_BUCKET = ITEMS.register("ethylene_oxide_bucket", () -> new BucketItem(ECCompoundFluids.ETHYLENE_OXIDE.source.get(), BUCKET));
     /** 乙二醇桶 */
     DeferredItem<BucketItem> ETHYLENE_GLYCOL_BUCKET = ITEMS.register("ethylene_glycol_bucket", () -> new BucketItem(ECCompoundFluids.ETHYLENE_GLYCOL.source.get(), BUCKET));
     /** 酒精(100%)桶 */
@@ -854,8 +792,6 @@ public interface ECCompoundItems {
     DeferredItem<BucketItem> ACETONE_BUCKET = ITEMS.register("acetone_bucket", () -> new BucketItem(ECCompoundFluids.ACETONE.source.get(), BUCKET));
     /** 磷酸三丁酯桶 */
     DeferredItem<BucketItem> TRIBUTYL_PHOSPHATE_BUCKET = ITEMS.register("tributyl_phosphate_bucket", () -> new BucketItem(ECCompoundFluids.TRIBUTYL_PHOSPHATE.source.get(), BUCKET));
-    /** 氯化稀土桶 */
-    DeferredItem<BucketItem> RARE_EARTH_CHLORIDE_BUCKET = ITEMS.register("rare_earth_chloride_bucket", () -> new BucketItem(ECCompoundFluids.RARE_EARTH_CHLORIDE.source.get(), BUCKET));
     /** 乙基己基磷酸单-2-乙基己酯桶 */
     DeferredItem<BucketItem> P507_BUCKET = ITEMS.register("p507_bucket", () -> new BucketItem(ECCompoundFluids.P507.source.get(), BUCKET));
     /** 高放废液桶 */

@@ -20,6 +20,8 @@ public interface ECCompoundGases {
     DeferredHolder<Fluid, GasFluid> ETHANE_GAS = GASID.register("ethane", () -> new GasFluid(ECElementGasTypes.ETHANE_GAS_TYPE, ECCompoundItems.ETHANE_GAS_BUCKET));
     /** 乙烯 */
     DeferredHolder<Fluid, GasFluid> ETHYLENE_GAS = GASID.register("ethylene", () -> new GasFluid(ECElementGasTypes.ETHYLENE_GAS_TYPE, ECCompoundItems.ETHYLENE_GAS_BUCKET));
+    /** 环氧乙烷 */
+    DeferredHolder<Fluid, GasFluid> ETHYLENE_OXIDE_GAS = GASID.register("ethylene_oxide", () -> new GasFluid(ECElementGasTypes.ETHYLENE_OXIDE_GAS_TYPE, ECCompoundItems.ETHYLENE_OXIDE_GAS_BUCKET));
     /** 丙烷 */
     DeferredHolder<Fluid, GasFluid> PROPANE_GAS = GASID.register("propane", () -> new GasFluid(ECElementGasTypes.PROPANE_GAS_TYPE, ECCompoundItems.PROPANE_GAS_BUCKET));
     /** 丁烷 */
@@ -46,8 +48,6 @@ public interface ECCompoundGases {
     DeferredHolder<Fluid, GasFluid> EUROPIUM_GAS = GASID.register("europium_gas", () -> new GasFluid(ECElementGasTypes.EUROPIUM_GAS_TYPE, ECCompoundItems.EUROPIUM_GAS_BUCKET));
     /** 汞蒸气 */
     DeferredHolder<Fluid, GasFluid> MERCURY_GAS = GASID.register("mercury_gas", () -> new GasFluid(ECElementGasTypes.MERCURY_GAS_TYPE, ECCompoundItems.MERCURY_GAS_BUCKET));
-    /** 氨气 */
-    DeferredHolder<Fluid, GasFluid> AMMONIA_GAS = GASID.register("ammonia", () -> new GasFluid(ECElementGasTypes.AMMONIA_GAS_TYPE, ECCompoundItems.AMMONIA_GAS_BUCKET));
     /** 石油气 */
     DeferredHolder<Fluid, GasFluid> PETROLEUM_GAS = GASID.register("petroleum_gas", () -> new GasFluid(ECElementGasTypes.PETROLEUM_GAS_TYPE, ECCompoundItems.PETROLEUM_GAS_BUCKET));
     /** 天然气 */

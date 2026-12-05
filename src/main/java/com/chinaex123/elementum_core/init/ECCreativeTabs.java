@@ -20,6 +20,7 @@ public class ECCreativeTabs {
                     .title(Component.translatable("itemGroup." + ElementumCore.MODID + ".material_item"))
                     .displayItems((parameters, output) -> {
 
+                        // ==================== 气瓶 ====================
                         output.accept(ECMaterialItems.GAS_CYLINDER.get());
                         output.accept(ECMaterialItems.HYDROGEN_CYLINDER.get());
                         output.accept(ECMaterialItems.HELIUM_CYLINDER.get());
@@ -33,7 +34,18 @@ public class ECCreativeTabs {
                         output.accept(ECMaterialItems.XENON_CYLINDER.get());
                         output.accept(ECMaterialItems.RADON_CYLINDER.get());
                         output.accept(ECMaterialItems.OGANESSON_CYLINDER.get());
-
+                        // ==================== 实验器皿 ====================
+                        output.accept(ECMaterialItems.GAUGE_DROPPER_1ML.get());
+                        output.accept(ECMaterialItems.GRADUATED_CYLINDER_5ML.get());
+                        output.accept(ECMaterialItems.GRADUATED_CYLINDER_10ML.get());
+                        output.accept(ECMaterialItems.GRADUATED_CYLINDER_25ML.get());
+                        output.accept(ECMaterialItems.BEAKER_50ML.get());
+                        output.accept(ECMaterialItems.BEAKER_100ML.get());
+                        output.accept(ECMaterialItems.BEAKER_250ML.get());
+                        output.accept(ECMaterialItems.BEAKER_500ML.get());
+                        output.accept(ECMaterialItems.GLASS_BAR.get());
+                        output.accept(ECMaterialItems.LARGE_GLASS_BAR.get());
+                        // ==================== 核素 ====================
                         output.accept(ECMaterialItems.HELIUM_NUCLEI.get());
                         output.accept(ECMaterialItems.DEUTERON.get());
                         output.accept(ECMaterialItems.TRITON.get());
@@ -41,14 +53,14 @@ public class ECCreativeTabs {
                         output.accept(ECMaterialItems.TRITIUM_NUCLEUS.get());
                         output.accept(ECMaterialItems.HELIUM_4_NUCLEUS.get());
                         output.accept(ECMaterialItems.D_T_NEUTRON_SOURCE.get());
-
+                        // ==================== 精矿 ====================
                         output.accept(ECMaterialItems.NICKEL_CONCENTRATE.get());
                         output.accept(ECMaterialItems.COPPER_CONCENTRATE.get());
                         output.accept(ECMaterialItems.ZINC_CONCENTRATE.get());
                         output.accept(ECMaterialItems.SILVER_CONCENTRATE.get());
                         output.accept(ECMaterialItems.ANTIMONY_CONCENTRATE.get());
                         output.accept(ECMaterialItems.PLATINUM_CONCENTRATE.get());
-
+                        // ==================== 靶材 ====================
                         output.accept(ECMaterialItems.TARGET_MATERIAL_LITHIUM_7.get());
                         output.accept(ECMaterialItems.TARGET_MATERIAL_CALCIUM_DUST.get());
                         output.accept(ECMaterialItems.TARGET_MATERIAL_CHROMIUM_DUST.get());
@@ -80,6 +92,178 @@ public class ECCreativeTabs {
                         output.accept(ECMaterialItems.TARGET_MATERIAL_EINSTEINIUM_253.get());
                         output.accept(ECMaterialItems.TARGET_MATERIAL_EINSTEINIUM_254.get());
                         output.accept(ECMaterialItems.TARGET_MATERIAL_TRITIUM_NUCLEUS.get());
+                        // ==================== 材料物品 ====================
+                        output.accept(ECMaterialItems.RUBBER.get());
+                        output.accept(ECMaterialItems.T_BAMBP.get());
+                        output.accept(ECMaterialItems.BIOMASS.get());
+                        output.accept(ECMaterialItems.TREE_BARK.get());
+                        output.accept(ECMaterialItems.GRIME_IMPURITIES.get());
+        output.accept(ECMaterialItems.GRIME_IMPURITIES_BLOCK.get());
+                        output.accept(ECMaterialItems.RARE_EARTH.get());
+                        output.accept(ECMaterialItems.RARE_EARTH_CHLORIDE.get());
+                        output.accept(ECMaterialItems.LANTHANUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.CERIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.PRASEODYMIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.NEODYMIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.SAMARIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.EUROPIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.GADOLINIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.TERBIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.DYSPROSIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.HOLMIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.ERBIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.THULIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.YTTERBIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.LUTETIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.THORIUM_RARE_EARTH.get());
+                        output.accept(ECMaterialItems.STERILE_NEUTRINO.get());
+                        // ==================== 化工材料 ====================
+                        output.accept(ECMaterialItems.BIPHENYL_2_OL.get());
+                        output.accept(ECMaterialItems.COMPLEXING_AGENT.get());
+                        output.accept(ECMaterialItems.MONOCRYSTALLINE_SILICON_STICK_PURE.get());
+                        output.accept(ECMaterialItems.CURED_RUBBER.get());
+                        output.accept(ECMaterialItems.POLYVINYL_CHLORIDE.get());
+                        output.accept(ECMaterialItems.NUCLEAR_FUEL_ROD.get());
+                        output.accept(ECMaterialItems.NUCLEAR_FUEL_ROD_U_PU_NP.get());
+                        output.accept(ECMaterialItems.TANNIC_ACID.get());
+                        output.accept(ECMaterialItems.TANNIC_ACID_GERMANIUM_COMPLEX.get());
+                        output.accept(ECMaterialItems.JAROSITE.get());
+                        output.accept(ECMaterialItems.RARE_EARTH_EARTH_HYDROXIDE.get());
+                        output.accept(ECMaterialItems.RESIN.get());
+                        output.accept(ECMaterialItems.ION_EXCHANGE_RESIN.get());
+                        output.accept(ECMaterialItems.DIAMMONIUM_PHOSPHATE.get());
+                        output.accept(ECMaterialItems.UREA.get());
+                        // ==================== 钨材料 ====================
+                        output.accept(ECMaterialItems.SODIUM_TUNGSTATE.get());
+                        output.accept(ECMaterialItems.CALCIUM_TUNGSTATE.get());
+                        output.accept(ECMaterialItems.CRUDE_TUNGSTIC_ACID.get());
+                        output.accept(ECMaterialItems.AMMONIUM_PARATUNGSTATE.get());
+                        output.accept(ECMaterialItems.TUNGSTEN_OXIDE.get());
+                        output.accept(ECMaterialItems.TUNGSTEN_CARBIDE.get());
+                        // ==================== 材料方块 ====================
+                        output.accept(ECMaterialItems.COMBUSTIBLE_ICE.get());
+                        output.accept(ECMaterialItems.DRY_ICE.get());
+
+                        output.accept(ECMaterialBlocks.HYDROGEN_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.HELIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.LITHIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.BERYLLIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.BORON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.CARBON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.NITROGEN_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.OXYGEN_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.FLUORINE_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.NEON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.SODIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.MAGNESIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ALUMINUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.SILICON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.PHOSPHORUS_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.SULFUR_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.CHLORINE_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ARGON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.POTASSIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.CALCIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.SCANDIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.TITANIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.VANADIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.CHROMIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.MANGANESE_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.IRON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.COBALT_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.NICKEL_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.COPPER_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ZINC_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.GALLIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.GERMANIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ARSENIC_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.SELENIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.BROMINE_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.KRYPTON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.RUBIDIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.STRONTIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.YTTRIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ZIRCONIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.NIOBIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.MOLYBDENUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.TECHNETIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.RUTHENIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.RHODIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.PALLADIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.SILVER_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.CADMIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.INDIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.TIN_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ANTIMONY_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.TELLURIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.IODINE_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.XENON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.CESIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.BARIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.LANTHANUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.CERIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.PRASEODYMIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.NEODYMIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.PROMETHIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.SAMARIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.EUROPIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.GADOLINIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.TERBIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.DYSPROSIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.HOLMIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ERBIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.THULIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.YTTERBIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.LUTETIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.HAFNIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.TANTALUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.TUNGSTEN_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.RHENIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.OSMIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.IRIDIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.PLATINUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.GOLD_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.MERCURY_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.THALLIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.LEAD_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.BISMUTH_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.POLONIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ASTATINE_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.RADON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.FRANCIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.RADIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ACTINIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.THORIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.PROTACTINIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.URANIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.NEPTUNIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.PLUTONIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.AMERICIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.CURIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.BERKELIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.CALIFORNIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.EINSTEINIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.FERMIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.MENDELEVIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.NOBELIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.LAWRENCIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.RUTHERFORDIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.DUBNIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.SEABORGIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.BOHRIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.HASSIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.MEITNERIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.DARMSTADTIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.ROENTGENIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.COPERNICIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.NIHONIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.FLEROVIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.MOSCOVIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.LIVERMORIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.TENNESSINE_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.OGANESSON_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.LONGIUM_ELEMENT.get());
+                        output.accept(ECMaterialBlocks.MYSTERIUM_ELEMENT.get());
 
                     })
                     .build());
@@ -362,7 +546,9 @@ public class ECCreativeTabs {
                         ECMaterialBlocks.PYROLUSITE.addToCreativeTab(output::accept); // 软锰矿
                         ECMaterialBlocks.ARGYRODITE.addToCreativeTab(output::accept); // 硫锗矿
                         ECMaterialBlocks.ARSENOPYRITE.addToCreativeTab(output::accept); // 毒砂
-                        ECMaterialBlocks.CARNALLITE.addToCreativeTab(output::accept); // 光卤石
+                        ECMaterialBlocks.BISMUTHINITE.addToCreativeTab(output::accept); // 辉铋矿
+                        ECMaterialBlocks.SCHEELITE.addToCreativeTab(output::accept); // 白钨矿
+                        ECMaterialBlocks.CLAUSTHALITE.addToCreativeTab(output::accept); // 硒铅矿
                         ECMaterialBlocks.CELESTINE.addToCreativeTab(output::accept); // 天青石
                         ECMaterialBlocks.COBALTITE.addToCreativeTab(output::accept); // 辉钴矿
                         ECMaterialBlocks.ZIRCON.addToCreativeTab(output::accept); // 锆英砂
@@ -505,6 +691,25 @@ public class ECCreativeTabs {
                         output.accept(ECElementItems.LIQUID_LONGIUM_BUCKET.get());
                         output.accept(ECElementItems.LIQUID_MYSTERIUM_BUCKET.get());
 
+                        // ==================== 材料液体 ====================
+                        output.accept(ECMaterialItems.HEAVY_OXYGEN_WATER_BUCKET.get());
+                        output.accept(ECMaterialItems.SEAWATER_BUCKET.get());
+                        output.accept(ECMaterialItems.BRINE_BUCKET.get());
+                        output.accept(ECMaterialItems.LIQUID_AIR_BUCKET.get());
+                        output.accept(ECMaterialItems.NUCLEAR_WASTE_BUCKET.get());
+                        output.accept(ECMaterialItems.PETROLEUM_BUCKET.get());
+                        output.accept(ECMaterialItems.LIQUEFIED_PETROLEUM_GAS_BUCKET.get());
+                        output.accept(ECMaterialItems.ASPHALT_BUCKET.get());
+                        output.accept(ECMaterialItems.LIQUID_ETHYLENE_BUCKET.get());
+                        output.accept(ECMaterialItems.DICHLOROETHANE_BUCKET.get());
+                        output.accept(ECMaterialItems.LIQUEFIED_AMMONIA_BUCKET.get());
+                        output.accept(ECMaterialItems.NITRIC_ACID_BUCKET.get());
+                        output.accept(ECMaterialItems.DILUTE_NITRIC_ACID_BUCKET.get());
+                        output.accept(ECMaterialItems.CONCENTRATED_NITRIC_ACID_BUCKET.get());
+                        output.accept(ECMaterialItems.AQUA_REGIA_BUCKET.get());
+                        output.accept(ECMaterialItems.AMMONIUM_TUNGSTATE_SOLUTION_BUCKET.get());
+        output.accept(ECMaterialItems.LIQUID_GRIME_IMPURITIES_BUCKET.get());
+
 
                     })
                     .build());
@@ -637,6 +842,12 @@ public class ECCreativeTabs {
                         output.accept(ECElementItems.OGANESSON_GAS_BUCKET.get());
                         output.accept(ECElementItems.LONGIUM_VAPOR_BUCKET.get());
                         output.accept(ECElementItems.MYSTERIUM_VAPOR_BUCKET.get());
+
+                        // ==================== 材料气体 ====================
+                        output.accept(ECMaterialItems.STEAM_GAS_BUCKET.get());
+                        output.accept(ECMaterialItems.ETHANOL_GAS_BUCKET.get());
+                        output.accept(ECMaterialItems.AMMONIA_GAS_BUCKET.get());
+        output.accept(ECMaterialItems.GRIME_IMPURITIES_GAS_BUCKET.get());
 
 
 
@@ -995,12 +1206,6 @@ public class ECCreativeTabs {
                         output.accept(ECCompoundItems.HAFNIUM_OXYCHLORIDE.get());
                         output.accept(ECCompoundItems.TANTALUM_HYDROXIDE.get());
                         output.accept(ECCompoundItems.TANTALUM_PENTOXIDE.get());
-                        output.accept(ECCompoundItems.SODIUM_TUNGSTATE.get());
-                        output.accept(ECCompoundItems.CALCIUM_TUNGSTATE.get());
-                        output.accept(ECCompoundItems.CRUDE_TUNGSTIC_ACID.get());
-                        output.accept(ECCompoundItems.AMMONIUM_PARATUNGSTATE.get());
-                        output.accept(ECCompoundItems.TUNGSTEN_OXIDE.get());
-                        output.accept(ECCompoundItems.TUNGSTEN_CARBIDE.get());
                         output.accept(ECCompoundItems.RHENIUM_HEPTOXIDE.get());
                         output.accept(ECCompoundItems.RHENIUM_DIOXIDE.get());
                         output.accept(ECCompoundItems.THALLIUM_RICH_FUME.get());
@@ -1105,31 +1310,14 @@ public class ECCreativeTabs {
                         output.accept(ECCompoundItems.MYSTERIUM_OXALATE.get());
                         output.accept(ECCompoundItems.MYSTERIUM_DIFLUORIDE.get());
                         output.accept(ECCompoundItems.OXALIC_ACID.get());
-                        output.accept(ECCompoundItems.BIPHENYL_2_OL.get());
-                        output.accept(ECCompoundItems.ASPHALT.get());
-                        output.accept(ECCompoundItems.COMPLEXING_AGENT.get());
-                        output.accept(ECCompoundItems.COMBUSTIBLE_ICE.get());
-                        output.accept(ECCompoundItems.MONOCRYSTALLINE_SILICON_STICK_PURE.get());
-                        output.accept(ECCompoundItems.CURED_RUBBER.get());
-                        output.accept(ECCompoundItems.POLYVINYL_CHLORIDE.get());
-                        output.accept(ECCompoundItems.ION_EXCHANGE_RESIN.get());
-                        output.accept(ECCompoundItems.NUCLEAR_FUEL_ROD.get());
-                        output.accept(ECCompoundItems.NUCLEAR_FUEL_ROD_U_PU_NP.get());
-                        output.accept(ECCompoundItems.TANNIC_ACID.get());
-                        output.accept(ECCompoundItems.TANNIC_ACID_GERMANIUM_COMPLEX.get());
                         output.accept(ECCompoundItems.INSOLUBLE_RESIDUE_IR_RH_RU_OS.get());
-                        output.accept(ECCompoundItems.JAROSITE.get());
-                        output.accept(ECCompoundItems.RARE_EARTH_EARTH_HYDROXIDE.get());
-                        output.accept(ECCompoundItems.RESIN.get());
-                        output.accept(ECCompoundItems.DIAMMONIUM_PHOSPHATE.get());
-                        output.accept(ECCompoundItems.UREA.get());
-                        output.accept(ECCompoundItems.DRY_ICE.get());
 
-                        // ==================== 同位素气体桶 ====================
+                        // ==================== 化合物气体桶 ====================
                         output.accept(ECCompoundItems.HYDROGEN_CHLORIDE_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.METHANE_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.ETHANE_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.ETHYLENE_GAS_BUCKET.get());
+                        output.accept(ECCompoundItems.ETHYLENE_OXIDE_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.PROPANE_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.N_BUTANE_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.CARBON_MONOXIDE_GAS_BUCKET.get());
@@ -1143,14 +1331,13 @@ public class ECCreativeTabs {
                         output.accept(ECCompoundItems.CESIUM_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.EUROPIUM_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.MERCURY_GAS_BUCKET.get());
-                        output.accept(ECCompoundItems.AMMONIA_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.PETROLEUM_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.NATURAL_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.D_T_FUEL_GAS_BUCKET.get());
                         output.accept(ECCompoundItems.NEUTRON_FLUX_GAS_BUCKET.get());
 
 
-                        // ==================== 同位素液体桶 ====================
+                        // ==================== 化合物液体桶 ====================
                         output.accept(ECCompoundItems.HYDROCHLORIC_ACID_BUCKET.get());
                         output.accept(ECCompoundItems.DILUTE_HYDROCHLORIC_ACID_BUCKET.get());
                         output.accept(ECCompoundItems.CONCENTRATED_HYDROCHLORIC_ACID_BUCKET.get());
@@ -1202,7 +1389,6 @@ public class ECCreativeTabs {
                         output.accept(ECCompoundItems.HAFNIUM_TETRACHLORIDE_BUCKET.get());
                         output.accept(ECCompoundItems.FLUOROTANTALIC_ACID_BUCKET.get());
                         output.accept(ECCompoundItems.TANTALUM_CONTAINING_SOLUTION_BUCKET.get());
-                        output.accept(ECCompoundItems.AMMONIUM_TUNGSTATE_SOLUTION_BUCKET.get());
                         output.accept(ECCompoundItems.CHLOROPLATINIC_ACID_BUCKET.get());
                         output.accept(ECCompoundItems.LIQUID_MERCURY_BUCKET.get());
                         output.accept(ECCompoundItems.THALLIUM_SULFATE_SOLUTION_BUCKET.get());
@@ -1235,12 +1421,6 @@ public class ECCreativeTabs {
                         output.accept(ECCompoundItems.OGANESSON_NITRATE_BUCKET.get());
                         output.accept(ECCompoundItems.LONGIUM_NITRATE_BUCKET.get());
                         output.accept(ECCompoundItems.MYSTERIUM_NITRATE_BUCKET.get());
-                        output.accept(ECCompoundItems.LIQUEFIED_AMMONIA_BUCKET.get());
-                        output.accept(ECCompoundItems.NITRIC_ACID_BUCKET.get());
-                        output.accept(ECCompoundItems.DILUTE_NITRIC_ACID_BUCKET.get());
-                        output.accept(ECCompoundItems.CONCENTRATED_NITRIC_ACID_BUCKET.get());
-                        output.accept(ECCompoundItems.AQUA_REGIA_BUCKET.get());
-                        output.accept(ECCompoundItems.ETHYLENE_OXIDE_BUCKET.get());
                         output.accept(ECCompoundItems.ETHYLENE_GLYCOL_BUCKET.get());
                         output.accept(ECCompoundItems.ALCOHOL_BUCKET.get());
                         output.accept(ECCompoundItems.ALCOHOL_95_BUCKET.get());
@@ -1265,7 +1445,6 @@ public class ECCreativeTabs {
                         output.accept(ECCompoundItems.METHYL_ISOBUTYL_KETONE_BUCKET.get());
                         output.accept(ECCompoundItems.ACETONE_BUCKET.get());
                         output.accept(ECCompoundItems.TRIBUTYL_PHOSPHATE_BUCKET.get());
-                        output.accept(ECCompoundItems.RARE_EARTH_CHLORIDE_BUCKET.get());
                         output.accept(ECCompoundItems.P507_BUCKET.get());
                         output.accept(ECCompoundItems.HIGH_LEVEL_LIQUID_WASTE_BUCKET.get());
 
@@ -1276,7 +1455,7 @@ public class ECCreativeTabs {
     // 化学元素核心：合金
     public static final Supplier<CreativeModeTab> RCE_ALLOY_TAB =
             CREATIVE_MODE_TAB.register("rce_alloy_tab", () -> CreativeModeTab.builder()
-                    .icon(() -> new ItemStack(ECAlloys.CARBON_STEEL.INGOT.get()))
+                    .icon(() -> new ItemStack(ECAlloys.TITANIUM_GRADE_5.INGOT.get()))
                     .title(Component.translatable("itemGroup." + ElementumCore.MODID + ".alloy"))
                     .displayItems((parameters, output) -> {
                         for (ECAlloys.Alloy alloy : ECAlloys.ALL) {

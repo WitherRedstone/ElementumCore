@@ -34,4 +34,12 @@ public interface ECBlockTags {
     static TagKey<Block> rawStorageBlockTag(String elementName) {
         return TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("c", "storage_blocks/raw_" + elementName));
     }
+
+    static TagKey<Block> elementTag(String elementName) {
+        return TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("c", "element_block/" + elementName));
+    }
+
+    static TagKey<Block> elementBlockTag() {
+        return TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath("c", "element_block"));
+    }
 }

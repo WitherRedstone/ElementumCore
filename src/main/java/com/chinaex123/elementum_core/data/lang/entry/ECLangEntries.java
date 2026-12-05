@@ -6,9 +6,6 @@ import java.util.stream.Stream;
 /** 全部翻译键的入口。 */
 public final class ECLangEntries {
 
-    private ECLangEntries() {
-    }
-
     /** 一条翻译：翻译键 + 英文名 + 中文名 */
     public record Entry(String key, String en, String zh) {
     }
@@ -27,9 +24,20 @@ public final class ECLangEntries {
         );
     }
 
+    /** 稀有度 */
+    private static List<Entry> rarity() {
+        return List.of(
+                new Entry("rarity.trash", "Trash", "垃圾"),
+                new Entry("rarity.legendary", "Legendary", "传奇"),
+                new Entry("rarity.ancient", "Ancient", "远古"),
+                new Entry("rarity.mythic", "Mythic", "神话")
+        );
+    }
+
     /** 全部翻译条目 */
     public static final List<Entry> ALL = Stream.of(
             tabs(),
+            rarity(),
             ECElementLangEntries.ALL,
             ECIsotopeLangEntries.ALL,
             ECCompoundLangEntries.ALL,

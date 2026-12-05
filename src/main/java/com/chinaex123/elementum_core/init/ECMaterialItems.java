@@ -1,10 +1,17 @@
 package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
+import com.chinaex123.elementum_core.item.FluidContainerItem;
+import com.chinaex123.elementum_core.item.GasBucketItem;
+import com.chinaex123.elementum_core.item.GlassBarItem;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+
+import static com.chinaex123.elementum_core.init.ECElementItems.BUCKET;
 
 /** 材料 */
 public interface ECMaterialItems {
@@ -132,4 +139,166 @@ public interface ECMaterialItems {
     /** 靶材(氚核(β)) */
     DeferredItem<Item> TARGET_MATERIAL_TRITIUM_NUCLEUS = ITEMS.register("target_material-tritium_nucleus", () -> new Item(new Item.Properties().rarity(Rarity.RARE)));
 
+    // ==================== 实验器皿 ====================
+    /** 1ml 滴管 */
+    DeferredItem<Item> GAUGE_DROPPER_1ML = ITEMS.register("gauge_dropper_1ml", () -> new FluidContainerItem(1, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+    /** 5ml 量筒 */
+    DeferredItem<Item> GRADUATED_CYLINDER_5ML = ITEMS.register("graduated_cylinder_5ml", () -> new FluidContainerItem(5, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+    /** 10ml 量筒 */
+    DeferredItem<Item> GRADUATED_CYLINDER_10ML = ITEMS.register("graduated_cylinder_10ml", () -> new FluidContainerItem(10, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+    /** 25ml 量筒 */
+    DeferredItem<Item> GRADUATED_CYLINDER_25ML = ITEMS.register("graduated_cylinder_25ml", () -> new FluidContainerItem(25, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+    /** 50ml 烧杯 */
+    DeferredItem<Item> BEAKER_50ML = ITEMS.register("beaker_50ml", () -> new FluidContainerItem(50, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+    /** 100ml 烧杯 */
+    DeferredItem<Item> BEAKER_100ML = ITEMS.register("beaker_100ml", () -> new FluidContainerItem(100, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+    /** 250ml 烧杯 */
+    DeferredItem<Item> BEAKER_250ML = ITEMS.register("beaker_250ml", () -> new FluidContainerItem(250, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+    /** 500ml 烧杯 */
+    DeferredItem<Item> BEAKER_500ML = ITEMS.register("beaker_500ml", () -> new FluidContainerItem(500, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+    /** 玻璃罐 */
+    DeferredItem<Item> GLASS_BAR = ITEMS.register("glass_bar", () -> new GlassBarItem(ECLabwareBlocks.GLASS_BAR, 1000, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+    /** 大型玻璃罐 */
+    DeferredItem<Item> LARGE_GLASS_BAR = ITEMS.register("large_glass_bar", () -> new GlassBarItem(ECLabwareBlocks.LARGE_GLASS_BAR, 2000, new Item.Properties().stacksTo(1).rarity(Rarity.COMMON)));
+
+    // ==================== 材料物品 ====================
+    /** 橡胶 */
+    DeferredItem<Item> RUBBER = ITEMS.register("rubber", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 萃取剂(t-BAMBP) */
+    DeferredItem<Item> T_BAMBP = ITEMS.register("t-bambp", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 生物质 */
+    DeferredItem<Item> BIOMASS = ITEMS.register("biomass", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 树皮 */
+    DeferredItem<Item> TREE_BARK = ITEMS.register("tree_bark", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 尘垢杂质 */
+    DeferredItem<Item> GRIME_IMPURITIES = ITEMS.register("grime_impurities", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 稀土 */
+    DeferredItem<Item> RARE_EARTH = ITEMS.register("rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 氯化稀土 */
+    DeferredItem<Item> RARE_EARTH_CHLORIDE = ITEMS.register("rare_earth_chloride", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 镧稀土 */
+    DeferredItem<Item> LANTHANUM_RARE_EARTH = ITEMS.register("lanthanum_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 铈稀土 */
+    DeferredItem<Item> CERIUM_RARE_EARTH = ITEMS.register("cerium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 镨稀土 */
+    DeferredItem<Item> PRASEODYMIUM_RARE_EARTH = ITEMS.register("praseodymium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 钕稀土 */
+    DeferredItem<Item> NEODYMIUM_RARE_EARTH = ITEMS.register("neodymium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 钐稀土 */
+    DeferredItem<Item> SAMARIUM_RARE_EARTH = ITEMS.register("samarium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 铕稀土 */
+    DeferredItem<Item> EUROPIUM_RARE_EARTH = ITEMS.register("europium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 钆稀土 */
+    DeferredItem<Item> GADOLINIUM_RARE_EARTH = ITEMS.register("gadolinium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 铽稀土 */
+    DeferredItem<Item> TERBIUM_RARE_EARTH = ITEMS.register("terbium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 镝稀土 */
+    DeferredItem<Item> DYSPROSIUM_RARE_EARTH = ITEMS.register("dysprosium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 钬稀土 */
+    DeferredItem<Item> HOLMIUM_RARE_EARTH = ITEMS.register("holmium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 铒稀土 */
+    DeferredItem<Item> ERBIUM_RARE_EARTH = ITEMS.register("erbium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 铥稀土 */
+    DeferredItem<Item> THULIUM_RARE_EARTH = ITEMS.register("thulium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 镱稀土 */
+    DeferredItem<Item> YTTERBIUM_RARE_EARTH = ITEMS.register("ytterbium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 镥稀土 */
+    DeferredItem<Item> LUTETIUM_RARE_EARTH = ITEMS.register("lutetium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 钍稀土 */
+    DeferredItem<Item> THORIUM_RARE_EARTH = ITEMS.register("thorium_rare_earth", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+    /** 惰性中微子 */
+    DeferredItem<Item> STERILE_NEUTRINO = ITEMS.register("sterile_neutrino", () -> new Item(new Item.Properties().rarity(Rarity.COMMON)));
+
+    // ==================== 材料液体桶 ====================
+    /** 重氧水桶 */
+    DeferredItem<BucketItem> HEAVY_OXYGEN_WATER_BUCKET = ITEMS.register("heavy_oxygen_water_bucket", () -> new BucketItem(ECMaterialFluids.HEAVY_OXYGEN_WATER.source.get(), BUCKET));
+    /** 海水桶 */
+    DeferredItem<BucketItem> SEAWATER_BUCKET = ITEMS.register("seawater_bucket", () -> new BucketItem(ECMaterialFluids.SEAWATER.source.get(), BUCKET));
+    /** 盐水桶 */
+    DeferredItem<BucketItem> BRINE_BUCKET = ITEMS.register("brine_bucket", () -> new BucketItem(ECMaterialFluids.BRINE.source.get(), BUCKET));
+    /** 液化空气桶 */
+    DeferredItem<BucketItem> LIQUID_AIR_BUCKET = ITEMS.register("liquid_air_bucket", () -> new BucketItem(ECMaterialFluids.LIQUID_AIR.source.get(), BUCKET));
+    /** 核废料桶 */
+    DeferredItem<BucketItem> NUCLEAR_WASTE_BUCKET = ITEMS.register("nuclear_waste_bucket", () -> new BucketItem(ECMaterialFluids.NUCLEAR_WASTE.source.get(), BUCKET));
+    /** 石油桶 */
+    DeferredItem<BucketItem> PETROLEUM_BUCKET = ITEMS.register("petroleum_bucket", () -> new BucketItem(ECMaterialFluids.PETROLEUM.source.get(), BUCKET));
+    /** 液化石油气桶 */
+    DeferredItem<BucketItem> LIQUEFIED_PETROLEUM_GAS_BUCKET = ITEMS.register("liquefied_petroleum_gas_bucket", () -> new BucketItem(ECMaterialFluids.LIQUEFIED_PETROLEUM_GAS.source.get(), BUCKET));
+    /** 沥青桶 */
+    DeferredItem<BucketItem> ASPHALT_BUCKET = ITEMS.register("asphalt_bucket", () -> new BucketItem(ECMaterialFluids.ASPHALT.source.get(), BUCKET));
+    /** 液态乙烯桶 */
+    DeferredItem<BucketItem> LIQUID_ETHYLENE_BUCKET = ITEMS.register("liquid_ethylene_bucket", () -> new BucketItem(ECMaterialFluids.LIQUID_ETHYLENE.source.get(), BUCKET));
+    /** 二氯乙烷桶 */
+    DeferredItem<BucketItem> DICHLOROETHANE_BUCKET = ITEMS.register("dichloroethane_bucket", () -> new BucketItem(ECMaterialFluids.DICHLOROETHANE.source.get(), BUCKET));
+    DeferredItem<BucketItem> LIQUEFIED_AMMONIA_BUCKET = ITEMS.register("liquefied_ammonia_bucket", () -> new BucketItem(ECMaterialFluids.LIQUEFIED_AMMONIA.source.get(), BUCKET));
+    DeferredItem<BucketItem> NITRIC_ACID_BUCKET = ITEMS.register("nitric_acid_bucket", () -> new BucketItem(ECMaterialFluids.NITRIC_ACID.source.get(), BUCKET));
+    DeferredItem<BucketItem> DILUTE_NITRIC_ACID_BUCKET = ITEMS.register("dilute_nitric_acid_bucket", () -> new BucketItem(ECMaterialFluids.DILUTE_NITRIC_ACID.source.get(), BUCKET));
+    DeferredItem<BucketItem> CONCENTRATED_NITRIC_ACID_BUCKET = ITEMS.register("concentrated_nitric_acid_bucket", () -> new BucketItem(ECMaterialFluids.CONCENTRATED_NITRIC_ACID.source.get(), BUCKET));
+    DeferredItem<BucketItem> AQUA_REGIA_BUCKET = ITEMS.register("aqua_regia_bucket", () -> new BucketItem(ECMaterialFluids.AQUA_REGIA.source.get(), BUCKET));
+    DeferredItem<BucketItem> AMMONIUM_TUNGSTATE_SOLUTION_BUCKET = ITEMS.register("ammonium_tungstate_solution_bucket", () -> new BucketItem(ECMaterialFluids.AMMONIUM_TUNGSTATE_SOLUTION.source.get(), BUCKET));
+
+    // ==================== 材料气体桶 ====================
+    /** 水蒸气桶 */
+    DeferredItem<GasBucketItem> STEAM_GAS_BUCKET = ITEMS.register("steam_gas_bucket", () -> new GasBucketItem(ECMaterialGases.STEAM_GAS.get(), BUCKET));
+    /** 乙醇桶 */
+    DeferredItem<GasBucketItem> ETHANOL_GAS_BUCKET = ITEMS.register("ethanol_gas_bucket", () -> new GasBucketItem(ECMaterialGases.ETHANOL_GAS.get(), BUCKET));
+    DeferredItem<GasBucketItem> AMMONIA_GAS_BUCKET = ITEMS.register("ammonia_gas_bucket", () -> new GasBucketItem(ECMaterialGases.AMMONIA_GAS.get(), BUCKET));
+
+    // ==================== 化工材料 ====================
+    /** 邻苯酚 */
+    DeferredItem<Item> BIPHENYL_2_OL = ITEMS.register("biphenyl-2-ol", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 络合剂 */
+    DeferredItem<Item> COMPLEXING_AGENT = ITEMS.register("complexing_agent", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 晶硅棒(高纯度) */
+    DeferredItem<Item> MONOCRYSTALLINE_SILICON_STICK_PURE = ITEMS.register("monocrystalline_silicon_stick-pure", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 硫化橡胶 */
+    DeferredItem<Item> CURED_RUBBER = ITEMS.register("cured_rubber", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 聚氯乙烯 */
+    DeferredItem<Item> POLYVINYL_CHLORIDE = ITEMS.register("polyvinyl_chloride", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 核燃料棒 */
+    DeferredItem<Item> NUCLEAR_FUEL_ROD = ITEMS.register("nuclear_fuel_rod", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 核燃料棒(铀钚镎) */
+    DeferredItem<Item> NUCLEAR_FUEL_ROD_U_PU_NP = ITEMS.register("nuclear_fuel_rod-u_pu_np", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 丹宁酸 */
+    DeferredItem<Item> TANNIC_ACID = ITEMS.register("tannic_acid", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 丹宁-锗络合物 */
+    DeferredItem<Item> TANNIC_ACID_GERMANIUM_COMPLEX = ITEMS.register("tannic_acid-germanium_complex", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 黄钾铁矾 */
+    DeferredItem<Item> JAROSITE = ITEMS.register("jarosite", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 富集氢氧化稀土 */
+    DeferredItem<Item> RARE_EARTH_EARTH_HYDROXIDE = ITEMS.register("rare_earth_earth_hydroxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 树脂 */
+    DeferredItem<Item> RESIN = ITEMS.register("resin", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 离子交换树脂 */
+    DeferredItem<Item> ION_EXCHANGE_RESIN = ITEMS.register("ion-exchange_resin", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 磷酸二铵 */
+    DeferredItem<Item> DIAMMONIUM_PHOSPHATE = ITEMS.register("diammonium_phosphate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 尿素 */
+    DeferredItem<Item> UREA = ITEMS.register("urea", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+
+    // ==================== 材料方块物品 ====================
+    /** 可燃冰 */
+    DeferredItem<BlockItem> COMBUSTIBLE_ICE = ITEMS.register("combustible_ice", () -> new BlockItem(ECMaterialBlocks.COMBUSTIBLE_ICE.get(), new Item.Properties().rarity(Rarity.EPIC)));
+    /** 干冰 */
+    DeferredItem<BlockItem> DRY_ICE = ITEMS.register("dry_ice", () -> new BlockItem(ECMaterialBlocks.DRY_ICE.get(), new Item.Properties().rarity(Rarity.EPIC)));
+    // ==================== 钨材料 ====================
+    /** 钨酸钠 */
+    DeferredItem<Item> SODIUM_TUNGSTATE = ITEMS.register("sodium_tungstate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 钨酸钙 */
+    DeferredItem<Item> CALCIUM_TUNGSTATE = ITEMS.register("calcium_tungstate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 钨酸(粗) */
+    DeferredItem<Item> CRUDE_TUNGSTIC_ACID = ITEMS.register("crude_tungstic_acid", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 仲钨酸铵 */
+    DeferredItem<Item> AMMONIUM_PARATUNGSTATE = ITEMS.register("ammonium_paratungstate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 氧化钨 */
+    DeferredItem<Item> TUNGSTEN_OXIDE = ITEMS.register("tungsten_oxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 碳化钨 */
+    DeferredItem<Item> TUNGSTEN_CARBIDE = ITEMS.register("tungsten_carbide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    // ==================== 尘垢杂质 ====================
+    /** 尘垢杂质方块 */
+    DeferredItem<BlockItem> GRIME_IMPURITIES_BLOCK = ITEMS.register("grime_impurities_block", () -> new BlockItem(ECMaterialBlocks.GRIME_IMPURITIES_BLOCK.get(), new Item.Properties().rarity(Rarity.COMMON)));
+    /** 液态尘垢杂质桶 */
+    DeferredItem<BucketItem> LIQUID_GRIME_IMPURITIES_BUCKET = ITEMS.register("liquid_grime_impurities_bucket", () -> new BucketItem(ECMaterialFluids.LIQUID_GRIME_IMPURITIES.source.get(), BUCKET));
+    /** 气态尘垢杂质桶 */
+    DeferredItem<GasBucketItem> GRIME_IMPURITIES_GAS_BUCKET = ITEMS.register("grime_impurities_gas_bucket", () -> new GasBucketItem(ECMaterialGases.GRIME_IMPURITIES_GAS.get(), BUCKET));
 }

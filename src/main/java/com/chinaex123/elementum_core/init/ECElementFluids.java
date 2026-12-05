@@ -446,6 +446,9 @@ public interface ECElementFluids {
 
     static void register(IEventBus eventBus) {
         ECElementFluidTypes.FLUID_TYPES.register(eventBus);
+        // 必须先让 ECMaterialFluids 完成类初始化，它的流体登记进本类的 FLUIDS，
+        // 一旦 FLUIDS 的 RegisterEvent 已经触发，再往 DeferredRegister 里加条目会直接抛异常
+        ECMaterialFluids.FLUIDS.register(eventBus);
         FLUIDS.register(eventBus);
         ECIsotopeFluids.FLUIDS.register(eventBus);
         ECCompoundFluids.FLUIDS.register(eventBus);

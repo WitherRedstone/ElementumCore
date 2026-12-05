@@ -65,9 +65,19 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
             this.dropSelf(specialOre.END_ORE.get());
         }
 
+        for (var entry : ECElementBlocks.BLOCKS.getEntries()) {
+            if (entry.getId().getPath().endsWith("_element_block")) {
+                this.dropSelf(entry.get());
+            }
+        }
+
         for (ECAlloys.Alloy alloy : ECAlloys.ALL) {
             this.dropSelf(alloy.BLOCK.get());
         }
+
+        this.dropSelf(ECMaterialBlocks.COMBUSTIBLE_ICE.get());
+        this.dropSelf(ECMaterialBlocks.DRY_ICE.get());
+        this.dropSelf(ECMaterialBlocks.GRIME_IMPURITIES_BLOCK.get());
     }
 
     private ECElementItems.OreItems getOreItemsByName(String elementName) {

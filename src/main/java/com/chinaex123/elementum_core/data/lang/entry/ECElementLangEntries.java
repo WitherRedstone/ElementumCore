@@ -6,9 +6,6 @@ import java.util.stream.Stream;
 /** 120 种元素的语言条目。 */
 public final class ECElementLangEntries {
 
-    private ECElementLangEntries() {
-    }
-
     /** 元素 - 方块（1）。 */
     private static List<ECLangEntries.Entry> block1() {
         return List.of(
@@ -987,7 +984,9 @@ public final class ECElementLangEntries {
                 new ECLangEntries.Entry("block.elementum_core.barite", "Barite", "重晶石"),
                 new ECLangEntries.Entry("block.elementum_core.beryl", "Beryl", "绿柱石"),
                 new ECLangEntries.Entry("block.elementum_core.borax", "Borax", "硼砂"),
-                new ECLangEntries.Entry("block.elementum_core.carnallite", "Carnallite", "光卤石"),
+                new ECLangEntries.Entry("block.elementum_core.bismuthinite", "Bismuthinite", "辉铋矿"),
+                new ECLangEntries.Entry("block.elementum_core.scheelite", "Scheelite", "白钨矿"),
+                new ECLangEntries.Entry("block.elementum_core.clausthalite", "Clausthalite", "硒铅矿"),
                 new ECLangEntries.Entry("block.elementum_core.celestine", "Celestine", "天青石"),
                 new ECLangEntries.Entry("block.elementum_core.chromite", "Chromite", "铬铁矿"),
                 new ECLangEntries.Entry("block.elementum_core.cinnabar", "Cinnabar", "朱砂"),
@@ -998,7 +997,9 @@ public final class ECElementLangEntries {
                 new ECLangEntries.Entry("block.elementum_core.deepslate_barite", "Deepslate Barite", "深层重晶石"),
                 new ECLangEntries.Entry("block.elementum_core.deepslate_beryl", "Deepslate Beryl", "深层绿柱石"),
                 new ECLangEntries.Entry("block.elementum_core.deepslate_borax", "Deepslate Borax", "深层硼砂"),
-                new ECLangEntries.Entry("block.elementum_core.deepslate_carnallite", "Deepslate Carnallite", "深层光卤石"),
+                new ECLangEntries.Entry("block.elementum_core.deepslate_bismuthinite", "Deepslate Bismuthinite", "深层辉铋矿"),
+                new ECLangEntries.Entry("block.elementum_core.deepslate_scheelite", "Deepslate Scheelite", "深层白钨矿"),
+                new ECLangEntries.Entry("block.elementum_core.deepslate_clausthalite", "Deepslate Clausthalite", "深层硒铅矿"),
                 new ECLangEntries.Entry("block.elementum_core.deepslate_celestine", "Deepslate Celestine", "深层天青石"),
                 new ECLangEntries.Entry("block.elementum_core.deepslate_chromite", "Deepslate Chromite", "深层铬铁矿"),
                 new ECLangEntries.Entry("block.elementum_core.deepslate_cinnabar", "Deepslate Cinnabar", "深层朱砂"),
@@ -1024,7 +1025,9 @@ public final class ECElementLangEntries {
                 new ECLangEntries.Entry("block.elementum_core.end_barite", "End Barite", "末地重晶石"),
                 new ECLangEntries.Entry("block.elementum_core.end_beryl", "End Beryl", "末地绿柱石"),
                 new ECLangEntries.Entry("block.elementum_core.end_borax", "End Borax", "末地硼砂"),
-                new ECLangEntries.Entry("block.elementum_core.end_carnallite", "End Carnallite", "末地光卤石"),
+                new ECLangEntries.Entry("block.elementum_core.end_bismuthinite", "End Bismuthinite", "末地辉铋矿"),
+                new ECLangEntries.Entry("block.elementum_core.end_scheelite", "End Scheelite", "末地白钨矿"),
+                new ECLangEntries.Entry("block.elementum_core.end_clausthalite", "End Clausthalite", "末地硒铅矿"),
                 new ECLangEntries.Entry("block.elementum_core.end_celestine", "End Celestine", "末地天青石"),
                 new ECLangEntries.Entry("block.elementum_core.end_chromite", "End Chromite", "末地铬铁矿"),
                 new ECLangEntries.Entry("block.elementum_core.end_cinnabar", "End Cinnabar", "末地朱砂"),
@@ -1055,7 +1058,9 @@ public final class ECElementLangEntries {
                 new ECLangEntries.Entry("block.elementum_core.nether_barite", "Nether Barite", "下界重晶石"),
                 new ECLangEntries.Entry("block.elementum_core.nether_beryl", "Nether Beryl", "下界绿柱石"),
                 new ECLangEntries.Entry("block.elementum_core.nether_borax", "Nether Borax", "下界硼砂"),
-                new ECLangEntries.Entry("block.elementum_core.nether_carnallite", "Nether Carnallite", "下界光卤石"),
+                new ECLangEntries.Entry("block.elementum_core.nether_bismuthinite", "Nether Bismuthinite", "下界辉铋矿"),
+                new ECLangEntries.Entry("block.elementum_core.nether_scheelite", "Nether Scheelite", "下界白钨矿"),
+                new ECLangEntries.Entry("block.elementum_core.nether_clausthalite", "Nether Clausthalite", "下界硒铅矿"),
                 new ECLangEntries.Entry("block.elementum_core.nether_celestine", "Nether Celestine", "下界天青石"),
                 new ECLangEntries.Entry("block.elementum_core.nether_chromite", "Nether Chromite", "下界铬铁矿"),
                 new ECLangEntries.Entry("block.elementum_core.nether_cinnabar", "Nether Cinnabar", "下界朱砂"),

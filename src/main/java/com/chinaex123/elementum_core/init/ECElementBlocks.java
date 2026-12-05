@@ -8,6 +8,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
@@ -348,10 +349,20 @@ public class ECElementBlocks {
 
     public static <T extends Block> DeferredBlock<T> registerBlocks(String name, Supplier<T> block, Rarity rarity) {
         DeferredBlock<T> blocks = BLOCKS.register(name, block);
-        DeferredItem<Item> blockItem = ECElementItems.ITEMS.register(name,
-                () -> new BlockItem(blocks.get(), new Item.Properties().rarity(rarity)));
+        DeferredItem<Item> blockItem = ECElementItems.ITEMS.register(name, () -> new BlockItem(blocks.get(), new Item.Properties().rarity(rarity)));
         OreBlocks.ALL_ITEMS.add(blockItem);
         return blocks;
+    }
+
+    public static DeferredBlock<Block> registerElementBlocks(String name, float hardness, float resistance, Rarity rarity) {
+        return registerBlocks(name, () -> new Block(oreProps(hardness, resistance)), rarity);
+    }
+
+    public static BlockBehaviour.Properties oreProps(float hardness, float resistance) {
+        return BlockBehaviour.Properties.of()
+                .mapColor(MapColor.STONE)
+                .strength(hardness, resistance)
+                .requiresCorrectToolForDrops();
     }
 
     public static void register(IEventBus eventBus) {

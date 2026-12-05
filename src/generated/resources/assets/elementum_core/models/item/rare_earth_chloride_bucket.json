@@ -1,6 +1,0 @@
-{
-  "parent": "neoforge:item/bucket",
-  "flip_gas": false,
-  "fluid": "elementum_core:rare_earth_chloride",
-  "loader": "neoforge:fluid_container"
-}

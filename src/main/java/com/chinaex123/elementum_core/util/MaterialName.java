@@ -2,9 +2,6 @@ package com.chinaex123.elementum_core.util;
 
 public class MaterialName {
 
-    /**
-     * 从物品名中提取材料名
-     */
     public static String extractMaterialName(String itemName) {
         if (itemName.startsWith("crushed_raw_")) {
             return itemName.substring("crushed_raw_".length());
@@ -21,10 +18,10 @@ public class MaterialName {
         return itemName;
     }
 
-    /**
-     * 从方块名中提取材料名
-     */
     public static String extractBlockMaterialName(String blockName) {
+        if (blockName.endsWith("_element_block")) {
+            return blockName.substring(0, blockName.length() - "_element_block".length());
+        }
         if (blockName.startsWith("deepslate_")) {
             int oreIndex = blockName.lastIndexOf("_ore");
             if (oreIndex > 0) {

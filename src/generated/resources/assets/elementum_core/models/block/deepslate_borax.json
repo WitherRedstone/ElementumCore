@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "elementum_core:block/elements/borax/deepslate_borax"
+    "all": "elementum_core:block/special/borax/deepslate_borax"
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "elementum_core:block/elements/molybdenite/deepslate_molybdenite"
+    "all": "elementum_core:block/special/molybdenite/deepslate_molybdenite"
   }
 }

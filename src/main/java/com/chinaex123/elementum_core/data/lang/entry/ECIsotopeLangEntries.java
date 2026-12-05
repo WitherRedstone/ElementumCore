@@ -6,9 +6,6 @@ import java.util.stream.Stream;
 /** 同位素的语言条目。 */
 public final class ECIsotopeLangEntries {
 
-    private ECIsotopeLangEntries() {
-    }
-
     /** 同位素 - 方块 */
     private static List<ECLangEntries.Entry> block() {
         return List.of(

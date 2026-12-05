@@ -128,5 +128,23 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
             storageBlockTag.add(alloy.BLOCK.get());
             this.tag(ECBlockTags.storageBlockTag(alloy.name)).add(alloy.BLOCK.get());
         }
+
+        // ==================== 材料方块 ====================
+        pickaxeTag.add(ECMaterialBlocks.COMBUSTIBLE_ICE.get(), ECMaterialBlocks.DRY_ICE.get(), ECMaterialBlocks.GRIME_IMPURITIES_BLOCK.get());
+
+        // ==================== 元素块 ====================
+        for (DeferredHolder<Block, ? extends Block> holder : ECMaterialBlocks.BLOCKS.getEntries()) {
+            var elementBlockTag = this.tag(ECBlockTags.elementBlockTag());
+            String path = holder.getId().getPath().toLowerCase(java.util.Locale.ROOT);
+            if (!path.endsWith("_element_block")) {
+                continue;
+            }
+
+            String elementName = path.substring(0, path.length() - "_element_block".length());
+            this.tag(ECBlockTags.elementTag(elementName)).add(holder.get());
+            elementBlockTag.add(holder.get());
+            pickaxeTag.add(holder.get());
+            diamondToolTag.add(holder.get());
+        }
     }
 }

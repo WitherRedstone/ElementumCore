@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "elementum_core:block/elements/patronite/deepslate_patronite"
+    "all": "elementum_core:block/special/patronite/deepslate_patronite"
   }
 }

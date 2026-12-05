@@ -16,7 +16,9 @@ public class ElementumCore {
     public ElementumCore(IEventBus modEventBus, ModContainer modContainer) {
 
         ECElementBlocks.register(modEventBus);
+        ECLabwareBlocks.register(modEventBus);
         ECElementItems.register(modEventBus);
+        ECContainers.register(modEventBus);
         ECElementFluids.register(modEventBus);
         ECElementGases.register(modEventBus);
         ECAlloys.register(modEventBus);
