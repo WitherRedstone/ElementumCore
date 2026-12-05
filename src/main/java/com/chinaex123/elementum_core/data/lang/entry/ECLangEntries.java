@@ -13,14 +13,26 @@ public final class ECLangEntries {
     /** 创造模式物品栏 */
     private static List<Entry> tabs() {
         return List.of(
-                new Entry("itemGroup.elementum_core.element_block", "Elementum Core: Element Blocks", "化学元素核心：元素方块"),
-                new Entry("itemGroup.elementum_core.element_fluid", "Elementum Core: Element Fluids", "化学元素核心：元素流体"),
-                new Entry("itemGroup.elementum_core.element_gas", "Elementum Core: Element Gases", "化学元素核心：元素气体"),
-                new Entry("itemGroup.elementum_core.element_item", "Elementum Core: Element Items", "化学元素核心：元素物品"),
-                new Entry("itemGroup.elementum_core.isotope", "Elementum Core: Isotopes", "化学元素核心：同位素"),
-                new Entry("itemGroup.elementum_core.material_item", "Elementum Core: Element", "化学元素核心：材料"),
-                new Entry("itemGroup.elementum_core.compound", "Elementum Core: Compounds", "化学元素核心：化合物"),
-                new Entry("itemGroup.elementum_core.alloy", "Elementum Core: Alloys", "化学元素核心：合金")
+                new Entry("itemGroup.elementum_core.elements", "Elementum Core: Elements", "化学元素核心：元素"),
+                new Entry("itemGroup.elementum_core.isotopes", "Elementum Core: Isotopes", "化学元素核心：同位素"),
+                new Entry("itemGroup.elementum_core.compounds", "Elementum Core: Compounds", "化学元素核心：化合物"),
+                new Entry("itemGroup.elementum_core.materials", "Elementum Core: Materials", "化学元素核心：材料"),
+                new Entry("creative_tab.elementum_core.elements_items", "Element Items", "元素物品"),
+                new Entry("creative_tab.elementum_core.elements_blocks", "Element Blocks", "元素方块"),
+                new Entry("creative_tab.elementum_core.elements_fluids", "Element Fluids", "元素流体"),
+                new Entry("creative_tab.elementum_core.elements_gases", "Element Gases", "元素气体"),
+                new Entry("creative_tab.elementum_core.isotopes_items", "Isotope Items", "同位素物品"),
+                new Entry("creative_tab.elementum_core.isotopes_blocks", "Isotope Blocks", "同位素方块"),
+                new Entry("creative_tab.elementum_core.isotopes_fluids", "Isotope Fluids", "同位素流体"),
+                new Entry("creative_tab.elementum_core.isotopes_gases", "Isotope Gases", "同位素气体"),
+                new Entry("creative_tab.elementum_core.compounds_items", "Compound Items", "化合物物品"),
+                new Entry("creative_tab.elementum_core.compounds_fluids", "Compound Fluids", "化合物流体"),
+                new Entry("creative_tab.elementum_core.compounds_gases", "Compound Gases", "化合物气体"),
+                new Entry("creative_tab.elementum_core.materials_items", "Material Items", "材料物品"),
+                new Entry("creative_tab.elementum_core.materials_blocks", "Material Blocks", "材料方块"),
+                new Entry("creative_tab.elementum_core.materials_fluids", "Material Fluids", "材料流体"),
+                new Entry("creative_tab.elementum_core.materials_gases", "Material Gases", "材料气体"),
+                new Entry("creative_tab.elementum_core.shift_hint", "Hold Shift to select multiple sections", "按住 Shift 可选择多个分类")
         );
     }
 

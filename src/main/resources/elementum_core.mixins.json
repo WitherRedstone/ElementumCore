@@ -1,11 +1,14 @@
-{
+﻿{
   "required": true,
   "package": "com.chinaex123.elementum_core.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "AbstractContainerMenuMixin"
   ],
-  "client": [],
+  "client": [
+    "client.CreativeModeInventoryScreenInvoker",
+    "client.CreativeSectionButtonsMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   },
