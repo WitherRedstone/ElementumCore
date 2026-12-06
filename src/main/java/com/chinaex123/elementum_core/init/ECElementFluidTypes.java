@@ -349,6 +349,10 @@ public interface ECElementFluidTypes {
     DeferredHolder<FluidType, FluidType> DILUTE_SULFURIC_ACID_TYPE = registerFluid("dilute_sulfuric_acid", 0, 0, 1060, 293, 1300, 0.014, false, false, false, false, true, false, false);
     /** 浓硫酸 */
     DeferredHolder<FluidType, FluidType> CONCENTRATED_SULFURIC_ACID_TYPE = registerFluid("concentrated_sulfuric_acid", 0, 0, 1840, 293, 25000, 0.014, false, false, false, false, true, false, false);
+    /** 三氯氢硅 */
+    DeferredHolder<FluidType, FluidType> TRICHLOROSILANE_TYPE = registerFluid("trichlorosilane", 0, 0, 1342, 293, 350, 0.014, false, false, false, false, true, false, false);
+    /** 磷酸 */
+    DeferredHolder<FluidType, FluidType> PHOSPHORIC_ACID_TYPE = registerFluid("phosphoric_acid", 0, 0, 1685, 293, 22000, 0.014, false, false, false, false, true, false, false);
     /** 液态二氧化硫 */
     DeferredHolder<FluidType, FluidType> SULFUR_DIOXIDE_TYPE = registerFluid("sulfur_dioxide", 0, 0, 1460, 263, 430, 0.014, false, false, false, false, true, false, false);
     /** 液态三氧化硫 */

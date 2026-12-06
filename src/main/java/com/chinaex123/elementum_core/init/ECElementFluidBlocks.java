@@ -1,5 +1,6 @@
 package com.chinaex123.elementum_core.init;
 
+import com.chinaex123.elementum_core.block.LiquidNitrogenBlock;
 import net.minecraft.world.level.block.LiquidBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -24,7 +25,10 @@ public interface ECElementFluidBlocks {
     /** 碳流体 */
     DeferredBlock<LiquidBlock> LIQUID_CARBON = register("liquid_carbon", ECElementFluids.LIQUID_CARBON.source, 100.0F, 0.65F, 0.45F, 0.55F, MapColor.COLOR_BLACK);
     /** 氮流体 */
-    DeferredBlock<LiquidBlock> LIQUID_NITROGEN = register("liquid_nitrogen", ECElementFluids.LIQUID_NITROGEN.source, 100.0F, 0.95F, 0.95F, 0.95F, MapColor.COLOR_LIGHT_BLUE);
+    DeferredBlock<LiquidBlock> LIQUID_NITROGEN = ECElementBlocks.BLOCKS.register("liquid_nitrogen",
+            () -> new LiquidNitrogenBlock(ECElementFluids.LIQUID_NITROGEN.source.get(), BlockBehaviour.Properties.of()
+                    .noLootTable().liquid().replaceable().noCollission().strength(100.0F).friction(0.95F)
+                    .speedFactor(0.95F).jumpFactor(0.95F).mapColor(MapColor.COLOR_LIGHT_BLUE).sound(SoundType.EMPTY)));
     /** 氧流体 */
     DeferredBlock<LiquidBlock> LIQUID_OXYGEN = register("liquid_oxygen", ECElementFluids.LIQUID_OXYGEN.source, 100.0F, 0.95F, 0.95F, 0.95F, MapColor.COLOR_LIGHT_BLUE);
     /** 氟流体 */
@@ -253,293 +257,297 @@ public interface ECElementFluidBlocks {
     DeferredBlock<LiquidBlock> LIQUID_MYSTERIUM = register("liquid_mysterium", ECElementFluids.LIQUID_MYSTERIUM.source, 100.0F, 0.80F, 0.55F, 0.65F, MapColor.COLOR_PURPLE);
 
     // ==================== 同位素 ====================
-    /** 液态锂-7 流体方块 */
+    /** 液态锂-7 */
     DeferredBlock<LiquidBlock> LIQUID_LITHIUM_7 = register("liquid_lithium-7", ECIsotopeFluids.LIQUID_LITHIUM_7.source, 100.0F, 0.80F, 0.80F, 0.78F, MapColor.METAL);
-    /** 溴-79 流体方块 */
+    /** 溴-79 */
     DeferredBlock<LiquidBlock> BROMINE_79 = register("bromine-79", ECIsotopeFluids.BROMINE_79.source, 100.0F, 0.65F, 0.16F, 0.16F, MapColor.COLOR_BROWN);
-    /** 液态锶-88 流体方块 */
+    /** 液态锶-88 */
     DeferredBlock<LiquidBlock> STRONTIUM_88 = register("liquid_strontium-88", ECIsotopeFluids.LIQUID_STRONTIUM_88.source, 100.0F, 0.78F, 0.78F, 0.76F, MapColor.METAL);
-    /** 液态钼-98 流体方块 */
+    /** 液态钼-98 */
     DeferredBlock<LiquidBlock> LIQUID_MOLYBDENUM_98 = register("liquid_molybdenum-98", ECIsotopeFluids.LIQUID_MOLYBDENUM_98.source, 100.0F, 0.72F, 0.74F, 0.77F, MapColor.METAL);
-    /** 液态钼-99 流体方块 */
+    /** 液态钼-99 */
     DeferredBlock<LiquidBlock> LIQUID_MOLYBDENUM_99 = register("liquid_molybdenum-99", ECIsotopeFluids.LIQUID_MOLYBDENUM_99.source, 100.0F, 0.72F, 0.74F, 0.77F, MapColor.METAL);
-    /** 液态碲-129 流体方块 */
+    /** 液态碲-129 */
     DeferredBlock<LiquidBlock> LIQUID_TELLURIUM_129 = register("liquid_tellurium-129", ECIsotopeFluids.LIQUID_TELLURIUM_129.source, 100.0F, 0.23F, 0.20F, 0.17F, MapColor.COLOR_BLACK);
     /** 铯-137 溶液方块 */
     DeferredBlock<LiquidBlock> CESIUM_137_SOLUTION = register("cesium-137_solution", ECIsotopeFluids.CESIUM_137_SOLUTION.source, 100.0F, 0.50F, 0.75F, 0.88F, MapColor.COLOR_LIGHT_BLUE);
-    /** 液态金-197 流体方块 */
+    /** 液态金-197 */
     DeferredBlock<LiquidBlock> LIQUID_GOLD_197 = register("liquid_gold-197", ECIsotopeFluids.LIQUID_GOLD_197.source, 100.0F, 0.88F, 0.66F, 0.18F, MapColor.COLOR_YELLOW);
-    /** 汞-196 流体方块 */
+    /** 汞-196 */
     DeferredBlock<LiquidBlock> HYDRARGYRUM_196 = register("hydrargyrum-196", ECIsotopeFluids.HYDRARGYRUM_196.source, 100.0F, 0.79F, 0.80F, 0.82F, MapColor.METAL);
-    /** 汞-197 流体方块 */
+    /** 汞-197 */
     DeferredBlock<LiquidBlock> HYDRARGYRUM_197 = register("hydrargyrum-197", ECIsotopeFluids.HYDRARGYRUM_197.source, 100.0F, 0.79F, 0.80F, 0.82F, MapColor.METAL);
-    /** 汞-198 流体方块 */
+    /** 汞-198 */
     DeferredBlock<LiquidBlock> HYDRARGYRUM_198 = register("hydrargyrum-198", ECIsotopeFluids.HYDRARGYRUM_198.source, 100.0F, 0.79F, 0.80F, 0.82F, MapColor.METAL);
-    /** 液态铅-208 流体方块 */
+    /** 液态铅-208 */
     DeferredBlock<LiquidBlock> LIQUID_LEAD_208 = register("liquid_lead-208", ECIsotopeFluids.LIQUID_LEAD_208.source, 100.0F, 0.60F, 0.63F, 0.66F, MapColor.COLOR_GRAY);
-    /** 液态铋-209 流体方块 */
+    /** 液态铋-209 */
     DeferredBlock<LiquidBlock> LIQUID_BISMUTH_209 = register("liquid_bismuth-209", ECIsotopeFluids.LIQUID_BISMUTH_209.source, 100.0F, 0.76F, 0.74F, 0.78F, MapColor.METAL);
-    /** 液态镭-226 流体方块 */
+    /** 液态镭-226 */
     DeferredBlock<LiquidBlock> LIQUID_RADIUM_226 = register("liquid_radium-226", ECIsotopeFluids.LIQUID_RADIUM_226.source, 100.0F, 0.56F, 0.83F, 0.85F, MapColor.METAL);
-    /** 液态钍-230 流体方块 */
+    /** 液态钍-230 */
     DeferredBlock<LiquidBlock> LIQUID_THORIUM_230 = register("liquid_thorium-230", ECIsotopeFluids.LIQUID_THORIUM_230.source, 100.0F, 0.77F, 0.77F, 0.75F, MapColor.METAL);
-    /** 液态铀-235 流体方块 */
+    /** 液态铀-235 */
     DeferredBlock<LiquidBlock> LIQUID_URANIUM_235 = register("liquid_uranium-235", ECIsotopeFluids.LIQUID_URANIUM_235.source, 100.0F, 0.75F, 0.74F, 0.69F, MapColor.METAL);
-    /** 液态铀-238 流体方块 */
+    /** 液态铀-238 */
     DeferredBlock<LiquidBlock> LIQUID_URANIUM_238 = register("liquid_uranium-238", ECIsotopeFluids.LIQUID_URANIUM_238.source, 100.0F, 0.75F, 0.74F, 0.69F, MapColor.METAL);
-    /** 液态钚-239 流体方块 */
+    /** 液态钚-239 */
     DeferredBlock<LiquidBlock> LIQUID_PLUTONIUM_239 = register("liquid_plutonium-239", ECIsotopeFluids.LIQUID_PLUTONIUM_239.source, 100.0F, 0.74F, 0.72F, 0.67F, MapColor.METAL);
-    /** 液态钚-244 流体方块 */
+    /** 液态钚-244 */
     DeferredBlock<LiquidBlock> LIQUID_PLUTONIUM_244 = register("liquid_plutonium-244", ECIsotopeFluids.LIQUID_PLUTONIUM_244.source, 100.0F, 0.74F, 0.72F, 0.67F, MapColor.METAL);
-    /** 液态镅-243 流体方块 */
+    /** 液态镅-243 */
     DeferredBlock<LiquidBlock> LIQUID_AMERICIUM_243 = register("liquid_americium-243", ECIsotopeFluids.LIQUID_AMERICIUM_243.source, 100.0F, 0.76F, 0.74F, 0.80F, MapColor.METAL);
-    /** 液态锔-244 流体方块 */
+    /** 液态锔-244 */
     DeferredBlock<LiquidBlock> LIQUID_CURIUM_244 = register("liquid_curium-244", ECIsotopeFluids.LIQUID_CURIUM_244.source, 100.0F, 0.77F, 0.72F, 0.83F, MapColor.METAL);
-    /** 液态锔-248 流体方块 */
+    /** 液态锔-248 */
     DeferredBlock<LiquidBlock> LIQUID_CURIUM_248 = register("liquid_curium-248", ECIsotopeFluids.LIQUID_CURIUM_248.source, 100.0F, 0.77F, 0.72F, 0.83F, MapColor.METAL);
-    /** 液态锫-249 流体方块 */
+    /** 液态锫-249 */
     DeferredBlock<LiquidBlock> LIQUID_BERKELIUM_249 = register("liquid_berkelium-249", ECIsotopeFluids.LIQUID_BERKELIUM_249.source, 100.0F, 0.77F, 0.71F, 0.85F, MapColor.METAL);
-    /** 液态锎-249 流体方块 */
+    /** 液态锎-249 */
     DeferredBlock<LiquidBlock> LIQUID_CALIFORNIUM_249 = register("liquid_californium-249", ECIsotopeFluids.LIQUID_CALIFORNIUM_249.source, 100.0F, 0.76F, 0.71F, 0.85F, MapColor.METAL);
-    /** 液态锎-252 流体方块 */
+    /** 液态锎-252 */
     DeferredBlock<LiquidBlock> LIQUID_CALIFORNIUM_252 = register("liquid_californium-252", ECIsotopeFluids.LIQUID_CALIFORNIUM_252.source, 100.0F, 0.75F, 0.69F, 0.88F, MapColor.METAL);
-    /** 液态锿-253 流体方块 */
+    /** 液态锿-253 */
     DeferredBlock<LiquidBlock> LIQUID_EINSTEINIUM_253 = register("liquid_einsteinium-253", ECIsotopeFluids.LIQUID_EINSTEINIUM_253.source, 100.0F, 0.75F, 0.68F, 0.87F, MapColor.METAL);
-    /** 液态锿-254 流体方块 */
+    /** 液态锿-254 */
     DeferredBlock<LiquidBlock> LIQUID_EINSTEINIUM_254 = register("liquid_einsteinium-254", ECIsotopeFluids.LIQUID_EINSTEINIUM_254.source, 100.0F, 0.75F, 0.68F, 0.87F, MapColor.METAL);
 
 
     // ==================== 化合物 ====================
 
-    /** 盐酸 流体方块 */
+    /** 盐酸 */
     DeferredBlock<LiquidBlock> HYDROCHLORIC_ACID = register("hydrochloric_acid", ECCompoundFluids.HYDROCHLORIC_ACID.source, 100.0F, 0.90F, 0.92F, 0.92F, MapColor.SNOW);
-    /** 稀盐酸 流体方块 */
+    /** 稀盐酸 */
     DeferredBlock<LiquidBlock> DILUTE_HYDROCHLORIC_ACID = register("dilute_hydrochloric_acid", ECCompoundFluids.DILUTE_HYDROCHLORIC_ACID.source, 100.0F, 0.91F, 0.94F, 0.94F, MapColor.SNOW);
-    /** 浓盐酸 流体方块 */
+    /** 浓盐酸 */
     DeferredBlock<LiquidBlock> CONCENTRATED_HYDROCHLORIC_ACID = register("concentrated_hydrochloric_acid", ECCompoundFluids.CONCENTRATED_HYDROCHLORIC_ACID.source, 100.0F, 0.88F, 0.87F, 0.82F, MapColor.SAND);
-    /** 过氧化氢 流体方块 */
+    /** 过氧化氢 */
     DeferredBlock<LiquidBlock> HYDROGEN_PEROXIDE = register("hydrogen_peroxide", ECCompoundFluids.HYDROGEN_PEROXIDE.source, 100.0F, 0.91F, 0.94F, 0.95F, MapColor.SNOW);
-    /** 硫酸锂溶液 流体方块 */
+    /** 硫酸锂溶液 */
     DeferredBlock<LiquidBlock> LITHIUM_SULFATE_SOLUTION = register("lithium_sulfate_solution", ECCompoundFluids.LITHIUM_SULFATE_SOLUTION.source, 100.0F, 0.89F, 0.91F, 0.93F, MapColor.SNOW);
-    /** 碳酸锂溶液 流体方块 */
+    /** 碳酸锂溶液 */
     DeferredBlock<LiquidBlock> LITHIUM_CARBONATE_SOLUTION = register("lithium_carbonate_solution", ECCompoundFluids.LITHIUM_CARBONATE_SOLUTION.source, 100.0F, 0.90F, 0.92F, 0.93F, MapColor.SNOW);
-    /** 氯化锂溶液 流体方块 */
+    /** 氯化锂溶液 */
     DeferredBlock<LiquidBlock> LITHIUM_CHLORIDE_SOLUTION = register("lithium_chloride_solution", ECCompoundFluids.LITHIUM_CHLORIDE_SOLUTION.source, 100.0F, 0.89F, 0.91F, 0.93F, MapColor.SNOW);
-    /** 硼酸溶液 流体方块 */
+    /** 硼酸溶液 */
     DeferredBlock<LiquidBlock> BORIC_ACID_SOLUTION = register("boric_acid_solution", ECCompoundFluids.BORIC_ACID_SOLUTION.source, 100.0F, 0.92F, 0.94F, 0.95F, MapColor.SNOW);
-    /** 氢氟酸 流体方块 */
+    /** 氢氟酸 */
     DeferredBlock<LiquidBlock> HYDROFLUORIC_ACID = register("hydrofluoric_acid", ECCompoundFluids.HYDROFLUORIC_ACID.source, 100.0F, 0.91F, 0.93F, 0.93F, MapColor.SNOW);
-    /** 碳酸钠溶液 流体方块 */
+    /** 碳酸钠溶液 */
     DeferredBlock<LiquidBlock> SODIUM_CARBONATE_SOLUTION = register("sodium_carbonate_solution", ECCompoundFluids.SODIUM_CARBONATE_SOLUTION.source, 100.0F, 0.89F, 0.91F, 0.91F, MapColor.SNOW);
-    /** 氢氧化钠溶液 流体方块 */
+    /** 氢氧化钠溶液 */
     DeferredBlock<LiquidBlock> SODIUM_HYDROXIDE_SOLUTION = register("sodium_hydroxide_solution", ECCompoundFluids.SODIUM_HYDROXIDE_SOLUTION.source, 100.0F, 0.88F, 0.90F, 0.89F, MapColor.SNOW);
-    /** 饱和氯化钠溶液 流体方块 */
+    /** 饱和氯化钠溶液 */
     DeferredBlock<LiquidBlock> SATURATED_SODIUM_CHLORIDE_SOLUTION = register("saturated_sodium_chloride_solution", ECCompoundFluids.SATURATED_SODIUM_CHLORIDE_SOLUTION.source, 100.0F, 0.87F, 0.90F, 0.91F, MapColor.SNOW);
-    /** 过氧化钠-氢氧化钠混合液 流体方块 */
+    /** 过氧化钠-氢氧化钠混合液 */
     DeferredBlock<LiquidBlock> SODIUM_PEROXIDE_SODIUM_HYDROXIDE_MIXED_SOLUTION = register("sodium_peroxide-sodium_hydroxide_mixed_solution", ECCompoundFluids.SODIUM_PEROXIDE_SODIUM_HYDROXIDE_MIXED_SOLUTION.source, 100.0F, 0.86F, 0.89F, 0.90F, MapColor.SNOW);
-    /** 氯化镁溶液 流体方块 */
+    /** 氯化镁溶液 */
     DeferredBlock<LiquidBlock> MAGNESIUM_CHLORIDE_SOLUTION = register("magnesium_chloride_solution", ECCompoundFluids.MAGNESIUM_CHLORIDE_SOLUTION.source, 100.0F, 0.88F, 0.91F, 0.92F, MapColor.SNOW);
-    /** 液态白磷 流体方块 */
+    /** 液态白磷 */
     DeferredBlock<LiquidBlock> LIQUID_WHITE_PHOSPHORUS = register("liquid_white_phosphorus", ECCompoundFluids.LIQUID_WHITE_PHOSPHORUS.source, 100.0F, 0.91F, 0.88F, 0.63F, MapColor.SAND);
-    /** 硫酸 流体方块 */
+    /** 硫酸 */
     DeferredBlock<LiquidBlock> SULFURIC_ACID = register("sulfuric_acid", ECCompoundFluids.SULFURIC_ACID.source, 100.0F, 0.91F, 0.90F, 0.85F, MapColor.SNOW);
-    /** 稀硫酸 流体方块 */
+    /** 稀硫酸 */
     DeferredBlock<LiquidBlock> DILUTE_SULFURIC_ACID = register("dilute_sulfuric_acid", ECCompoundFluids.DILUTE_SULFURIC_ACID.source, 100.0F, 0.91F, 0.93F, 0.90F, MapColor.SNOW);
-    /** 浓硫酸 流体方块 */
+    /** 浓硫酸 */
     DeferredBlock<LiquidBlock> CONCENTRATED_SULFURIC_ACID = register("concentrated_sulfuric_acid", ECCompoundFluids.CONCENTRATED_SULFURIC_ACID.source, 100.0F, 0.89F, 0.86F, 0.77F, MapColor.SAND);
-    /** 液态二氧化硫 流体方块 */
+    /** 三氯氢硅 */
+    DeferredBlock<LiquidBlock> TRICHLOROSILANE = register("trichlorosilane", ECCompoundFluids.TRICHLOROSILANE.source, 100.0F, 0.91F, 0.90F, 0.85F, MapColor.SNOW);
+    /** 磷酸 */
+    DeferredBlock<LiquidBlock> PHOSPHORIC_ACID = register("phosphoric_acid", ECCompoundFluids.PHOSPHORIC_ACID.source, 100.0F, 0.89F, 0.86F, 0.77F, MapColor.SAND);
+    /** 液态二氧化硫 */
     DeferredBlock<LiquidBlock> SULFUR_DIOXIDE = register("sulfur_dioxide", ECCompoundFluids.SULFUR_DIOXIDE.source, 100.0F, 0.85F, 0.86F, 0.88F, MapColor.SNOW);
-    /** 液态三氧化硫 流体方块 */
+    /** 液态三氧化硫 */
     DeferredBlock<LiquidBlock> SULFUR_TRIOXIDE = register("sulfur_trioxide", ECCompoundFluids.SULFUR_TRIOXIDE.source, 100.0F, 0.89F, 0.90F, 0.92F, MapColor.SNOW);
-    /** 氯化钾溶液 流体方块 */
+    /** 氯化钾溶液 */
     DeferredBlock<LiquidBlock> POTASSIUM_CHLORIDE_SOLUTION = register("potassium_chloride_solution", ECCompoundFluids.POTASSIUM_CHLORIDE_SOLUTION.source, 100.0F, 0.89F, 0.91F, 0.92F, MapColor.SNOW);
-    /** 四氯化钛溶液 流体方块 */
+    /** 四氯化钛溶液 */
     DeferredBlock<LiquidBlock> TITANIUM_TETRACHLORIDE_SOLUTION = register("titanium_tetrachloride_solution", ECCompoundFluids.TITANIUM_TETRACHLORIDE_SOLUTION.source, 100.0F, 0.91F, 0.90F, 0.84F, MapColor.SNOW);
-    /** 铬酸钠溶液 流体方块 */
+    /** 铬酸钠溶液 */
     DeferredBlock<LiquidBlock> SODIUM_CHROMATE_SOLUTION = register("sodium_chromate_solution", ECCompoundFluids.SODIUM_CHROMATE_SOLUTION.source, 100.0F, 0.91F, 0.77F, 0.23F, MapColor.COLOR_YELLOW);
-    /** 硫酸锰溶液 流体方块 */
+    /** 硫酸锰溶液 */
     DeferredBlock<LiquidBlock> MANGANESE_SULFATE_SOLUTION = register("manganese_sulfate_solution", ECCompoundFluids.MANGANESE_SULFATE_SOLUTION.source, 100.0F, 0.85F, 0.63F, 0.66F, MapColor.COLOR_PINK);
-    /** 硫酸钴溶液 流体方块 */
+    /** 硫酸钴溶液 */
     DeferredBlock<LiquidBlock> COBALTOUS_SULFATE_SOLUTION = register("cobaltous_sulfate_solution", ECCompoundFluids.COBALTOUS_SULFATE_SOLUTION.source, 100.0F, 0.75F, 0.31F, 0.43F, MapColor.DIRT);
-    /** 氢氧化镓溶液 流体方块 */
+    /** 氢氧化镓溶液 */
     DeferredBlock<LiquidBlock> GALLIUM_HYDROXIDE_SOLUTION = register("gallium_hydroxide_solution", ECCompoundFluids.GALLIUM_HYDROXIDE_SOLUTION.source, 100.0F, 0.89F, 0.92F, 0.93F, MapColor.SNOW);
-    /** 四氯化锗 流体方块 */
+    /** 四氯化锗 */
     DeferredBlock<LiquidBlock> GERMANIUM_TETRACHLORIDE = register("germanium_tetrachloride", ECCompoundFluids.GERMANIUM_TETRACHLORIDE.source, 100.0F, 0.90F, 0.91F, 0.92F, MapColor.SNOW);
-    /** 亚硒酸溶液 流体方块 */
+    /** 亚硒酸溶液 */
     DeferredBlock<LiquidBlock> SELENIOUS_ACID_SOLUTION = register("selenious_acid_solution", ECCompoundFluids.SELENIOUS_ACID_SOLUTION.source, 100.0F, 0.91F, 0.93F, 0.86F, MapColor.SNOW);
-    /** 氢溴酸 流体方块 */
+    /** 氢溴酸 */
     DeferredBlock<LiquidBlock> HYDROBROMIC_ACID = register("hydrobromic_acid", ECCompoundFluids.HYDROBROMIC_ACID.source, 100.0F, 0.88F, 0.86F, 0.78F, MapColor.SAND);
-    /** 溴苯 流体方块 */
+    /** 溴苯 */
     DeferredBlock<LiquidBlock> BROMOBENZENE = register("bromobenzene", ECCompoundFluids.BROMOBENZENE.source, 100.0F, 0.85F, 0.82F, 0.69F, MapColor.SAND);
-    /** 四氯化锆 流体方块 */
+    /** 四氯化锆 */
     DeferredBlock<LiquidBlock> ZIRCONIUM_TETRACHLORIDE = register("zirconium_tetrachloride", ECCompoundFluids.ZIRCONIUM_TETRACHLORIDE.source, 100.0F, 0.92F, 0.92F, 0.92F, MapColor.SNOW);
-    /** 氟氧铌酸 流体方块 */
+    /** 氟氧铌酸 */
     DeferredBlock<LiquidBlock> FLUORONIOBIC_ACID = register("fluoroniobic_acid", ECCompoundFluids.FLUORONIOBIC_ACID.source, 100.0F, 0.90F, 0.91F, 0.93F, MapColor.SNOW);
-    /** 含铌溶液 流体方块 */
+    /** 含铌溶液 */
     DeferredBlock<LiquidBlock> NIOBIUM_CONTAINING_SOLUTION = register("niobium-containing_solution", ECCompoundFluids.NIOBIUM_CONTAINING_SOLUTION.source, 100.0F, 0.89F, 0.90F, 0.92F, MapColor.SNOW);
-    /** 氯钯酸 流体方块 */
+    /** 氯钯酸 */
     DeferredBlock<LiquidBlock> CHLOROPALLADIC_ACID = register("chloropalladic_acid", ECCompoundFluids.CHLOROPALLADIC_ACID.source, 100.0F, 0.54F, 0.29F, 0.16F, MapColor.COLOR_RED);
-    /** 富镧有机相 流体方块 */
+    /** 富镧有机相 */
     DeferredBlock<LiquidBlock> LANTHANUM_RICH_ORGANIC_PHASE = register("lanthanum-rich_organic_phase", ECCompoundFluids.LANTHANUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.91F, 0.89F, 0.75F, MapColor.SAND);
-    /** 富铈有机相 流体方块 */
+    /** 富铈有机相 */
     DeferredBlock<LiquidBlock> CERIUM_RICH_ORGANIC_PHASE = register("cerium-rich_organic_phase", ECCompoundFluids.CERIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.92F, 0.86F, 0.66F, MapColor.SAND);
-    /** 富镨有机相 流体方块 */
+    /** 富镨有机相 */
     DeferredBlock<LiquidBlock> PRASEODYMIUM_RICH_ORGANIC_PHASE = register("praseodymium-rich_organic_phase", ECCompoundFluids.PRASEODYMIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.90F, 0.86F, 0.63F, MapColor.SAND);
-    /** 富钕有机相 流体方块 */
+    /** 富钕有机相 */
     DeferredBlock<LiquidBlock> NEODYMIUM_RICH_ORGANIC_PHASE = register("neodymium-rich_organic_phase", ECCompoundFluids.NEODYMIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.89F, 0.85F, 0.60F, MapColor.SAND);
-    /** 富钐有机相 流体方块 */
+    /** 富钐有机相 */
     DeferredBlock<LiquidBlock> SAMARIUM_RICH_ORGANIC_PHASE = register("samarium-rich_organic_phase", ECCompoundFluids.SAMARIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.88F, 0.83F, 0.56F, MapColor.SAND);
-    /** 富铕有机相 流体方块 */
+    /** 富铕有机相 */
     DeferredBlock<LiquidBlock> EUROPIUM_RICH_ORGANIC_PHASE = register("europium-rich_organic_phase", ECCompoundFluids.EUROPIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.91F, 0.83F, 0.63F, MapColor.SAND);
-    /** 富钆有机相 流体方块 */
+    /** 富钆有机相 */
     DeferredBlock<LiquidBlock> GADOLINIUM_RICH_ORGANIC_PHASE = register("gadolinium-rich_organic_phase", ECCompoundFluids.GADOLINIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.89F, 0.82F, 0.66F, MapColor.SAND);
-    /** 富铽有机相 流体方块 */
+    /** 富铽有机相 */
     DeferredBlock<LiquidBlock> TERBIUM_RICH_ORGANIC_PHASE = register("terbium-rich_organic_phase", ECCompoundFluids.TERBIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.88F, 0.80F, 0.66F, MapColor.SAND);
-    /** 富镝有机相 流体方块 */
+    /** 富镝有机相 */
     DeferredBlock<LiquidBlock> DYSPROSIUM_RICH_ORGANIC_PHASE = register("dysprosium-rich_organic_phase", ECCompoundFluids.DYSPROSIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.87F, 0.79F, 0.63F, MapColor.SAND);
-    /** 富钬有机相 流体方块 */
+    /** 富钬有机相 */
     DeferredBlock<LiquidBlock> HOLMIUM_RICH_ORGANIC_PHASE = register("holmium-rich_organic_phase", ECCompoundFluids.HOLMIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.86F, 0.78F, 0.60F, MapColor.SAND);
-    /** 富铒有机相 流体方块 */
+    /** 富铒有机相 */
     DeferredBlock<LiquidBlock> ERBIUM_RICH_ORGANIC_PHASE = register("erbium-rich_organic_phase", ECCompoundFluids.ERBIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.85F, 0.77F, 0.60F, MapColor.SAND);
-    /** 富铥有机相 流体方块 */
+    /** 富铥有机相 */
     DeferredBlock<LiquidBlock> THULIUM_RICH_ORGANIC_PHASE = register("thulium-rich_organic_phase", ECCompoundFluids.THULIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.85F, 0.75F, 0.60F, MapColor.SAND);
-    /** 富镱有机相 流体方块 */
+    /** 富镱有机相 */
     DeferredBlock<LiquidBlock> YTTERBIUM_RICH_ORGANIC_PHASE = register("ytterbium-rich_organic_phase", ECCompoundFluids.YTTERBIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.84F, 0.74F, 0.59F, MapColor.SAND);
-    /** 富镥有机相 流体方块 */
+    /** 富镥有机相 */
     DeferredBlock<LiquidBlock> LUTETIUM_RICH_ORGANIC_PHASE = register("lutetium-rich_organic_phase", ECCompoundFluids.LUTETIUM_RICH_ORGANIC_PHASE.source, 100.0F, 0.83F, 0.72F, 0.58F, MapColor.SAND);
-    /** 四氯化铪 流体方块 */
+    /** 四氯化铪 */
     DeferredBlock<LiquidBlock> HAFNIUM_TETRACHLORIDE = register("hafnium_tetrachloride", ECCompoundFluids.HAFNIUM_TETRACHLORIDE.source, 100.0F, 0.92F, 0.92F, 0.93F, MapColor.SNOW);
-    /** 氟氧钽酸 流体方块 */
+    /** 氟氧钽酸 */
     DeferredBlock<LiquidBlock> FLUOROTANTALIC_ACID = register("fluorotantalic_acid", ECCompoundFluids.FLUOROTANTALIC_ACID.source, 100.0F, 0.90F, 0.92F, 0.93F, MapColor.SNOW);
-    /** 含钽溶液 流体方块 */
+    /** 含钽溶液 */
     DeferredBlock<LiquidBlock> TANTALUM_CONTAINING_SOLUTION = register("tantalum-containing_solution", ECCompoundFluids.TANTALUM_CONTAINING_SOLUTION.source, 100.0F, 0.89F, 0.91F, 0.93F, MapColor.SNOW);
-    /** 钨酸铵溶液 流体方块 */
+    /** 钨酸铵溶液 */
     DeferredBlock<LiquidBlock> AMMONIUM_TUNGSTATE_SOLUTION = register("ammonium_tungstate_solution", ECMaterialFluids.AMMONIUM_TUNGSTATE_SOLUTION.source, 100.0F, 0.92F, 0.91F, 0.88F, MapColor.SNOW);
-    /** 氯铂酸 流体方块 */
+    /** 氯铂酸 */
     DeferredBlock<LiquidBlock> CHLOROPLATINIC_ACID = register("chloroplatinic_acid", ECCompoundFluids.CHLOROPLATINIC_ACID.source, 100.0F, 0.85F, 0.54F, 0.16F, MapColor.COLOR_ORANGE);
-    /** 液态汞 流体方块 */
+    /** 液态汞 */
     DeferredBlock<LiquidBlock> LIQUID_MERCURY = register("liquid_mercury", ECCompoundFluids.LIQUID_MERCURY.source, 100.0F, 0.78F, 0.80F, 0.82F, MapColor.METAL);
-    /** 硫酸铊溶液 流体方块 */
+    /** 硫酸铊溶液 */
     DeferredBlock<LiquidBlock> THALLIUM_SULFATE_SOLUTION = register("thallium_sulfate_solution", ECCompoundFluids.THALLIUM_SULFATE_SOLUTION.source, 100.0F, 0.89F, 0.91F, 0.90F, MapColor.SNOW);
-    /** 砹化银溶液 流体方块 */
+    /** 砹化银溶液 */
     DeferredBlock<LiquidBlock> SILVER_ASTATIDE_SOLUTION = register("silver_astatide_solution", ECCompoundFluids.SILVER_ASTATIDE_SOLUTION.source, 100.0F, 0.86F, 0.86F, 0.88F, MapColor.SNOW);
-    /** 溴化镭溶液 流体方块 */
+    /** 溴化镭溶液 */
     DeferredBlock<LiquidBlock> RADIUM_BROMIDE_SOLUTION = register("radium_bromide_solution", ECCompoundFluids.RADIUM_BROMIDE_SOLUTION.source, 100.0F, 0.89F, 0.89F, 0.85F, MapColor.SNOW);
-    /** 铀滤液 流体方块 */
+    /** 铀滤液 */
     DeferredBlock<LiquidBlock> URANIUM_FILTRATE = register("uranium_filtrate", ECCompoundFluids.URANIUM_FILTRATE.source, 100.0F, 0.85F, 0.86F, 0.60F, MapColor.SAND);
-    /** 铀-238溶液 流体方块 */
+    /** 铀-238溶液 */
     DeferredBlock<LiquidBlock> URANIUM_238_SOLUTION = register("uranium-238_solution", ECCompoundFluids.URANIUM_238_SOLUTION.source, 100.0F, 0.83F, 0.86F, 0.56F, MapColor.SAND);
-    /** 硝酸锔 流体方块 */
+    /** 硝酸锔 */
     DeferredBlock<LiquidBlock> CURIUM_NITRATE = register("curium_nitrate", ECCompoundFluids.CURIUM_NITRATE.source, 100.0F, 0.90F, 0.86F, 0.75F, MapColor.SAND);
-    /** 硝酸锫 流体方块 */
+    /** 硝酸锫 */
     DeferredBlock<LiquidBlock> BERKELIUM_NITRATE = register("berkelium_nitrate", ECCompoundFluids.BERKELIUM_NITRATE.source, 100.0F, 0.89F, 0.85F, 0.73F, MapColor.SAND);
-    /** 硝酸锎 流体方块 */
+    /** 硝酸锎 */
     DeferredBlock<LiquidBlock> CALIFORNIUM_NITRATE = register("californium_nitrate", ECCompoundFluids.CALIFORNIUM_NITRATE.source, 100.0F, 0.89F, 0.83F, 0.71F, MapColor.SAND);
-    /** 硝酸锿 流体方块 */
+    /** 硝酸锿 */
     DeferredBlock<LiquidBlock> EINSTEINIUM_NITRATE = register("einsteinium_nitrate", ECCompoundFluids.EINSTEINIUM_NITRATE.source, 100.0F, 0.88F, 0.82F, 0.68F, MapColor.SAND);
-    /** 硝酸镄 流体方块 */
+    /** 硝酸镄 */
     DeferredBlock<LiquidBlock> FERMIUM_NITRATE = register("fermium_nitrate", ECCompoundFluids.FERMIUM_NITRATE.source, 100.0F, 0.87F, 0.80F, 0.66F, MapColor.SAND);
-    /** 硝酸钔 流体方块 */
+    /** 硝酸钔 */
     DeferredBlock<LiquidBlock> MENDELEVIUM_NITRATE = register("mendelevium_nitrate", ECCompoundFluids.MENDELEVIUM_NITRATE.source, 100.0F, 0.86F, 0.78F, 0.64F, MapColor.SAND);
-    /** 硝酸锘 流体方块 */
+    /** 硝酸锘 */
     DeferredBlock<LiquidBlock> NOBELIUM_NITRATE = register("nobelium_nitrate", ECCompoundFluids.NOBELIUM_NITRATE.source, 100.0F, 0.85F, 0.77F, 0.61F, MapColor.SAND);
-    /** 硝酸铹 流体方块 */
+    /** 硝酸铹 */
     DeferredBlock<LiquidBlock> LAWRENCIUM_NITRATE = register("lawrencium_nitrate", ECCompoundFluids.LAWRENCIUM_NITRATE.source, 100.0F, 0.85F, 0.75F, 0.59F, MapColor.SAND);
-    /** 硝酸𬬻 流体方块 */
+    /** 硝酸𬬻 */
     DeferredBlock<LiquidBlock> RUTHERFORDIUM_NITRATE = register("rutherfordium_nitrate", ECCompoundFluids.RUTHERFORDIUM_NITRATE.source, 100.0F, 0.84F, 0.74F, 0.56F, MapColor.SAND);
-    /** 硝酸𬭊 流体方块 */
+    /** 硝酸𬭊 */
     DeferredBlock<LiquidBlock> DUBNIUM_NITRATE = register("dubnium_nitrate", ECCompoundFluids.DUBNIUM_NITRATE.source, 100.0F, 0.83F, 0.72F, 0.54F, MapColor.SAND);
-    /** 硝酸𬭳 流体方块 */
+    /** 硝酸𬭳 */
     DeferredBlock<LiquidBlock> SEABORGIUM_NITRATE = register("seaborgium_nitrate", ECCompoundFluids.SEABORGIUM_NITRATE.source, 100.0F, 0.82F, 0.71F, 0.52F, MapColor.SAND);
-    /** 硝酸𬭛 流体方块 */
+    /** 硝酸𬭛 */
     DeferredBlock<LiquidBlock> BOHRIUM_NITRATE = register("bohrium_nitrate", ECCompoundFluids.BOHRIUM_NITRATE.source, 100.0F, 0.82F, 0.69F, 0.49F, MapColor.SAND);
-    /** 硝酸𬭶 流体方块 */
+    /** 硝酸𬭶 */
     DeferredBlock<LiquidBlock> HASSIUM_NITRATE = register("hassium_nitrate", ECCompoundFluids.HASSIUM_NITRATE.source, 100.0F, 0.81F, 0.67F, 0.47F, MapColor.SAND);
-    /** 硝酸鿏 流体方块 */
+    /** 硝酸鿏 */
     DeferredBlock<LiquidBlock> MEITNERIUM_NITRATE = register("meitnerium_nitrate", ECCompoundFluids.MEITNERIUM_NITRATE.source, 100.0F, 0.80F, 0.66F, 0.45F, MapColor.SAND);
-    /** 硝酸𫟼 流体方块 */
+    /** 硝酸𫟼 */
     DeferredBlock<LiquidBlock> DARMSTADTIUM_NITRATE = register("darmstadtium_nitrate", ECCompoundFluids.DARMSTADTIUM_NITRATE.source, 100.0F, 0.79F, 0.64F, 0.42F, MapColor.COLOR_ORANGE);
-    /** 硝酸𬬭 流体方块 */
+    /** 硝酸𬬭 */
     DeferredBlock<LiquidBlock> ROENTGENIUM_NITRATE = register("roentgenium_nitrate", ECCompoundFluids.ROENTGENIUM_NITRATE.source, 100.0F, 0.78F, 0.63F, 0.40F, MapColor.COLOR_ORANGE);
-    /** 硝酸鿔 流体方块 */
+    /** 硝酸鿔 */
     DeferredBlock<LiquidBlock> COPERNICIUM_NITRATE = register("copernicium_nitrate", ECCompoundFluids.COPERNICIUM_NITRATE.source, 100.0F, 0.78F, 0.61F, 0.38F, MapColor.COLOR_ORANGE);
-    /** 硝酸鿭 流体方块 */
+    /** 硝酸鿭 */
     DeferredBlock<LiquidBlock> NIHONIUM_NITRATE = register("nihonium_nitrate", ECCompoundFluids.NIHONIUM_NITRATE.source, 100.0F, 0.77F, 0.60F, 0.35F, MapColor.COLOR_ORANGE);
-    /** 硝酸𫓧 流体方块 */
+    /** 硝酸𫓧 */
     DeferredBlock<LiquidBlock> FLEROVIUM_NITRATE = register("flerovium_nitrate", ECCompoundFluids.FLEROVIUM_NITRATE.source, 100.0F, 0.76F, 0.58F, 0.33F, MapColor.COLOR_ORANGE);
-    /** 硝酸镆 流体方块 */
+    /** 硝酸镆 */
     DeferredBlock<LiquidBlock> MOSCOVIUM_NITRATE = register("moscovium_nitrate", ECCompoundFluids.MOSCOVIUM_NITRATE.source, 100.0F, 0.75F, 0.56F, 0.31F, MapColor.COLOR_ORANGE);
-    /** 硝酸𫟷 流体方块 */
+    /** 硝酸𫟷 */
     DeferredBlock<LiquidBlock> LIVERMORIUM_NITRATE = register("livermorium_nitrate", ECCompoundFluids.LIVERMORIUM_NITRATE.source, 100.0F, 0.75F, 0.55F, 0.28F, MapColor.COLOR_ORANGE);
-    /** 硝酸鿬 流体方块 */
+    /** 硝酸鿬 */
     DeferredBlock<LiquidBlock> TENNESSINE_NITRATE = register("tennessine_nitrate", ECCompoundFluids.TENNESSINE_NITRATE.source, 100.0F, 0.74F, 0.53F, 0.26F, MapColor.COLOR_ORANGE);
-    /** 硝酸鿫 流体方块 */
+    /** 硝酸鿫 */
     DeferredBlock<LiquidBlock> OGANESSON_NITRATE = register("oganesson_nitrate", ECCompoundFluids.OGANESSON_NITRATE.source, 100.0F, 0.73F, 0.52F, 0.24F, MapColor.COLOR_ORANGE);
-    /** 硝酸鑨 流体方块 */
+    /** 硝酸鑨 */
     DeferredBlock<LiquidBlock> LONGIUM_NITRATE = register("longium_nitrate", ECCompoundFluids.LONGIUM_NITRATE.source, 100.0F, 0.72F, 0.50F, 0.21F, MapColor.COLOR_ORANGE);
-    /** 硝酸镾 流体方块 */
+    /** 硝酸镾 */
     DeferredBlock<LiquidBlock> MYSTERIUM_NITRATE = register("mysterium_nitrate", ECCompoundFluids.MYSTERIUM_NITRATE.source, 100.0F, 0.71F, 0.49F, 0.19F, MapColor.COLOR_ORANGE);
-    /** 液氨 流体方块 */
+    /** 液氨 */
     DeferredBlock<LiquidBlock> LIQUEFIED_AMMONIA = register("liquefied_ammonia", ECMaterialFluids.LIQUEFIED_AMMONIA.source, 100.0F, 0.78F, 0.88F, 0.91F, MapColor.SNOW);
-    /** 硝酸 流体方块 */
+    /** 硝酸 */
     DeferredBlock<LiquidBlock> NITRIC_ACID = register("nitric_acid", ECMaterialFluids.NITRIC_ACID.source, 100.0F, 0.91F, 0.92F, 0.72F, MapColor.SAND);
-    /** 稀硝酸 流体方块 */
+    /** 稀硝酸 */
     DeferredBlock<LiquidBlock> DILUTE_NITRIC_ACID = register("dilute_nitric_acid", ECMaterialFluids.DILUTE_NITRIC_ACID.source, 100.0F, 0.93F, 0.94F, 0.85F, MapColor.SNOW);
-    /** 浓硝酸 流体方块 */
+    /** 浓硝酸 */
     DeferredBlock<LiquidBlock> CONCENTRATED_NITRIC_ACID = register("concentrated_nitric_acid", ECMaterialFluids.CONCENTRATED_NITRIC_ACID.source, 100.0F, 0.89F, 0.89F, 0.63F, MapColor.SAND);
-    /** 王水 流体方块 */
+    /** 王水 */
     DeferredBlock<LiquidBlock> AQUA_REGIA = register("aqua_regia", ECMaterialFluids.AQUA_REGIA.source, 100.0F, 0.85F, 0.64F, 0.16F, MapColor.COLOR_ORANGE);
-    /** 乙二醇 流体方块 */
+    /** 乙二醇 */
     DeferredBlock<LiquidBlock> ETHYLENE_GLYCOL = register("ethylene_glycol", ECCompoundFluids.ETHYLENE_GLYCOL.source, 100.0F, 0.90F, 0.92F, 0.93F, MapColor.SNOW);
-    /** 酒精(100%) 流体方块 */
+    /** 酒精(100%) */
     DeferredBlock<LiquidBlock> ALCOHOL = register("alcohol", ECCompoundFluids.ALCOHOL.source, 100.0F, 0.88F, 0.90F, 0.92F, MapColor.SNOW);
-    /** 酒精(95%) 流体方块 */
+    /** 酒精(95%) */
     DeferredBlock<LiquidBlock> ALCOHOL_95 = register("alcohol_95", ECCompoundFluids.ALCOHOL_95.source, 100.0F, 0.88F, 0.90F, 0.92F, MapColor.SNOW);
-    /** 酒精(75%) 流体方块 */
+    /** 酒精(75%) */
     DeferredBlock<LiquidBlock> ALCOHOL_75 = register("alcohol_75", ECCompoundFluids.ALCOHOL_75.source, 100.0F, 0.88F, 0.90F, 0.92F, MapColor.SNOW);
-    /** 甲苯 流体方块 */
+    /** 甲苯 */
     DeferredBlock<LiquidBlock> METHYLBENZENE = register("methylbenzene", ECCompoundFluids.METHYLBENZENE.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
-    /** 二甲苯 流体方块 */
+    /** 二甲苯 */
     DeferredBlock<LiquidBlock> XYLENES = register("xylenes", ECCompoundFluids.XYLENES.source, 100.0F, 0.86F, 0.89F, 0.92F, MapColor.SNOW);
-    /** 苯 流体方块 */
+    /** 苯 */
     DeferredBlock<LiquidBlock> BENZENE = register("benzene", ECCompoundFluids.BENZENE.source, 100.0F, 0.87F, 0.90F, 0.92F, MapColor.SNOW);
-    /** 苯乙烯 流体方块 */
+    /** 苯乙烯 */
     DeferredBlock<LiquidBlock> STYRENE = register("styrene", ECCompoundFluids.STYRENE.source, 100.0F, 0.88F, 0.90F, 0.91F, MapColor.SNOW);
-    /** 汽油 流体方块 */
+    /** 汽油 */
     DeferredBlock<LiquidBlock> GASOLINE = register("gasoline", ECCompoundFluids.GASOLINE.source, 100.0F, 0.91F, 0.89F, 0.75F, MapColor.SAND);
-    /** 石脑油 流体方块 */
+    /** 石脑油 */
     DeferredBlock<LiquidBlock> NAPHTHA = register("naphtha", ECCompoundFluids.NAPHTHA.source, 100.0F, 0.92F, 0.89F, 0.78F, MapColor.SAND);
-    /** 煤油 流体方块 */
+    /** 煤油 */
     DeferredBlock<LiquidBlock> KEROSENE = register("kerosene", ECCompoundFluids.KEROSENE.source, 100.0F, 0.89F, 0.85F, 0.60F, MapColor.SAND);
-    /** 柴油 流体方块 */
+    /** 柴油 */
     DeferredBlock<LiquidBlock> DIESEL_OIL = register("diesel_oil", ECCompoundFluids.DIESEL_OIL.source, 100.0F, 0.85F, 0.71F, 0.29F, MapColor.COLOR_YELLOW);
-    /** 重油 流体方块 */
+    /** 重油 */
     DeferredBlock<LiquidBlock> HEAVY_FUEL_OIL = register("heavy_fuel_oil", ECCompoundFluids.HEAVY_FUEL_OIL.source, 100.0F, 0.29F, 0.23F, 0.16F, MapColor.COLOR_BROWN);
-    /** 润滑油 流体方块 */
+    /** 润滑油 */
     DeferredBlock<LiquidBlock> LUBRICATING_OIL = register("lubricating_oil", ECCompoundFluids.LUBRICATING_OIL.source, 100.0F, 0.78F, 0.64F, 0.29F, MapColor.COLOR_ORANGE);
-    /** 液化天然气 流体方块 */
+    /** 液化天然气 */
     DeferredBlock<LiquidBlock> LIQUEFIED_NATURAL_GAS = register("liquefied_natural_gas", ECCompoundFluids.LIQUEFIED_NATURAL_GAS.source, 100.0F, 0.75F, 0.86F, 0.91F, MapColor.SNOW);
-    /** 萃取剂(t-BAMBP) 流体方块 */
+    /** 萃取剂(t-BAMBP) */
     DeferredBlock<LiquidBlock> T_BAMBP = register("t_bambp", ECCompoundFluids.T_BAMBP.source, 100.0F, 0.89F, 0.86F, 0.72F, MapColor.SAND);
-    /** 蒸馏水 流体方块 */
+    /** 蒸馏水 */
     DeferredBlock<LiquidBlock> DISTILLED_WATER = register("distilled_water", ECCompoundFluids.DISTILLED_WATER.source, 100.0F, 0.86F, 0.91F, 0.94F, MapColor.SNOW);
-    /** 液态络合剂 流体方块 */
+    /** 液态络合剂 */
     DeferredBlock<LiquidBlock> LIQUID_CHELATING_AGENT = register("liquid_chelating_agent", ECCompoundFluids.LIQUID_CHELATING_AGENT.source, 100.0F, 0.89F, 0.91F, 0.89F, MapColor.SNOW);
-    /** 冷却液 流体方块 */
+    /** 冷却液 */
     DeferredBlock<LiquidBlock> COOLANT = register("coolant", ECCompoundFluids.COOLANT.source, 100.0F, 0.60F, 0.82F, 0.75F, MapColor.COLOR_CYAN);
-    /** 苯甲醚 流体方块 */
+    /** 苯甲醚 */
     DeferredBlock<LiquidBlock> ANISOLE = register("anisole", ECCompoundFluids.ANISOLE.source, 100.0F, 0.90F, 0.91F, 0.86F, MapColor.SNOW);
-    /** 去离子水 流体方块 */
+    /** 去离子水 */
     DeferredBlock<LiquidBlock> DEIONIZED_WATER = register("deionized_water", ECCompoundFluids.DEIONIZED_WATER.source, 100.0F, 0.85F, 0.90F, 0.94F, MapColor.SNOW);
-    /** 甲基异丁基酮 流体方块 */
+    /** 甲基异丁基酮 */
     DeferredBlock<LiquidBlock> METHYL_ISOBUTYL_KETONE = register("methyl_isobutyl_ketone", ECCompoundFluids.METHYL_ISOBUTYL_KETONE.source, 100.0F, 0.88F, 0.91F, 0.92F, MapColor.SNOW);
-    /** 丙酮 流体方块 */
+    /** 丙酮 */
     DeferredBlock<LiquidBlock> ACETONE = register("acetone", ECCompoundFluids.ACETONE.source, 100.0F, 0.89F, 0.92F, 0.93F, MapColor.SNOW);
-    /** 磷酸三丁酯 流体方块 */
+    /** 磷酸三丁酯 */
     DeferredBlock<LiquidBlock> TRIBUTYL_PHOSPHATE = register("tributyl_phosphate", ECCompoundFluids.TRIBUTYL_PHOSPHATE.source, 100.0F, 0.91F, 0.90F, 0.82F, MapColor.SNOW);
-    /** 乙基己基磷酸单-2-乙基己酯 流体方块 */
+    /** 乙基己基磷酸单-2-乙基己酯 */
     DeferredBlock<LiquidBlock> P507 = register("p507", ECCompoundFluids.P507.source, 100.0F, 0.90F, 0.88F, 0.74F, MapColor.SAND);
-    /** 高放废液 流体方块 */
+    /** 高放废液 */
     DeferredBlock<LiquidBlock> HIGH_LEVEL_LIQUID_WASTE = register("high-level_liquid_waste", ECCompoundFluids.HIGH_LEVEL_LIQUID_WASTE.source, 100.0F, 0.78F, 0.77F, 0.23F, MapColor.COLOR_YELLOW);
 
 
@@ -580,6 +588,6 @@ public interface ECElementFluidBlocks {
     DeferredBlock<LiquidBlock> LIQUID_ETHYLENE = register("liquid_ethylene", ECMaterialFluids.LIQUID_ETHYLENE.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
     /** 二氯乙烷 */
     DeferredBlock<LiquidBlock> DICHLOROETHANE = register("dichloroethane", ECMaterialFluids.DICHLOROETHANE.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
-    /** 液态尘垢杂质 流体方块 */
+    /** 液态尘垢杂质 */
     DeferredBlock<LiquidBlock> LIQUID_GRIME_IMPURITIES = register("liquid_grime_impurities", ECMaterialFluids.LIQUID_GRIME_IMPURITIES.source, 100.0F, 0.75F, 0.7F, 0.6F, MapColor.COLOR_GRAY);
 }

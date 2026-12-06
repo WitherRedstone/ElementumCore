@@ -14,7 +14,6 @@ public class ElementumCore {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public ElementumCore(IEventBus modEventBus, ModContainer modContainer) {
-
         ECElementBlocks.register(modEventBus);
         ECLabwareBlocks.register(modEventBus);
         ECElementItems.register(modEventBus);
@@ -22,7 +21,9 @@ public class ElementumCore {
         ECElementFluids.register(modEventBus);
         ECElementGases.register(modEventBus);
         ECAlloys.register(modEventBus);
-
+        ECDataComponents.register(modEventBus);
+        ECEntities.register(modEventBus);
+        ECEffects.register(modEventBus);
         ECCreativeTabs.register(modEventBus);
     }
 

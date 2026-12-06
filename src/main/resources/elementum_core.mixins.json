@@ -1,4 +1,4 @@
-﻿{
+{
   "required": true,
   "package": "com.chinaex123.elementum_core.mixin",
   "compatibilityLevel": "JAVA_21",
@@ -7,6 +7,7 @@
   ],
   "client": [
     "client.CreativeModeInventoryScreenInvoker",
+    "client.GuiRadiationHealthMixin",
     "client.CreativeSectionButtonsMixin"
   ],
   "injectors": {

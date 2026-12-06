@@ -5,12 +5,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.List;
-import java.util.Map;
-import java.util.Set;
+import java.util.*;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
 
@@ -743,10 +738,8 @@ public final class ECCreativeSections {
                 output.accept(ECCompoundItems.SODIUM_ALUMINATE.get());
                 output.accept(ECCompoundItems.ALUMINUM_OXIDE.get());
                 output.accept(ECCompoundItems.ALUMINUM_CHLORIDE.get());
-                output.accept(ECCompoundItems.TRICHLOROSILANE.get());
                 output.accept(ECCompoundItems.WHITE_PHOSPHORUS.get());
                 output.accept(ECCompoundItems.PHOSPHORUS_PENTOXIDE.get());
-                output.accept(ECCompoundItems.PHOSPHORIC_ACID.get());
                 output.accept(ECCompoundItems.AMMONIUM_SULFATE.get());
                 output.accept(ECCompoundItems.AMMONIUM_CHLORIDE.get());
                 output.accept(ECCompoundItems.POTASSIUM_CARBONATE.get());
@@ -996,6 +989,8 @@ public final class ECCreativeSections {
                 output.accept(ECCompoundItems.SULFURIC_ACID_BUCKET.get());
                 output.accept(ECCompoundItems.DILUTE_SULFURIC_ACID_BUCKET.get());
                 output.accept(ECCompoundItems.CONCENTRATED_SULFURIC_ACID_BUCKET.get());
+                output.accept(ECCompoundItems.TRICHLOROSILANE_BUCKET.get());
+                output.accept(ECCompoundItems.PHOSPHORIC_ACID_BUCKET.get());
                 output.accept(ECCompoundItems.SULFUR_DIOXIDE_BUCKET.get());
                 output.accept(ECCompoundItems.SULFUR_TRIOXIDE_BUCKET.get());
                 output.accept(ECCompoundItems.POTASSIUM_CHLORIDE_SOLUTION_BUCKET.get());

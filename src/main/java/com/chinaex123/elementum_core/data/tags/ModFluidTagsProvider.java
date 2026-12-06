@@ -39,6 +39,39 @@ public class ModFluidTagsProvider extends FluidTagsProvider {
         collectGases(ECCompoundGases.GASID, gases, allGases);
         collectGases(ECMaterialGases.GASID, gases, allGases);
 
+        // 进入即冻成冰雕的流体：沸点/常温下的深冷液化气（≤130K）
+        this.tag(ECFluidTags.FROZEN_ICE_STATUE_FLUIDS)
+                .add(ECElementFluids.LIQUID_HELIUM.source.get())
+                .add(ECElementFluids.LIQUID_HELIUM.flowing.get())
+                .add(ECElementFluids.LIQUID_HYDROGEN.source.get())
+                .add(ECElementFluids.LIQUID_HYDROGEN.flowing.get())
+                .add(ECElementFluids.LIQUID_NEON.source.get())
+                .add(ECElementFluids.LIQUID_NEON.flowing.get())
+                .add(ECElementFluids.LIQUID_FLUORINE.source.get())
+                .add(ECElementFluids.LIQUID_FLUORINE.flowing.get())
+                .add(ECElementFluids.LIQUID_OXYGEN.source.get())
+                .add(ECElementFluids.LIQUID_OXYGEN.flowing.get())
+                .add(ECElementFluids.LIQUID_NITROGEN.source.get())
+                .add(ECElementFluids.LIQUID_NITROGEN.flowing.get())
+                .add(ECMaterialFluids.LIQUID_AIR.source.get())
+                .add(ECMaterialFluids.LIQUID_AIR.flowing.get())
+                .add(ECElementFluids.LIQUID_ARGON.source.get())
+                .add(ECElementFluids.LIQUID_ARGON.flowing.get())
+                .add(ECCompoundFluids.LIQUEFIED_NATURAL_GAS.source.get())
+                .add(ECCompoundFluids.LIQUEFIED_NATURAL_GAS.flowing.get())
+                .add(ECElementFluids.LIQUID_KRYPTON.source.get())
+                .add(ECElementFluids.LIQUID_KRYPTON.flowing.get());
+
+        this.tag(ECFluidTags.RADIATION_FLUIDS)
+                .add(ECElementFluids.LIQUID_URANIUM.source.get())
+                .add(ECElementFluids.LIQUID_URANIUM.flowing.get())
+                .add(ECElementFluids.LIQUID_PLUTONIUM.source.get())
+                .add(ECElementFluids.LIQUID_PLUTONIUM.flowing.get())
+                .add(ECElementFluids.LIQUID_RADIUM.source.get())
+                .add(ECElementFluids.LIQUID_RADIUM.flowing.get())
+                .add(ECElementFluids.LIQUID_THORIUM.source.get())
+                .add(ECElementFluids.LIQUID_THORIUM.flowing.get());
+
         addAll(ECFluidTags.FLUIDS, allLiquids);
         addAll(ECFluidTags.GASES, allGases);
 

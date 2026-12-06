@@ -65,6 +65,12 @@ public interface ECCompoundFluids {
     /** 浓硫酸 */
     ECElementFluids.FluidHolder CONCENTRATED_SULFURIC_ACID = registerFluid("concentrated_sulfuric_acid", () -> ECCompoundItems.CONCENTRATED_SULFURIC_ACID_BUCKET, () -> ECElementFluidBlocks.CONCENTRATED_SULFURIC_ACID,
             ECElementFluidTypes.CONCENTRATED_SULFURIC_ACID_TYPE, 100.0F, 4, 1, 10);
+    /** 三氯氢硅 */
+    ECElementFluids.FluidHolder TRICHLOROSILANE = registerFluid("trichlorosilane", () -> ECCompoundItems.TRICHLOROSILANE_BUCKET, () -> ECElementFluidBlocks.TRICHLOROSILANE,
+            ECElementFluidTypes.TRICHLOROSILANE_TYPE, 100.0F, 4, 1, 10);
+    /** 磷酸 */
+    ECElementFluids.FluidHolder PHOSPHORIC_ACID = registerFluid("phosphoric_acid", () -> ECCompoundItems.PHOSPHORIC_ACID_BUCKET, () -> ECElementFluidBlocks.PHOSPHORIC_ACID,
+            ECElementFluidTypes.PHOSPHORIC_ACID_TYPE, 100.0F, 4, 1, 10);
     /** 二氧化硫 */
     ECElementFluids.FluidHolder SULFUR_DIOXIDE = registerFluid("sulfur_dioxide", () -> ECCompoundItems.SULFUR_DIOXIDE_BUCKET, () -> ECElementFluidBlocks.SULFUR_DIOXIDE,
             ECElementFluidTypes.SULFUR_DIOXIDE_TYPE, 100.0F, 4, 1, 10);

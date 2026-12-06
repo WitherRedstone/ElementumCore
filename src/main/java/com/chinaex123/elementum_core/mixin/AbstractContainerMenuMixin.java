@@ -15,7 +15,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class AbstractContainerMenuMixin {
 
     @Inject(method = "clicked", at = @At("HEAD"), cancellable = true)
-    private void elementumcore$transferFluidBetweenContainers(int slotId, int button, ClickType clickType, Player player, CallbackInfo ci) {
+    private void EC$transferFluidBetweenContainers(int slotId, int button, ClickType clickType, Player player, CallbackInfo ci) {
         if (button != 1 || clickType != ClickType.PICKUP) {
             return;
         }

@@ -1,6 +1,7 @@
 package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
+import com.chinaex123.elementum_core.block.DryIceBlock;
 import com.chinaex123.elementum_core.util.CustomRarity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Rarity;
@@ -361,8 +362,8 @@ public class ECMaterialBlocks {
     public static final DeferredBlock<Block> COMBUSTIBLE_ICE = BLOCKS.register("combustible_ice",
             () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.ICE)));
     /** 干冰：干冰块，同样透明、可滑行 */
-    public static final DeferredBlock<Block> DRY_ICE = BLOCKS.register("dry_ice",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.ICE)));
+    public static final DeferredBlock<DryIceBlock> DRY_ICE = BLOCKS.register("dry_ice",
+            () -> new DryIceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.ICE)));
     /** 尘垢杂质方块 */
     public static final DeferredBlock<Block> GRIME_IMPURITIES_BLOCK = BLOCKS.register("grime_impurities_block",
             () -> new Block(BlockBehaviour.Properties.of()

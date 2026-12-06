@@ -1,10 +1,7 @@
 package com.chinaex123.elementum_core.data.tags;
 
 import com.chinaex123.elementum_core.ElementumCore;
-import com.chinaex123.elementum_core.init.ECAlloys;
-import com.chinaex123.elementum_core.init.ECElementBlocks;
-import com.chinaex123.elementum_core.init.ECElementItems;
-import com.chinaex123.elementum_core.init.ECMaterialBlocks;
+import com.chinaex123.elementum_core.init.*;
 import com.chinaex123.elementum_core.init.tags.ECItemTags;
 import com.chinaex123.elementum_core.util.ContentRefs;
 import net.minecraft.core.HolderLookup;
@@ -16,9 +13,23 @@ import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
+import java.util.Set;
 import java.util.concurrent.CompletableFuture;
+import java.util.regex.Pattern;
 
 public class ModItemTagsProvider extends ItemTagsProvider {
+
+    private static final Set<String> RADIOACTIVE_ELEMENTS = Set.of(
+            "radon", "radium", "actinium", "thorium", "protactinium", "uranium", "plutonium",
+            "americium", "curium", "berkelium", "californium", "einsteinium", "fermium",
+            "mendelevium", "nobelium", "lawrencium");
+
+    private static final Pattern RADIOACTIVE_PATTERN = Pattern.compile(
+            "(?:^|[_-])(?:" + String.join("|", RADIOACTIVE_ELEMENTS) + ")(?:$|[_-])");
+
+    private static boolean isRadioactive(String path) {
+        return RADIOACTIVE_PATTERN.matcher(path).find();
+    }
     public ModItemTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, CompletableFuture<TagLookup<Block>> blockTags, @Nullable ExistingFileHelper existingFileHelper) {
         super(output, lookupProvider, blockTags, ElementumCore.MODID, existingFileHelper);
     }
@@ -167,6 +178,61 @@ public class ModItemTagsProvider extends ItemTagsProvider {
             storageBlocksTag.add(alloy.BLOCK.get().asItem());
             this.tag(ECItemTags.storageBlockTag(alloyName)).add(alloy.BLOCK.get().asItem());
         }
+
+        this.tag(ECItemTags.FROZEN)
+                .addTag(Tags.Items.TOOLS)
+                .addTag(Tags.Items.ARMORS);
+
+        this.tag(ECItemTags.FROZEN_INJURED_ITEMS)
+                .add(ECElementItems.LIQUID_HELIUM_BUCKET.get())
+                .add(ECElementItems.LIQUID_HYDROGEN_BUCKET.get())
+                .add(ECElementItems.LIQUID_NEON_BUCKET.get())
+                .add(ECElementItems.LIQUID_FLUORINE_BUCKET.get())
+                .add(ECElementItems.LIQUID_OXYGEN_BUCKET.get())
+                .add(ECElementItems.LIQUID_NITROGEN_BUCKET.get())
+                .add(ECMaterialItems.LIQUID_AIR_BUCKET.get())
+                .add(ECElementItems.LIQUID_ARGON_BUCKET.get())
+                .add(ECCompoundItems.LIQUEFIED_NATURAL_GAS_BUCKET.get())
+                .add(ECElementItems.LIQUID_KRYPTON_BUCKET.get())
+                .add(ECElementItems.LIQUID_XENON_BUCKET.get())
+                .add(ECMaterialItems.LIQUID_ETHYLENE_BUCKET.get())
+                .add(ECElementItems.LIQUID_CHLORINE_BUCKET.get())
+                .add(ECElementItems.LIQUID_FLEROVIUM_BUCKET.get());
+        this.tag(ECItemTags.FROZEN_INJURED_ITEMS).add(ECMaterialItems.DRY_ICE.get());
+
+        for (ECElementItems.OreItems ore : ECElementItems.OreItems.ALL_ORE_ITEMS) {
+            if (!isRadioactive(ore.INGOT.getId().getPath())) {
+                continue;
+            }
+            this.tag(ECItemTags.RADIATION_ITEMS).add(
+                    ore.INGOT.get(), ore.NUGGET.get(), ore.GEAR.get(), ore.DUST.get(),
+                    ore.PLATE.get(), ore.ROD.get(), ore.WIRE.get(),
+                    ore.CRUSHED_RAW.get(), ore.RAW.get());
+        }
+        for (ECElementBlocks.OreBlocks ore : ECElementBlocks.OreBlocks.ALL_ORE_BLOCKS) {
+            if (!isRadioactive(ore.BLOCK.getId().getPath())) {
+                continue;
+            }
+            this.tag(ECItemTags.RADIATION_ITEMS).add(
+                    ore.BLOCK.get().asItem(), ore.RAW_BLOCK.get().asItem(),
+                    ore.ORE.get().asItem(), ore.DEEPSLATE_ORE.get().asItem(),
+                    ore.NETHER_ORE.get().asItem(), ore.END_ORE.get().asItem());
+        }
+        ECIsotopeItems.ITEMS.getEntries().forEach(holder -> {
+            if (isRadioactive(holder.getId().getPath())) {
+                this.tag(ECItemTags.RADIATION_ITEMS).add(holder.get());
+            }
+        });
+        ECMaterialItems.ITEMS.getEntries().forEach(holder -> {
+            if (isRadioactive(holder.getId().getPath())) {
+                this.tag(ECItemTags.RADIATION_ITEMS).add(holder.get());
+            }
+        });
+        ECCompoundItems.ITEMS.getEntries().forEach(holder -> {
+            if (isRadioactive(holder.getId().getPath())) {
+                this.tag(ECItemTags.RADIATION_ITEMS).add(holder.get());
+            }
+        });
 
     }
 }

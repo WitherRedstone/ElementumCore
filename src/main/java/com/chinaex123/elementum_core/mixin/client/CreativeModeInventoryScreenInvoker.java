@@ -11,5 +11,5 @@ import java.util.Collection;
 public interface CreativeModeInventoryScreenInvoker {
 
     @Invoker("refreshCurrentTabContents")
-    void elementumcore$refreshCurrentTabContents(Collection<ItemStack> items);
+    void EC$$refreshCurrentTabContents(Collection<ItemStack> items);
 }

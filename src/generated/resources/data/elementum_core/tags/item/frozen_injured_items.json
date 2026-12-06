@@ -1,0 +1,19 @@
+{
+  "values": [
+    "elementum_core:liquid_helium_bucket",
+    "elementum_core:liquid_hydrogen_bucket",
+    "elementum_core:liquid_neon_bucket",
+    "elementum_core:liquid_fluorine_bucket",
+    "elementum_core:liquid_oxygen_bucket",
+    "elementum_core:liquid_nitrogen_bucket",
+    "elementum_core:liquid_air_bucket",
+    "elementum_core:liquid_argon_bucket",
+    "elementum_core:liquefied_natural_gas_bucket",
+    "elementum_core:liquid_krypton_bucket",
+    "elementum_core:liquid_xenon_bucket",
+    "elementum_core:liquid_ethylene_bucket",
+    "elementum_core:liquid_chlorine_bucket",
+    "elementum_core:liquid_flerovium_bucket",
+    "elementum_core:dry_ice"
+  ]
+}

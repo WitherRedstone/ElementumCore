@@ -516,14 +516,28 @@ public final class ECMaterialLangEntries {
     }
     /** 材料 - 气体 */
     private static List<ECLangEntries.Entry> materialGases() {
-        return List.of(                new ECLangEntries.Entry("fluid_type.elementum_core.steam_gas", "Steam", "水蒸气"),
+        return List.of(
+                new ECLangEntries.Entry("fluid_type.elementum_core.steam_gas", "Steam", "水蒸气"),
+                new ECLangEntries.Entry("block.elementum_core.steam_gas", "Steam", "水蒸气"),
                 new ECLangEntries.Entry("item.elementum_core.steam_gas_bucket", "Steam Bucket", "水蒸气桶"),
                 new ECLangEntries.Entry("fluid_type.elementum_core.ethanol_gas", "Ethanol", "乙醇"),
+                new ECLangEntries.Entry("block.elementum_core.ethanol_gas", "Ethanol", "乙醇"),
                 new ECLangEntries.Entry("item.elementum_core.ethanol_gas_bucket", "Ethanol Bucket", "乙醇桶"),
                 new ECLangEntries.Entry("fluid_type.elementum_core.ammonia_gas", "Ammonia Gas", "氨气"),
+                new ECLangEntries.Entry("block.elementum_core.ammonia_gas", "Ammonia Gas", "氨气"),
                 new ECLangEntries.Entry("item.elementum_core.ammonia_gas_bucket", "Ammonia Gas Bucket", "氨气桶"),
                 new ECLangEntries.Entry("fluid_type.elementum_core.grime_impurities_gas", "Gaseous Grime Impurities", "气态尘垢杂质"),
+                new ECLangEntries.Entry("block.elementum_core.grime_impurities_gas", "Gaseous Grime Impurities", "气态尘垢杂质"),
                 new ECLangEntries.Entry("item.elementum_core.grime_impurities_gas_bucket", "Gaseous Grime Impurities Bucket", "气态尘垢杂质桶")
+        );
+    }
+
+    /** 冻结系统 */
+    private static List<ECLangEntries.Entry> freezing() {
+        return List.of(
+                new ECLangEntries.Entry("entity.elementum_core.ice_statue", "Ice Statue", "冰雕"),
+                new ECLangEntries.Entry("item.elementum_core.frozen_tooltip", "Frozen", "已冻结"),
+                new ECLangEntries.Entry("tooltip.elementum_core.frozen_injured", "Freezing cold, handle with care", "低温冻伤，小心接触")
         );
     }
 
@@ -539,6 +553,7 @@ public final class ECMaterialLangEntries {
             materials(),
             materialFluids(),
             materialBlocks(),
-            materialGases()
+            materialGases(),
+            freezing()
     ).flatMap(List::stream).toList();
 }

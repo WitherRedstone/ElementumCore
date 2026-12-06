@@ -64,14 +64,10 @@ public interface ECCompoundItems {
     DeferredItem<Item> ALUMINUM_OXIDE = ITEMS.register("aluminum_oxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 氯化铝 */
     DeferredItem<Item> ALUMINUM_CHLORIDE = ITEMS.register("aluminum_chloride", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 三氯氢硅 */
-    DeferredItem<Item> TRICHLOROSILANE = ITEMS.register("trichlorosilane", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 白磷 */
     DeferredItem<Item> WHITE_PHOSPHORUS = ITEMS.register("white_phosphorus", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 五氧化二磷 */
     DeferredItem<Item> PHOSPHORUS_PENTOXIDE = ITEMS.register("phosphorus_pentoxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
-    /** 磷酸 */
-    DeferredItem<Item> PHOSPHORIC_ACID = ITEMS.register("phosphoric_acid", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 硫酸铵 */
     DeferredItem<Item> AMMONIUM_SULFATE = ITEMS.register("ammonium_sulfate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 氯化铵 */
@@ -614,6 +610,10 @@ public interface ECCompoundItems {
     DeferredItem<BucketItem> DILUTE_SULFURIC_ACID_BUCKET = ITEMS.register("dilute_sulfuric_acid_bucket", () -> new BucketItem(ECCompoundFluids.DILUTE_SULFURIC_ACID.source.get(), BUCKET));
     /** 浓硫酸桶 */
     DeferredItem<BucketItem> CONCENTRATED_SULFURIC_ACID_BUCKET = ITEMS.register("concentrated_sulfuric_acid_bucket", () -> new BucketItem(ECCompoundFluids.CONCENTRATED_SULFURIC_ACID.source.get(), BUCKET));
+    /** 三氯氢硅桶 */
+    DeferredItem<BucketItem> TRICHLOROSILANE_BUCKET = ITEMS.register("trichlorosilane_bucket", () -> new BucketItem(ECCompoundFluids.TRICHLOROSILANE.source.get(), BUCKET));
+    /** 磷酸桶 */
+    DeferredItem<BucketItem> PHOSPHORIC_ACID_BUCKET = ITEMS.register("phosphoric_acid_bucket", () -> new BucketItem(ECCompoundFluids.PHOSPHORIC_ACID.source.get(), BUCKET));
     /** 液态二氧化硫桶 */
     DeferredItem<BucketItem> SULFUR_DIOXIDE_BUCKET = ITEMS.register("sulfur_dioxide_bucket", () -> new BucketItem(ECCompoundFluids.SULFUR_DIOXIDE.source.get(), BUCKET));
     /** 液态三氧化硫桶 */

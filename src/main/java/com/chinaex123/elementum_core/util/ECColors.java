@@ -3,1095 +3,1109 @@ package com.chinaex123.elementum_core.util;
 import java.util.HashMap;
 import java.util.Map;
 
-public class ECColors {
+public interface ECColors {
 
-    /**
-     * 雾色 + 雾距离。
-     *
-     * @param color    雾色
-     * @param distance 雾完全遮住的距离
-     */
-    public record Fog(int color, float distance) {
+    record Fog(int color, float distance, boolean translucent) {
+        public Fog asTranslucent() {
+            return new Fog(this.color, this.distance, true);
+        }
     }
 
     // ==================== 120个元素 ====================
     /** 氢 */
-    public static final Fog HYDROGEN_FOG = new Fog(0xE98BB4, 2.0f);
+    Fog HYDROGEN_FOG = new Fog(0xD6DBDF, 2.0f, false);
     /** 氦 */
-    public static final Fog HELIUM_FOG = new Fog(0xF5B08F, 2.0f);
+    Fog HELIUM_FOG = new Fog(0xCEC0CF, 2.0f, false);
     /** 锂 */
-    public static final Fog LITHIUM_FOG = new Fog(0xC9CBD0, 2.0f);
+    Fog LITHIUM_FOG = new Fog(0xB2A49F, 2.0f, false);
     /** 铍 */
-    public static final Fog BERYLLIUM_FOG = new Fog(0xBDC1C6, 2.0f);
+    Fog BERYLLIUM_FOG = new Fog(0xD1BF74, 2.0f, false);
     /** 硼 */
-    public static final Fog BORON_FOG = new Fog(0x35302B, 2.0f);
+    Fog BORON_FOG = new Fog(0x547991, 2.0f, false);
     /** 碳 */
-    public static final Fog CARBON_FOG = new Fog(0x2A2C30, 2.0f);
+    Fog CARBON_FOG = new Fog(0x3C3C3C, 2.0f, false);
     /** 氮 */
-    public static final Fog NITROGEN_FOG = new Fog(0xE39A96, 2.0f);
+    Fog NITROGEN_FOG = new Fog(0xB8E4F5, 2.0f, false);
+    /** 液氮（半透明渲染） */
+    Fog LIQUID_NITROGEN_FOG = new Fog(0xB8E4F5, 2.0f, true);
     /** 氧 */
-    public static final Fog OXYGEN_FOG = new Fog(0xCFE0F5, 2.0f);
+    Fog OXYGEN_FOG = new Fog(0xD6DDFA, 2.0f, false);
     /** 氟 */
-    public static final Fog FLUORINE_FOG = new Fog(0xE9E48F, 2.0f);
+    Fog FLUORINE_FOG = new Fog(0xEDEAC9, 2.0f, false);
     /** 氖 */
-    public static final Fog NEON_FOG = new Fog(0xE8452B, 2.0f);
+    Fog NEON_FOG = new Fog(0xDDF5F6, 2.0f, false);
     /** 钠 */
-    public static final Fog SODIUM_FOG = new Fog(0xC8C8CD, 2.0f);
+    Fog SODIUM_FOG = new Fog(0xD4FFFD, 2.0f, false);
     /** 镁 */
-    public static final Fog MAGNESIUM_FOG = new Fog(0xC4C6C9, 2.0f);
+    Fog MAGNESIUM_FOG = new Fog(0xAC9A9A, 2.0f, false);
     /** 铝 */
-    public static final Fog ALUMINUM_FOG = new Fog(0xC9CFD8, 2.0f);
+    Fog ALUMINUM_FOG = new Fog(0xD2E2F0, 2.0f, false);
     /** 硅 */
-    public static final Fog SILICON_FOG = new Fog(0x74787E, 2.0f);
+    Fog SILICON_FOG = new Fog(0x99A3AB, 2.0f, false);
     /** 磷 */
-    public static final Fog PHOSPHORUS_FOG = new Fog(0xDDD3A0, 2.0f);
+    Fog PHOSPHORUS_FOG = new Fog(0xB5B075, 2.0f, false);
     /** 硫 */
-    public static final Fog SULFUR_FOG = new Fog(0xF2DA4C, 2.0f);
+    Fog SULFUR_FOG = new Fog(0xFFEB7A, 2.0f, false);
     /** 氯 */
-    public static final Fog CHLORINE_FOG = new Fog(0xCFDD6E, 2.0f);
+    Fog CHLORINE_FOG = new Fog(0xBCCABB, 2.0f, false);
     /** 氩 */
-    public static final Fog ARGON_FOG = new Fog(0x9C7BE6, 2.0f);
+    Fog ARGON_FOG = new Fog(0xB6A89B, 2.0f, false);
     /** 钾 */
-    public static final Fog POTASSIUM_FOG = new Fog(0xC3C5CA, 2.0f);
+    Fog POTASSIUM_FOG = new Fog(0xD5C3C0, 2.0f, false);
     /** 钙 */
-    public static final Fog CALCIUM_FOG = new Fog(0xC0C3C7, 2.0f);
+    Fog CALCIUM_FOG = new Fog(0xEFEBE7, 2.0f, false);
     /** 钪 */
-    public static final Fog SCANDIUM_FOG = new Fog(0xC6C8CB, 2.0f);
+    Fog SCANDIUM_FOG = new Fog(0xDBD5B1, 2.0f, false);
     /** 钛 */
-    public static final Fog TITANIUM_FOG = new Fog(0xBABDC3, 2.0f);
+    Fog TITANIUM_FOG = new Fog(0xE9A192, 2.0f, false);
     /** 钒 */
-    public static final Fog VANADIUM_FOG = new Fog(0xABB0BA, 2.0f);
+    Fog VANADIUM_FOG = new Fog(0x978EA9, 2.0f, false);
     /** 铬 */
-    public static final Fog CHROMIUM_FOG = new Fog(0xC6CCD6, 2.0f);
+    Fog CHROMIUM_FOG = new Fog(0xCAB86F, 2.0f, false);
     /** 锰 */
-    public static final Fog MANGANESE_FOG = new Fog(0xB8B3B1, 2.0f);
+    Fog MANGANESE_FOG = new Fog(0xD7D8D9, 2.0f, false);
     /** 铁 */
-    public static final Fog IRON_FOG = new Fog(0x9C9EA4, 2.0f);
+    Fog IRON_FOG = new Fog(0xC9C9C9, 2.0f, false);
     /** 钴 */
-    public static final Fog COBALT_FOG = new Fog(0xA9AEB9, 2.0f);
+    Fog COBALT_FOG = new Fog(0x7CCCEB, 2.0f, false);
     /** 镍 */
-    public static final Fog NICKEL_FOG = new Fog(0xB8B9B3, 2.0f);
+    Fog NICKEL_FOG = new Fog(0xA0A883, 2.0f, false);
     /** 铜 */
-    public static final Fog COPPER_FOG = new Fog(0xC06F4B, 2.0f);
+    Fog COPPER_FOG = new Fog(0xD78767, 2.0f, false);
     /** 锌 */
-    public static final Fog ZINC_FOG = new Fog(0xB5B9BF, 2.0f);
+    Fog ZINC_FOG = new Fog(0xD1D1A5, 2.0f, false);
     /** 镓 */
-    public static final Fog GALLIUM_FOG = new Fog(0xB5BCC7, 2.0f);
+    Fog GALLIUM_FOG = new Fog(0x7787A1, 2.0f, false);
     /** 锗 */
-    public static final Fog GERMANIUM_FOG = new Fog(0xA7ABB1, 2.0f);
+    Fog GERMANIUM_FOG = new Fog(0xA6B3CF, 2.0f, false);
     /** 砷 */
-    public static final Fog ARSENIC_FOG = new Fog(0x777C7A, 2.0f);
+    Fog ARSENIC_FOG = new Fog(0x900000, 2.0f, false);
     /** 硒 */
-    public static final Fog SELENIUM_FOG = new Fog(0x82837E, 2.0f);
+    Fog SELENIUM_FOG = new Fog(0x958383, 2.0f, false);
     /** 溴 */
-    public static final Fog BROMINE_FOG = new Fog(0x8C2E1F, 2.0f);
+    Fog BROMINE_FOG = new Fog(0xC5723C, 2.0f, false);
     /** 氪 */
-    public static final Fog KRYPTON_FOG = new Fog(0xC6C2E6, 2.0f);
+    Fog KRYPTON_FOG = new Fog(0xE9E6E1, 2.0f, false);
     /** 铷 */
-    public static final Fog RUBIDIUM_FOG = new Fog(0xC5C3C7, 2.0f);
+    Fog RUBIDIUM_FOG = new Fog(0xA46B8E, 2.0f, false);
     /** 锶 */
-    public static final Fog STRONTIUM_FOG = new Fog(0xC7C4BD, 2.0f);
+    Fog STRONTIUM_FOG = new Fog(0x884640, 2.0f, false);
     /** 钇 */
-    public static final Fog YTTRIUM_FOG = new Fog(0xC5C6C9, 2.0f);
+    Fog YTTRIUM_FOG = new Fog(0xFFECB7, 2.0f, false);
     /** 锆 */
-    public static final Fog ZIRCONIUM_FOG = new Fog(0xBABCBA, 2.0f);
+    Fog ZIRCONIUM_FOG = new Fog(0x69736E, 2.0f, false);
     /** 铌 */
-    public static final Fog NIOBIUM_FOG = new Fog(0xA1A6B0, 2.0f);
+    Fog NIOBIUM_FOG = new Fog(0x50697F, 2.0f, false);
     /** 钼 */
-    public static final Fog MOLYBDENUM_FOG = new Fog(0xA0A3A8, 2.0f);
+    Fog MOLYBDENUM_FOG = new Fog(0x99B4C9, 2.0f, false);
     /** 锝 */
-    public static final Fog TECHNETIUM_FOG = new Fog(0xA9ACB0, 2.0f);
+    Fog TECHNETIUM_FOG = new Fog(0xB8D1D1, 2.0f, false);
     /** 钌 */
-    public static final Fog RUTHENIUM_FOG = new Fog(0xB8B5AD, 2.0f);
+    Fog RUTHENIUM_FOG = new Fog(0xEDCC29, 2.0f, false);
     /** 铑 */
-    public static final Fog RHODIUM_FOG = new Fog(0xC9C7C1, 2.0f);
+    Fog RHODIUM_FOG = new Fog(0xD6C7AD, 2.0f, false);
     /** 钯 */
-    public static final Fog PALLADIUM_FOG = new Fog(0xC5C4BF, 2.0f);
+    Fog PALLADIUM_FOG = new Fog(0xF0A795, 2.0f, false);
     /** 银 */
-    public static final Fog SILVER_FOG = new Fog(0xD4D7DB, 2.0f);
+    Fog SILVER_FOG = new Fog(0xB7DDFF, 2.0f, false);
     /** 镉 */
-    public static final Fog CADMIUM_FOG = new Fog(0xB0B5BA, 2.0f);
+    Fog CADMIUM_FOG = new Fog(0x9966B3, 2.0f, false);
     /** 铟 */
-    public static final Fog INDIUM_FOG = new Fog(0xBFC2C7, 2.0f);
+    Fog INDIUM_FOG = new Fog(0x677389, 2.0f, false);
     /** 锡 */
-    public static final Fog TIN_FOG = new Fog(0xC4C6C5, 2.0f);
+    Fog TIN_FOG = new Fog(0xD8ECFF, 2.0f, false);
     /** 锑 */
-    public static final Fog ANTIMONY_FOG = new Fog(0xB3B6BB, 2.0f);
+    Fog ANTIMONY_FOG = new Fog(0xE2F4F4, 2.0f, false);
     /** 碲 */
-    public static final Fog TELLURIUM_FOG = new Fog(0xAEB0B2, 2.0f);
+    Fog TELLURIUM_FOG = new Fog(0xA6E0C1, 2.0f, false);
     /** 碘 */
-    public static final Fog IODINE_FOG = new Fog(0x542F66, 2.0f);
+    Fog IODINE_FOG = new Fog(0x7131AD, 2.0f, false);
     /** 氙 */
-    public static final Fog XENON_FOG = new Fog(0x7488F0, 2.0f);
+    Fog XENON_FOG = new Fog(0xF8FAF6, 2.0f, false);
     /** 铯 */
-    public static final Fog CESIUM_FOG = new Fog(0xCEBC90, 2.0f);
+    Fog CESIUM_FOG = new Fog(0xF5F5E1, 2.0f, false);
     /** 钡 */
-    public static final Fog BARIUM_FOG = new Fog(0xC4C2B9, 2.0f);
+    Fog BARIUM_FOG = new Fog(0xCCB1F4, 2.0f, false);
     /** 镧 */
-    public static final Fog LANTHANUM_FOG = new Fog(0xC1C2BF, 2.0f);
+    Fog LANTHANUM_FOG = new Fog(0x63B137, 2.0f, false);
     /** 铈 */
-    public static final Fog CERIUM_FOG = new Fog(0xBFBEB9, 2.0f);
+    Fog CERIUM_FOG = new Fog(0xC78E4E, 2.0f, false);
     /** 镨 */
-    public static final Fog PRASEODYMIUM_FOG = new Fog(0xC1BEB3, 2.0f);
+    Fog PRASEODYMIUM_FOG = new Fog(0xAE87F7, 2.0f, false);
     /** 钕 */
-    public static final Fog NEODYMIUM_FOG = new Fog(0xBFBCB5, 2.0f);
+    Fog NEODYMIUM_FOG = new Fog(0xAB5CC9, 2.0f, false);
     /** 钷 */
-    public static final Fog PROMETHIUM_FOG = new Fog(0xB9BBBD, 2.0f);
+    Fog PROMETHIUM_FOG = new Fog(0xBDCBD7, 2.0f, false);
     /** 钐 */
-    public static final Fog SAMARIUM_FOG = new Fog(0xBEBFBD, 2.0f);
+    Fog SAMARIUM_FOG = new Fog(0x00CCD2, 2.0f, false);
     /** 铕 */
-    public static final Fog EUROPIUM_FOG = new Fog(0xBCBDC1, 2.0f);
+    Fog EUROPIUM_FOG = new Fog(0x3E5691, 2.0f, false);
     /** 钆 */
-    public static final Fog GADOLINIUM_FOG = new Fog(0xBDBEBC, 2.0f);
+    Fog GADOLINIUM_FOG = new Fog(0x4A217B, 2.0f, false);
     /** 铽 */
-    public static final Fog TERBIUM_FOG = new Fog(0xBABBB9, 2.0f);
+    Fog TERBIUM_FOG = new Fog(0x4191E3, 2.0f, false);
     /** 镝 */
-    public static final Fog DYSPROSIUM_FOG = new Fog(0xBDBDB7, 2.0f);
+    Fog DYSPROSIUM_FOG = new Fog(0x009D91, 2.0f, false);
     /** 钬 */
-    public static final Fog HOLMIUM_FOG = new Fog(0xBDBBB3, 2.0f);
+    Fog HOLMIUM_FOG = new Fog(0xD2BD85, 2.0f, false);
     /** 铒 */
-    public static final Fog ERBIUM_FOG = new Fog(0xBDB9B9, 2.0f);
+    Fog ERBIUM_FOG = new Fog(0xC3336E, 2.0f, false);
     /** 铥 */
-    public static final Fog THULIUM_FOG = new Fog(0xB9BAB8, 2.0f);
+    Fog THULIUM_FOG = new Fog(0x63393F, 2.0f, false);
     /** 镱 */
-    public static final Fog YTTERBIUM_FOG = new Fog(0xBEBFB9, 2.0f);
+    Fog YTTERBIUM_FOG = new Fog(0xFF8BC3, 2.0f, false);
     /** 镥 */
-    public static final Fog LUTETIUM_FOG = new Fog(0xC1C2BE, 2.0f);
+    Fog LUTETIUM_FOG = new Fog(0x84D0CC, 2.0f, false);
     /** 铪 */
-    public static final Fog HAFNIUM_FOG = new Fog(0xB5B7BA, 2.0f);
+    Fog HAFNIUM_FOG = new Fog(0xA5A9AC, 2.0f, false);
     /** 钽 */
-    public static final Fog TANTALUM_FOG = new Fog(0x9DA4AF, 2.0f);
+    Fog TANTALUM_FOG = new Fog(0xD7D5E2, 2.0f, false);
     /** 钨 */
-    public static final Fog TUNGSTEN_FOG = new Fog(0x90939B, 2.0f);
+    Fog TUNGSTEN_FOG = new Fog(0x7A95A9, 2.0f, false);
     /** 铼 */
-    public static final Fog RHENIUM_FOG = new Fog(0xA7A8AA, 2.0f);
+    Fog RHENIUM_FOG = new Fog(0x767571, 2.0f, false);
     /** 锇 */
-    public static final Fog OSMIUM_FOG = new Fog(0x8C96A4, 2.0f);
+    Fog OSMIUM_FOG = new Fog(0x95C9C9, 2.0f, false);
     /** 铱 */
-    public static final Fog IRIDIUM_FOG = new Fog(0xBFBAAD, 2.0f);
+    Fog IRIDIUM_FOG = new Fog(0xFFA3D5, 2.0f, false);
     /** 铂 */
-    public static final Fog PLATINUM_FOG = new Fog(0xC1BFB9, 2.0f);
+    Fog PLATINUM_FOG = new Fog(0xB0E2FA, 2.0f, false);
     /** 金 */
-    public static final Fog GOLD_FOG = new Fog(0xD2AC33, 2.0f);
+    Fog GOLD_FOG = new Fog(0xFDF55F, 2.0f, false);
     /** 汞 */
-    public static final Fog MERCURY_FOG = new Fog(0xBAC0C8, 2.0f);
+    Fog MERCURY_FOG = new Fog(0x9CA1C2, 2.0f, false);
     /** 铊 */
-    public static final Fog THALLIUM_FOG = new Fog(0xB4B8BE, 2.0f);
+    Fog THALLIUM_FOG = new Fog(0x8D9EAE, 2.0f, false);
     /** 铅 */
-    public static final Fog LEAD_FOG = new Fog(0x717988, 2.0f);
+    Fog LEAD_FOG = new Fog(0x5C6A7D, 2.0f, false);
     /** 铋 */
-    public static final Fog BISMUTH_FOG = new Fog(0xC6B4B9, 2.0f);
+    Fog BISMUTH_FOG = new Fog(0xF5DD6D, 2.0f, false);
     /** 钋 */
-    public static final Fog POLONIUM_FOG = new Fog(0xB0B1B3, 2.0f);
+    Fog POLONIUM_FOG = new Fog(0x3DE3B9, 2.0f, false);
     /** 砹 */
-    public static final Fog ASTATINE_FOG = new Fog(0x4B3B47, 2.0f);
+    Fog ASTATINE_FOG = new Fog(0x730BA3, 2.0f, false);
     /** 氡 */
-    public static final Fog RADON_FOG = new Fog(0xD14B3C, 2.0f);
+    Fog RADON_FOG = new Fog(0xB2B2B2, 2.0f, false);
     /** 钫 */
-    public static final Fog FRANCIUM_FOG = new Fog(0xB0B2B6, 2.0f);
+    Fog FRANCIUM_FOG = new Fog(0x656B9D, 2.0f, false);
     /** 镭 */
-    public static final Fog RADIUM_FOG = new Fog(0xC0BEB6, 2.0f);
+    Fog RADIUM_FOG = new Fog(0xEBBFAE, 2.0f, false);
     /** 锕 */
-    public static final Fog ACTINIUM_FOG = new Fog(0xB8BCC2, 2.0f);
+    Fog ACTINIUM_FOG = new Fog(0xC34053, 2.0f, false);
     /** 钍 */
-    public static final Fog THORIUM_FOG = new Fog(0xB6B8B8, 2.0f);
+    Fog THORIUM_FOG = new Fog(0xC989D3, 2.0f, false);
     /** 镤 */
-    public static final Fog PROTACTINIUM_FOG = new Fog(0xB0B2B4, 2.0f);
+    Fog PROTACTINIUM_FOG = new Fog(0x4C55CF, 2.0f, false);
     /** 铀 */
-    public static final Fog URANIUM_FOG = new Fog(0xA8A79E, 2.0f);
+    Fog URANIUM_FOG = new Fog(0x799C46, 2.0f, false);
     /** 镎 */
-    public static final Fog NEPTUNIUM_FOG = new Fog(0xA9ABAE, 2.0f);
+    Fog NEPTUNIUM_FOG = new Fog(0x57958A, 2.0f, false);
     /** 钚 */
-    public static final Fog PLUTONIUM_FOG = new Fog(0xA6A8AB, 2.0f);
+    Fog PLUTONIUM_FOG = new Fog(0x46909D, 2.0f, false);
     /** 镅 */
-    public static final Fog AMERICIUM_FOG = new Fog(0xAFB1B5, 2.0f);
+    Fog AMERICIUM_FOG = new Fog(0x0D3A38, 2.0f, false);
     /** 锔 */
-    public static final Fog CURIUM_FOG = new Fog(0xB2B4B8, 2.0f);
+    Fog CURIUM_FOG = new Fog(0x8B84A3, 2.0f, false);
     /** 锫 */
-    public static final Fog BERKELIUM_FOG = new Fog(0xB4B6BA, 2.0f);
+    Fog BERKELIUM_FOG = new Fog(0xC41319, 2.0f, false);
     /** 锎 */
-    public static final Fog CALIFORNIUM_FOG = new Fog(0xB6B8BC, 2.0f);
+    Fog CALIFORNIUM_FOG = new Fog(0x75FFDF, 2.0f, false);
     /** 锿 */
-    public static final Fog EINSTEINIUM_FOG = new Fog(0xBEBFC8, 2.0f);
+    Fog EINSTEINIUM_FOG = new Fog(0x856173, 2.0f, false);
     /** 镄 */
-    public static final Fog FERMIUM_FOG = new Fog(0xB2B4B6, 2.0f);
+    Fog FERMIUM_FOG = new Fog(0x71A6C8, 2.0f, false);
     /** 钔 */
-    public static final Fog MENDELEVIUM_FOG = new Fog(0xB2B2B4, 2.0f);
+    Fog MENDELEVIUM_FOG = new Fog(0x7400B3, 2.0f, false);
     /** 锘 */
-    public static final Fog NOBELIUM_FOG = new Fog(0xB4B4B6, 2.0f);
+    Fog NOBELIUM_FOG = new Fog(0x6ABB8C, 2.0f, false);
     /** 铹 */
-    public static final Fog LAWRENCIUM_FOG = new Fog(0xB6B6B8, 2.0f);
+    Fog LAWRENCIUM_FOG = new Fog(0x8F85B6, 2.0f, false);
     /** 𬬻 */
-    public static final Fog RUTHERFORDIUM_FOG = new Fog(0xB9BABC, 2.0f);
+    Fog RUTHERFORDIUM_FOG = new Fog(0x214D51, 2.0f, false);
     /** 𬭊 */
-    public static final Fog DUBNIUM_FOG = new Fog(0xB9BABC, 2.0f);
+    Fog DUBNIUM_FOG = new Fog(0x073938, 2.0f, false);
     /** 𬭳 */
-    public static final Fog SEABORGIUM_FOG = new Fog(0xB9BABC, 2.0f);
+    Fog SEABORGIUM_FOG = new Fog(0x862A3F, 2.0f, false);
     /** 𬭛 */
-    public static final Fog BOHRIUM_FOG = new Fog(0xB9BABC, 2.0f);
+    Fog BOHRIUM_FOG = new Fog(0x649720, 2.0f, false);
     /** 𬭶 */
-    public static final Fog HASSIUM_FOG = new Fog(0xB9BABC, 2.0f);
+    Fog HASSIUM_FOG = new Fog(0x42042B, 2.0f, false);
     /** 鿏 */
-    public static final Fog MEITNERIUM_FOG = new Fog(0xB9BABC, 2.0f);
+    Fog MEITNERIUM_FOG = new Fog(0x6E5C14, 2.0f, false);
     /** 𫟼 */
-    public static final Fog DARMSTADTIUM_FOG = new Fog(0xB9BABC, 2.0f);
+    Fog DARMSTADTIUM_FOG = new Fog(0x075674, 2.0f, false);
     /** 𬬭 */
-    public static final Fog ROENTGENIUM_FOG = new Fog(0xB9BABC, 2.0f);
+    Fog ROENTGENIUM_FOG = new Fog(0x5A3636, 2.0f, false);
     /** 鿔 */
-    public static final Fog COPERNICIUM_FOG = new Fog(0xC0C4CC, 2.0f);
+    Fog COPERNICIUM_FOG = new Fog(0x6A1A9F, 2.0f, false);
     /** 鿭 */
-    public static final Fog NIHONIUM_FOG = new Fog(0xB8BABC, 2.0f);
+    Fog NIHONIUM_FOG = new Fog(0x92A577, 2.0f, false);
     /** 𫓧 */
-    public static final Fog FLEROVIUM_FOG = new Fog(0xB8BABC, 2.0f);
+    Fog FLEROVIUM_FOG = new Fog(0x8477A5, 2.0f, false);
     /** 镆 */
-    public static final Fog MOSCOVIUM_FOG = new Fog(0xB8BABC, 2.0f);
+    Fog MOSCOVIUM_FOG = new Fog(0xA57784, 2.0f, false);
     /** 𫟷 */
-    public static final Fog LIVERMORIUM_FOG = new Fog(0xB8BABC, 2.0f);
+    Fog LIVERMORIUM_FOG = new Fog(0xA4A585, 2.0f, false);
     /** 鿬 */
-    public static final Fog TENNESSINE_FOG = new Fog(0x9FA0A6, 2.0f);
+    Fog TENNESSINE_FOG = new Fog(0x5A9694, 2.0f, false);
     /** 鿫 */
-    public static final Fog OGANESSON_FOG = new Fog(0x8E8F96, 2.0f);
+    Fog OGANESSON_FOG = new Fog(0xA562A5, 2.0f, false);
     /** 鑨 */
-    public static final Fog LONGIUM_FOG = new Fog(0xCE3939, 2.0f);
+    Fog LONGIUM_FOG = new Fog(0xCE3939, 2.0f, false);
     /** 镾 */
-    public static final Fog MYSTERIUM_FOG = new Fog(0xDC7A2A, 2.0f);
+    Fog MYSTERIUM_FOG = new Fog(0xDC7A2A, 2.0f, false);
 
 
     // ==================== 同位素气体 ====================
     /** 氘（氢-2） */
-    public static final Fog HYDROGEN_2_FOG = new Fog(0xE98BB4, 2.0f);
-    /** 氚（氢-3）*/
-    public static final Fog HYDROGEN_3_FOG = new Fog(0xE98BB4, 2.0f);
+    Fog HYDROGEN_2_FOG = new Fog(0xD6DBDF, 2.0f, false);
+    /** 氚（氢-3） */
+    Fog HYDROGEN_3_FOG = new Fog(0xD6DBDF, 2.0f, false);
     /** 氦-4 */
-    public static final Fog HELIUM_4_FOG = new Fog(0xF5B08F, 2.0f);
+    Fog HELIUM_4_FOG = new Fog(0xCEC0CF, 2.0f, false);
     /** 氮-14 */
-    public static final Fog NITROGEN_14_FOG = new Fog(0xC77FB8, 2.0f);
+    Fog NITROGEN_14_FOG = new Fog(0xCECBD6, 2.0f, false);
     /** 氮-15 */
-    public static final Fog NITROGEN_15_FOG = new Fog(0xC77FB8, 2.0f);
+    Fog NITROGEN_15_FOG = new Fog(0xCECBD6, 2.0f, false);
     /** 氧-18（重氧） */
-    public static final Fog OXYGEN_18_FOG = new Fog(0xA0BCDC, 2.0f);
+    Fog OXYGEN_18_FOG = new Fog(0xD6DDFA, 2.0f, false);
     /** 氖-20 */
-    public static final Fog NEON_20_FOG = new Fog(0xE8452B, 2.0f);
+    Fog NEON_20_FOG = new Fog(0xDDF5F6, 2.0f, false);
     /** 氩-40 */
-    public static final Fog ARGON_40_FOG = new Fog(0x9C7BE6, 2.0f);
+    Fog ARGON_40_FOG = new Fog(0xB6A89B, 2.0f, false);
     /** 气态钛-48（四氟化钛） */
-    public static final Fog TITANIUM_48_GAS_FOG = new Fog(0xE8E8EA, 2.0f);
+    Fog TITANIUM_48_GAS_FOG = new Fog(0xE9A192, 2.0f, false);
     /** 气态钛-50（四氟化钛） */
-    public static final Fog TITANIUM_50_GAS_FOG = new Fog(0xE8E8EA, 2.0f);
+    Fog TITANIUM_50_GAS_FOG = new Fog(0xE9A192, 2.0f, false);
     /** 氪-84 */
-    public static final Fog KRYPTON_84_FOG = new Fog(0xC6C2E6, 2.0f);
+    Fog KRYPTON_84_FOG = new Fog(0xE9E6E1, 2.0f, false);
     /** 氙-132 */
-    public static final Fog XENON_132_FOG = new Fog(0x7488F0, 2.0f);
+    Fog XENON_132_FOG = new Fog(0xF8FAF6, 2.0f, false);
     /** 氡-222 */
-    public static final Fog RADON_222_FOG = new Fog(0xD14B3C, 2.0f);
+    Fog RADON_222_FOG = new Fog(0xB2B2B2, 2.0f, false);
     /** 鿔-285 */
-    public static final Fog COPERNICIUM_285_GAS_FOG = new Fog(0xB8BCC4, 2.0f);
+    Fog COPERNICIUM_285_GAS_FOG = new Fog(0x6A1A9F, 2.0f, false);
     /** 鿫-294 */
-    public static final Fog OGANESSON_294_FOG = new Fog(0xE2E2E8, 2.0f);
+    Fog OGANESSON_294_FOG = new Fog(0xA562A5, 2.0f, false);
 
 
     // ==================== 同位素流体 ====================
     /** 液态锂-7 */
-    public static final Fog LIQUID_LITHIUM_7_FOG = new Fog(0xCACCC8, 2.0f);
+    Fog LIQUID_LITHIUM_7_FOG = new Fog(0xB2A49F, 2.0f, false);
     /** 溴-79 */
-    public static final Fog BROMINE_79_FOG = new Fog(0xA62929, 2.0f);
+    Fog BROMINE_79_FOG = new Fog(0xC5723C, 2.0f, false);
     /** 液态锶-88 */
-    public static final Fog LIQUID_STRONTIUM_88_FOG = new Fog(0xC6C8C4, 2.0f);
+    Fog LIQUID_STRONTIUM_88_FOG = new Fog(0x884640, 2.0f, false);
     /** 液态钼-98 */
-    public static final Fog LIQUID_MOLYBDENUM_98_FOG = new Fog(0xB6BAC0, 2.0f);
+    Fog LIQUID_MOLYBDENUM_98_FOG = new Fog(0x99B4C9, 2.0f, false);
     /** 液态钼-99 */
-    public static final Fog LIQUID_MOLYBDENUM_99_FOG = new Fog(0xB6BAC0, 2.0f);
+    Fog LIQUID_MOLYBDENUM_99_FOG = new Fog(0x99B4C9, 2.0f, false);
     /** 液态碲-129 */
-    public static final Fog LIQUID_TELLURIUM_129_FOG = new Fog(0x3A332C, 2.0f);
+    Fog LIQUID_TELLURIUM_129_FOG = new Fog(0xA6E0C1, 2.0f, false);
     /** 铯-137 溶液 */
-    public static final Fog CESIUM_137_SOLUTION_FOG = new Fog(0x7FBEE0, 2.0f);
+    Fog CESIUM_137_SOLUTION_FOG = new Fog(0xF5F5E1, 2.0f, false);
     /** 液态金-197 */
-    public static final Fog LIQUID_GOLD_197_FOG = new Fog(0xE0A82E, 2.0f);
+    Fog LIQUID_GOLD_197_FOG = new Fog(0xFDF55F, 2.0f, false);
     /** 汞-196 */
-    public static final Fog HYDRARGYRUM_196_FOG = new Fog(0xC9CBD1, 2.0f);
+    Fog HYDRARGYRUM_196_FOG = new Fog(0x9CA1C2, 2.0f, false);
     /** 汞-197 */
-    public static final Fog HYDRARGYRUM_197_FOG = new Fog(0xC9CBD1, 2.0f);
+    Fog HYDRARGYRUM_197_FOG = new Fog(0x9CA1C2, 2.0f, false);
     /** 汞-198 */
-    public static final Fog HYDRARGYRUM_198_FOG = new Fog(0xC9CBD1, 2.0f);
+    Fog HYDRARGYRUM_198_FOG = new Fog(0x9CA1C2, 2.0f, false);
     /** 液态铅-208 */
-    public static final Fog LIQUID_LEAD_208_FOG = new Fog(0x9AA0A8, 2.0f);
+    Fog LIQUID_LEAD_208_FOG = new Fog(0x5C6A7D, 2.0f, false);
     /** 液态铋-209 */
-    public static final Fog LIQUID_BISMUTH_209_FOG = new Fog(0xC3BCC6, 2.0f);
+    Fog LIQUID_BISMUTH_209_FOG = new Fog(0xF5DD6D, 2.0f, false);
     /** 液态镭-226 */
-    public static final Fog LIQUID_RADIUM_226_FOG = new Fog(0x8FD4D8, 2.0f);
+    Fog LIQUID_RADIUM_226_FOG = new Fog(0xEBBFAE, 2.0f, false);
     /** 液态钍-230 */
-    public static final Fog LIQUID_THORIUM_230_FOG = new Fog(0xC4C4C0, 2.0f);
+    Fog LIQUID_THORIUM_230_FOG = new Fog(0xC989D3, 2.0f, false);
     /** 液态铀-235 */
-    public static final Fog LIQUID_URANIUM_235_FOG = new Fog(0xBFBCB0, 2.0f);
+    Fog LIQUID_URANIUM_235_FOG = new Fog(0x799C46, 2.0f, false);
     /** 液态铀-238 */
-    public static final Fog LIQUID_URANIUM_238_FOG = new Fog(0xBFBCB0, 2.0f);
+    Fog LIQUID_URANIUM_238_FOG = new Fog(0x799C46, 2.0f, false);
     /** 液态钚-239 */
-    public static final Fog LIQUID_PLUTONIUM_239_FOG = new Fog(0xBDB8AC, 2.0f);
+    Fog LIQUID_PLUTONIUM_239_FOG = new Fog(0x46909D, 2.0f, false);
     /** 液态钚-244 */
-    public static final Fog LIQUID_PLUTONIUM_244_FOG = new Fog(0xBDB8AC, 2.0f);
+    Fog LIQUID_PLUTONIUM_244_FOG = new Fog(0x46909D, 2.0f, false);
     /** 液态镅-243 */
-    public static final Fog LIQUID_AMERICIUM_243_FOG = new Fog(0xC2BCCC, 2.0f);
+    Fog LIQUID_AMERICIUM_243_FOG = new Fog(0x0D3A38, 2.0f, false);
     /** 液态锔-244 */
-    public static final Fog LIQUID_CURIUM_244_FOG = new Fog(0xC4B8D4, 2.0f);
+    Fog LIQUID_CURIUM_244_FOG = new Fog(0x8B84A3, 2.0f, false);
     /** 液态锔-248 */
-    public static final Fog LIQUID_CURIUM_248_FOG = new Fog(0xC4B8D4, 2.0f);
+    Fog LIQUID_CURIUM_248_FOG = new Fog(0x8B84A3, 2.0f, false);
     /** 液态锫-249 */
-    public static final Fog LIQUID_BERKELIUM_249_FOG = new Fog(0xC4B6D8, 2.0f);
+    Fog LIQUID_BERKELIUM_249_FOG = new Fog(0xC41319, 2.0f, false);
     /** 液态锎-249 */
-    public static final Fog LIQUID_CALIFORNIUM_249_FOG = new Fog(0xC2B4DA, 2.0f);
+    Fog LIQUID_CALIFORNIUM_249_FOG = new Fog(0x75FFDF, 2.0f, false);
     /** 液态锎-252 */
-    public static final Fog LIQUID_CALIFORNIUM_252_FOG = new Fog(0xBEB0E0, 2.0f);
+    Fog LIQUID_CALIFORNIUM_252_FOG = new Fog(0x75FFDF, 2.0f, false);
     /** 液态锿-253 */
-    public static final Fog LIQUID_EINSTEINIUM_253_FOG = new Fog(0xC0AEDE, 2.0f);
+    Fog LIQUID_EINSTEINIUM_253_FOG = new Fog(0x856173, 2.0f, false);
     /** 液态锿-254 */
-    public static final Fog LIQUID_EINSTEINIUM_254_FOG = new Fog(0xC0AEDE, 2.0f);
+    Fog LIQUID_EINSTEINIUM_254_FOG = new Fog(0x856173, 2.0f, false);
 
 
     // ==================== 化合物流体 ====================
     /** 盐酸 */
-    public static final Fog HYDROCHLORIC_ACID_FOG = new Fog(0xE6EDEA, 2.0f);
+    Fog HYDROCHLORIC_ACID_FOG = new Fog(0xE6EDEA, 2.0f, false);
     /** 稀盐酸 */
-    public static final Fog DILUTE_HYDROCHLORIC_ACID_FOG = new Fog(0xEDF2EE, 2.0f);
+    Fog DILUTE_HYDROCHLORIC_ACID_FOG = new Fog(0xEDF2EE, 2.0f, false);
     /** 浓盐酸 */
-    public static final Fog CONCENTRATED_HYDROCHLORIC_ACID_FOG = new Fog(0xE2EAE4, 2.0f);
+    Fog CONCENTRATED_HYDROCHLORIC_ACID_FOG = new Fog(0xE2EAE4, 2.0f, false);
     /** 过氧化氢 */
-    public static final Fog HYDROGEN_PEROXIDE_FOG = new Fog(0xE8F0F2, 2.0f);
+    Fog HYDROGEN_PEROXIDE_FOG = new Fog(0xE8F0F2, 2.0f, false);
     /** 硫酸锂溶液 */
-    public static final Fog LITHIUM_SULFATE_SOLUTION_FOG = new Fog(0xE4E8EC, 2.0f);
+    Fog LITHIUM_SULFATE_SOLUTION_FOG = new Fog(0xE4E8EC, 2.0f, false);
     /** 碳酸锂溶液 */
-    public static final Fog LITHIUM_CARBONATE_SOLUTION_FOG = new Fog(0xE6EAEE, 2.0f);
+    Fog LITHIUM_CARBONATE_SOLUTION_FOG = new Fog(0xE6EAEE, 2.0f, false);
     /** 氯化锂溶液 */
-    public static final Fog LITHIUM_CHLORIDE_SOLUTION_FOG = new Fog(0xE4E9EC, 2.0f);
+    Fog LITHIUM_CHLORIDE_SOLUTION_FOG = new Fog(0xE4E9EC, 2.0f, false);
     /** 硼酸溶液 */
-    public static final Fog BORIC_ACID_SOLUTION_FOG = new Fog(0xEBF0F2, 2.0f);
+    Fog BORIC_ACID_SOLUTION_FOG = new Fog(0xEBF0F2, 2.0f, false);
     /** 氢氟酸 */
-    public static final Fog HYDROFLUORIC_ACID_FOG = new Fog(0xE9EEEC, 2.0f);
+    Fog HYDROFLUORIC_ACID_FOG = new Fog(0xE9EEEC, 2.0f, false);
     /** 碳酸钠溶液 */
-    public static final Fog SODIUM_CARBONATE_SOLUTION_FOG = new Fog(0xE2E8E8, 2.0f);
+    Fog SODIUM_CARBONATE_SOLUTION_FOG = new Fog(0xE2E8E8, 2.0f, false);
     /** 氢氧化钠溶液 */
-    public static final Fog SODIUM_HYDROXIDE_SOLUTION_FOG = new Fog(0xE0E6E4, 2.0f);
+    Fog SODIUM_HYDROXIDE_SOLUTION_FOG = new Fog(0xE0E6E4, 2.0f, false);
     /** 饱和氯化钠溶液 */
-    public static final Fog SATURATED_SODIUM_CHLORIDE_SOLUTION_FOG = new Fog(0xDFE6E8, 2.0f);
+    Fog SATURATED_SODIUM_CHLORIDE_SOLUTION_FOG = new Fog(0xDFE6E8, 2.0f, false);
     /** 过氧化钠-氢氧化钠混合液 */
-    public static final Fog SODIUM_PEROXIDE_SODIUM_HYDROXIDE_MIXED_SOLUTION_FOG = new Fog(0xDCE4E6, 2.0f);
+    Fog SODIUM_PEROXIDE_SODIUM_HYDROXIDE_MIXED_SOLUTION_FOG = new Fog(0xDCE4E6, 2.0f, false);
     /** 氯化镁溶液 */
-    public static final Fog MAGNESIUM_CHLORIDE_SOLUTION_FOG = new Fog(0xE0E8EA, 2.0f);
+    Fog MAGNESIUM_CHLORIDE_SOLUTION_FOG = new Fog(0xE0E8EA, 2.0f, false);
     /** 液态白磷 */
-    public static final Fog LIQUID_WHITE_PHOSPHORUS_FOG = new Fog(0xE8E0A0, 2.0f);
+    Fog LIQUID_WHITE_PHOSPHORUS_FOG = new Fog(0xE8E0A0, 2.0f, false);
     /** 硫酸 */
-    public static final Fog SULFURIC_ACID_FOG = new Fog(0xE8E6D8, 2.0f);
+    Fog SULFURIC_ACID_FOG = new Fog(0xE8E6D8, 2.0f, false);
     /** 稀硫酸 */
-    public static final Fog DILUTE_SULFURIC_ACID_FOG = new Fog(0xE9ECE6, 2.0f);
+    Fog DILUTE_SULFURIC_ACID_FOG = new Fog(0xE9ECE6, 2.0f, false);
     /** 浓硫酸 */
-    public static final Fog CONCENTRATED_SULFURIC_ACID_FOG = new Fog(0xE2DCC4, 2.0f);
+    Fog CONCENTRATED_SULFURIC_ACID_FOG = new Fog(0xE2DCC4, 2.0f, false);
+    /** 三氯氢硅 */
+    Fog TRICHLOROSILANE_FOG = new Fog(0xE6EAEC, 2.0f, false);
+    /** 磷酸酸 */
+    Fog PHOSPHORIC_ACID_FOG = new Fog(0xF0EEE2, 2.0f, false);
     /** 液态二氧化硫 */
-    public static final Fog SULFUR_DIOXIDE_FOG = new Fog(0xD8DCE0, 2.0f);
+    Fog SULFUR_DIOXIDE_FOG = new Fog(0xD8DCE0, 2.0f, false);
     /** 液态三氧化硫 */
-    public static final Fog SULFUR_TRIOXIDE_FOG = new Fog(0xE4E6EA, 2.0f);
+    Fog SULFUR_TRIOXIDE_FOG = new Fog(0xE4E6EA, 2.0f, false);
     /** 氯化钾溶液 */
-    public static final Fog POTASSIUM_CHLORIDE_SOLUTION_FOG = new Fog(0xE2E9EB, 2.0f);
+    Fog POTASSIUM_CHLORIDE_SOLUTION_FOG = new Fog(0xE2E9EB, 2.0f, false);
     /** 四氯化钛溶液 */
-    public static final Fog TITANIUM_TETRACHLORIDE_SOLUTION_FOG = new Fog(0xE8E6D6, 2.0f);
+    Fog TITANIUM_TETRACHLORIDE_SOLUTION_FOG = new Fog(0xE8E6D6, 2.0f, false);
     /** 铬酸钠溶液 */
-    public static final Fog SODIUM_CHROMATE_SOLUTION_FOG = new Fog(0xE8C43A, 2.0f);
+    Fog SODIUM_CHROMATE_SOLUTION_FOG = new Fog(0xE8C43A, 2.0f, false);
     /** 硫酸锰溶液 */
-    public static final Fog MANGANESE_SULFATE_SOLUTION_FOG = new Fog(0xD8A0A8, 2.0f);
+    Fog MANGANESE_SULFATE_SOLUTION_FOG = new Fog(0xD8A0A8, 2.0f, false);
     /** 硫酸钴溶液 */
-    public static final Fog COBALTOUS_SULFATE_SOLUTION_FOG = new Fog(0xC0506E, 2.0f);
+    Fog COBALTOUS_SULFATE_SOLUTION_FOG = new Fog(0xC0506E, 2.0f, false);
     /** 氢氧化镓溶液 */
-    public static final Fog GALLIUM_HYDROXIDE_SOLUTION_FOG = new Fog(0xE4EAEC, 2.0f);
+    Fog GALLIUM_HYDROXIDE_SOLUTION_FOG = new Fog(0xE4EAEC, 2.0f, false);
     /** 四氯化锗 */
-    public static final Fog GERMANIUM_TETRACHLORIDE_FOG = new Fog(0xE6E8EA, 2.0f);
+    Fog GERMANIUM_TETRACHLORIDE_FOG = new Fog(0xE6E8EA, 2.0f, false);
     /** 亚硒酸溶液 */
-    public static final Fog SELENIOUS_ACID_SOLUTION_FOG = new Fog(0xE8EEDC, 2.0f);
+    Fog SELENIOUS_ACID_SOLUTION_FOG = new Fog(0xE8EEDC, 2.0f, false);
     /** 氢溴酸 */
-    public static final Fog HYDROBROMIC_ACID_FOG = new Fog(0xE0DCC8, 2.0f);
+    Fog HYDROBROMIC_ACID_FOG = new Fog(0xE0DCC8, 2.0f, false);
     /** 溴苯 */
-    public static final Fog BROMOBENZENE_FOG = new Fog(0xD8D0B0, 2.0f);
+    Fog BROMOBENZENE_FOG = new Fog(0xD8D0B0, 2.0f, false);
     /** 四氯化锆 */
-    public static final Fog ZIRCONIUM_TETRACHLORIDE_FOG = new Fog(0xEAEAEA, 2.0f);
+    Fog ZIRCONIUM_TETRACHLORIDE_FOG = new Fog(0xEAEAEA, 2.0f, false);
     /** 氟氧铌酸 */
-    public static final Fog FLUORONIOBIC_ACID_FOG = new Fog(0xE6E8EC, 2.0f);
+    Fog FLUORONIOBIC_ACID_FOG = new Fog(0xE6E8EC, 2.0f, false);
     /** 含铌溶液 */
-    public static final Fog NIOBIUM_CONTAINING_SOLUTION_FOG = new Fog(0xE2E6EA, 2.0f);
+    Fog NIOBIUM_CONTAINING_SOLUTION_FOG = new Fog(0xE2E6EA, 2.0f, false);
     /** 氯钯酸 */
-    public static final Fog CHLOROPALLADIC_ACID_FOG = new Fog(0x8A4A2A, 2.0f);
+    Fog CHLOROPALLADIC_ACID_FOG = new Fog(0x8A4A2A, 2.0f, false);
     /** 富镧有机相 */
-    public static final Fog LANTHANUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE8E2C0, 2.0f);
+    Fog LANTHANUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE8E2C0, 2.0f, false);
     /** 富铈有机相 */
-    public static final Fog CERIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xEADCA8, 2.0f);
+    Fog CERIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xEADCA8, 2.0f, false);
     /** 富镨有机相 */
-    public static final Fog PRASEODYMIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE6DCA0, 2.0f);
+    Fog PRASEODYMIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE6DCA0, 2.0f, false);
     /** 富钕有机相 */
-    public static final Fog NEODYMIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE2D898, 2.0f);
+    Fog NEODYMIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE2D898, 2.0f, false);
     /** 富钐有机相 */
-    public static final Fog SAMARIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE0D490, 2.0f);
+    Fog SAMARIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE0D490, 2.0f, false);
     /** 富铕有机相 */
-    public static final Fog EUROPIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE8D4A0, 2.0f);
+    Fog EUROPIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE8D4A0, 2.0f, false);
     /** 富钆有机相 */
-    public static final Fog GADOLINIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE4D0A8, 2.0f);
+    Fog GADOLINIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE4D0A8, 2.0f, false);
     /** 富铽有机相 */
-    public static final Fog TERBIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE0CCA8, 2.0f);
+    Fog TERBIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xE0CCA8, 2.0f, false);
     /** 富镝有机相 */
-    public static final Fog DYSPROSIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xDECAA0, 2.0f);
+    Fog DYSPROSIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xDECAA0, 2.0f, false);
     /** 富钬有机相 */
-    public static final Fog HOLMIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xDCC898, 2.0f);
+    Fog HOLMIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xDCC898, 2.0f, false);
     /** 富铒有机相 */
-    public static final Fog ERBIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xDAC49A, 2.0f);
+    Fog ERBIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xDAC49A, 2.0f, false);
     /** 富铥有机相 */
-    public static final Fog THULIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xD8C098, 2.0f);
+    Fog THULIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xD8C098, 2.0f, false);
     /** 富镱有机相 */
-    public static final Fog YTTERBIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xD6BC96, 2.0f);
+    Fog YTTERBIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xD6BC96, 2.0f, false);
     /** 富镥有机相 */
-    public static final Fog LUTETIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xD4B894, 2.0f);
+    Fog LUTETIUM_RICH_ORGANIC_PHASE_FOG = new Fog(0xD4B894, 2.0f, false);
     /** 四氯化铪 */
-    public static final Fog HAFNIUM_TETRACHLORIDE_FOG = new Fog(0xEAEAEC, 2.0f);
+    Fog HAFNIUM_TETRACHLORIDE_FOG = new Fog(0xEAEAEC, 2.0f, false);
     /** 氟氧钽酸 */
-    public static final Fog FLUOROTANTALIC_ACID_FOG = new Fog(0xE6EAEC, 2.0f);
+    Fog FLUOROTANTALIC_ACID_FOG = new Fog(0xE6EAEC, 2.0f, false);
     /** 含钽溶液 */
-    public static final Fog TANTALUM_CONTAINING_SOLUTION_FOG = new Fog(0xE2E8EC, 2.0f);
+    Fog TANTALUM_CONTAINING_SOLUTION_FOG = new Fog(0xE2E8EC, 2.0f, false);
     /** 钨酸铵溶液 */
-    public static final Fog AMMONIUM_TUNGSTATE_SOLUTION_FOG = new Fog(0xEAE8E0, 2.0f);
+    Fog AMMONIUM_TUNGSTATE_SOLUTION_FOG = new Fog(0xEAE8E0, 2.0f, false);
     /** 氯铂酸 */
-    public static final Fog CHLOROPLATINIC_ACID_FOG = new Fog(0xD88A2A, 2.0f);
+    Fog CHLOROPLATINIC_ACID_FOG = new Fog(0xD88A2A, 2.0f, false);
     /** 液态汞 */
-    public static final Fog LIQUID_MERCURY_FOG = new Fog(0xC8CCD0, 2.0f);
+    Fog LIQUID_MERCURY_FOG = new Fog(0x9CA1C2, 2.0f, false);
     /** 硫酸铊溶液 */
-    public static final Fog THALLIUM_SULFATE_SOLUTION_FOG = new Fog(0xE4E8E6, 2.0f);
+    Fog THALLIUM_SULFATE_SOLUTION_FOG = new Fog(0xE4E8E6, 2.0f, false);
     /** 砹化银溶液 */
-    public static final Fog SILVER_ASTATIDE_SOLUTION_FOG = new Fog(0xDCDCE0, 2.0f);
+    Fog SILVER_ASTATIDE_SOLUTION_FOG = new Fog(0xDCDCE0, 2.0f, false);
     /** 溴化镭溶液 */
-    public static final Fog RADIUM_BROMIDE_SOLUTION_FOG = new Fog(0xE4E2D8, 2.0f);
+    Fog RADIUM_BROMIDE_SOLUTION_FOG = new Fog(0xE4E2D8, 2.0f, false);
     /** 铀滤液 */
-    public static final Fog URANIUM_FILTRATE_FOG = new Fog(0xD8DC9A, 2.0f);
+    Fog URANIUM_FILTRATE_FOG = new Fog(0xD8DC9A, 2.0f, false);
     /** 铀-238溶液 */
-    public static final Fog URANIUM_238_SOLUTION_FOG = new Fog(0xD4DC8E, 2.0f);
+    Fog URANIUM_238_SOLUTION_FOG = new Fog(0xD4DC8E, 2.0f, false);
     /** 硝酸锔 */
-    public static final Fog CURIUM_NITRATE_FOG = new Fog(0xE6DCC0, 2.0f);
+    Fog CURIUM_NITRATE_FOG = new Fog(0xE6DCC0, 2.0f, false);
     /** 硝酸锫 */
-    public static final Fog BERKELIUM_NITRATE_FOG = new Fog(0xE4D8BA, 2.0f);
+    Fog BERKELIUM_NITRATE_FOG = new Fog(0xE4D8BA, 2.0f, false);
     /** 硝酸锎 */
-    public static final Fog CALIFORNIUM_NITRATE_FOG = new Fog(0xE2D4B4, 2.0f);
+    Fog CALIFORNIUM_NITRATE_FOG = new Fog(0xE2D4B4, 2.0f, false);
     /** 硝酸锿 */
-    public static final Fog EINSTEINIUM_NITRATE_FOG = new Fog(0xE0D0AE, 2.0f);
+    Fog EINSTEINIUM_NITRATE_FOG = new Fog(0xE0D0AE, 2.0f, false);
     /** 硝酸镄 */
-    public static final Fog FERMIUM_NITRATE_FOG = new Fog(0xDECCA8, 2.0f);
+    Fog FERMIUM_NITRATE_FOG = new Fog(0xDECCA8, 2.0f, false);
     /** 硝酸钔 */
-    public static final Fog MENDELEVIUM_NITRATE_FOG = new Fog(0xDCC8A2, 2.0f);
+    Fog MENDELEVIUM_NITRATE_FOG = new Fog(0xDCC8A2, 2.0f, false);
     /** 硝酸锘 */
-    public static final Fog NOBELIUM_NITRATE_FOG = new Fog(0xDAC49C, 2.0f);
+    Fog NOBELIUM_NITRATE_FOG = new Fog(0xDAC49C, 2.0f, false);
     /** 硝酸铹 */
-    public static final Fog LAWRENCIUM_NITRATE_FOG = new Fog(0xD8C096, 2.0f);
+    Fog LAWRENCIUM_NITRATE_FOG = new Fog(0xD8C096, 2.0f, false);
     /** 硝酸𬬻 */
-    public static final Fog RUTHERFORDIUM_NITRATE_FOG = new Fog(0xD6BC90, 2.0f);
+    Fog RUTHERFORDIUM_NITRATE_FOG = new Fog(0xD6BC90, 2.0f, false);
     /** 硝酸𬭊 */
-    public static final Fog DUBNIUM_NITRATE_FOG = new Fog(0xD4B88A, 2.0f);
+    Fog DUBNIUM_NITRATE_FOG = new Fog(0xD4B88A, 2.0f, false);
     /** 硝酸𬭳 */
-    public static final Fog SEABORGIUM_NITRATE_FOG = new Fog(0xD2B484, 2.0f);
+    Fog SEABORGIUM_NITRATE_FOG = new Fog(0xD2B484, 2.0f, false);
     /** 硝酸𬭛 */
-    public static final Fog BOHRIUM_NITRATE_FOG = new Fog(0xD0B07E, 2.0f);
+    Fog BOHRIUM_NITRATE_FOG = new Fog(0xD0B07E, 2.0f, false);
     /** 硝酸𬭶 */
-    public static final Fog HASSIUM_NITRATE_FOG = new Fog(0xCEAC78, 2.0f);
+    Fog HASSIUM_NITRATE_FOG = new Fog(0xCEAC78, 2.0f, false);
     /** 硝酸鿏 */
-    public static final Fog MEITNERIUM_NITRATE_FOG = new Fog(0xCCA872, 2.0f);
+    Fog MEITNERIUM_NITRATE_FOG = new Fog(0xCCA872, 2.0f, false);
     /** 硝酸𫟼 */
-    public static final Fog DARMSTADTIUM_NITRATE_FOG = new Fog(0xCAA46C, 2.0f);
+    Fog DARMSTADTIUM_NITRATE_FOG = new Fog(0xCAA46C, 2.0f, false);
     /** 硝酸𬬭 */
-    public static final Fog ROENTGENIUM_NITRATE_FOG = new Fog(0xC8A066, 2.0f);
+    Fog ROENTGENIUM_NITRATE_FOG = new Fog(0xC8A066, 2.0f, false);
     /** 硝酸鿔 */
-    public static final Fog COPERNICIUM_NITRATE_FOG = new Fog(0xC69C60, 2.0f);
+    Fog COPERNICIUM_NITRATE_FOG = new Fog(0xC69C60, 2.0f, false);
     /** 硝酸鿭 */
-    public static final Fog NIHONIUM_NITRATE_FOG = new Fog(0xC4985A, 2.0f);
+    Fog NIHONIUM_NITRATE_FOG = new Fog(0xC4985A, 2.0f, false);
     /** 硝酸𫓧 */
-    public static final Fog FLEROVIUM_NITRATE_FOG = new Fog(0xC29454, 2.0f);
+    Fog FLEROVIUM_NITRATE_FOG = new Fog(0xC29454, 2.0f, false);
     /** 硝酸镆 */
-    public static final Fog MOSCOVIUM_NITRATE_FOG = new Fog(0xC0904E, 2.0f);
+    Fog MOSCOVIUM_NITRATE_FOG = new Fog(0xC0904E, 2.0f, false);
     /** 硝酸𫟷 */
-    public static final Fog LIVERMORIUM_NITRATE_FOG = new Fog(0xBE8C48, 2.0f);
+    Fog LIVERMORIUM_NITRATE_FOG = new Fog(0xBE8C48, 2.0f, false);
     /** 硝酸鿬 */
-    public static final Fog TENNESSINE_NITRATE_FOG = new Fog(0xBC8842, 2.0f);
+    Fog TENNESSINE_NITRATE_FOG = new Fog(0xBC8842, 2.0f, false);
     /** 硝酸鿫 */
-    public static final Fog OGANESSON_NITRATE_FOG = new Fog(0xBA843C, 2.0f);
+    Fog OGANESSON_NITRATE_FOG = new Fog(0xBA843C, 2.0f, false);
     /** 硝酸鑨 */
-    public static final Fog LONGIUM_NITRATE_FOG = new Fog(0xB88036, 2.0f);
+    Fog LONGIUM_NITRATE_FOG = new Fog(0xB88036, 2.0f, false);
     /** 硝酸镾 */
-    public static final Fog MYSTERIUM_NITRATE_FOG = new Fog(0xB67C30, 2.0f);
+    Fog MYSTERIUM_NITRATE_FOG = new Fog(0xB67C30, 2.0f, false);
     /** 液氨 */
-    public static final Fog LIQUEFIED_AMMONIA_FOG = new Fog(0xC8E0E8, 2.0f);
+    Fog LIQUEFIED_AMMONIA_FOG = new Fog(0xC8E0E8, 2.0f, false);
     /** 硝酸 */
-    public static final Fog NITRIC_ACID_FOG = new Fog(0xE8EAB8, 2.0f);
+    Fog NITRIC_ACID_FOG = new Fog(0xE8EAB8, 2.0f, false);
     /** 稀硝酸 */
-    public static final Fog DILUTE_NITRIC_ACID_FOG = new Fog(0xEDEFD8, 2.0f);
+    Fog DILUTE_NITRIC_ACID_FOG = new Fog(0xEDEFD8, 2.0f, false);
     /** 浓硝酸 */
-    public static final Fog CONCENTRATED_NITRIC_ACID_FOG = new Fog(0xE4E2A0, 2.0f);
+    Fog CONCENTRATED_NITRIC_ACID_FOG = new Fog(0xE4E2A0, 2.0f, false);
     /** 王水 */
-    public static final Fog AQUA_REGIA_FOG = new Fog(0xD8A22A, 2.0f);
+    Fog AQUA_REGIA_FOG = new Fog(0xD8A22A, 2.0f, false);
     /** 环氧乙烷 */
-    public static final Fog ETHYLENE_OXIDE_FOG = new Fog(0xDCE4E8, 2.0f);
+    Fog ETHYLENE_OXIDE_FOG = new Fog(0xDCE4E8, 2.0f, false);
     /** 乙二醇 */
-    public static final Fog ETHYLENE_GLYCOL_FOG = new Fog(0xE6EAEC, 2.0f);
+    Fog ETHYLENE_GLYCOL_FOG = new Fog(0xE6EAEC, 2.0f, false);
     /** 酒精(100%) */
-    public static final Fog ALCOHOL_FOG = new Fog(0xEDF1F3, 2.0f);
+    Fog ALCOHOL_FOG = new Fog(0xEDF1F3, 2.0f, false);
     /** 酒精(95%) */
-    public static final Fog ALCOHOL_95_FOG = new Fog(0xEFF2F4, 2.0f);
+    Fog ALCOHOL_95_FOG = new Fog(0xEFF2F4, 2.0f, false);
     /** 酒精(75%) */
-    public static final Fog ALCOHOL_75_FOG = new Fog(0xF2F4F6, 2.0f);
+    Fog ALCOHOL_75_FOG = new Fog(0xF2F4F6, 2.0f, false);
     /** 甲苯 */
-    public static final Fog METHYLBENZENE_FOG = new Fog(0xDCE4E8, 2.0f);
+    Fog METHYLBENZENE_FOG = new Fog(0xDCE4E8, 2.0f, false);
     /** 二甲苯 */
-    public static final Fog XYLENES_FOG = new Fog(0xDCE4EA, 2.0f);
+    Fog XYLENES_FOG = new Fog(0xDCE4EA, 2.0f, false);
     /** 苯 */
-    public static final Fog BENZENE_FOG = new Fog(0xDEE6EA, 2.0f);
+    Fog BENZENE_FOG = new Fog(0xDEE6EA, 2.0f, false);
     /** 苯乙烯 */
-    public static final Fog STYRENE_FOG = new Fog(0xE0E6E8, 2.0f);
+    Fog STYRENE_FOG = new Fog(0xE0E6E8, 2.0f, false);
     /** 汽油 */
-    public static final Fog GASOLINE_FOG = new Fog(0xE8E2C0, 2.0f);
+    Fog GASOLINE_FOG = new Fog(0xE8E2C0, 2.0f, false);
     /** 石脑油 */
-    public static final Fog NAPHTHA_FOG = new Fog(0xEAE4C8, 2.0f);
+    Fog NAPHTHA_FOG = new Fog(0xEAE4C8, 2.0f, false);
     /** 煤油 */
-    public static final Fog KEROSENE_FOG = new Fog(0xE4D89A, 2.0f);
+    Fog KEROSENE_FOG = new Fog(0xE4D89A, 2.0f, false);
     /** 柴油 */
-    public static final Fog DIESEL_OIL_FOG = new Fog(0xD8B44A, 2.0f);
+    Fog DIESEL_OIL_FOG = new Fog(0xD8B44A, 2.0f, false);
     /** 重油 */
-    public static final Fog HEAVY_FUEL_OIL_FOG = new Fog(0x4A3A28, 2.0f);
+    Fog HEAVY_FUEL_OIL_FOG = new Fog(0x4A3A28, 2.0f, false);
     /** 润滑油 */
-    public static final Fog LUBRICATING_OIL_FOG = new Fog(0xC8A24A, 2.0f);
+    Fog LUBRICATING_OIL_FOG = new Fog(0xC8A24A, 2.0f, false);
     /** 液化天然气 */
-    public static final Fog LIQUEFIED_NATURAL_GAS_FOG = new Fog(0xC0DCE8, 2.0f);
+    Fog LIQUEFIED_NATURAL_GAS_FOG = new Fog(0xC0DCE8, 2.0f, false);
     /** 萃取剂(t-BAMBP) */
-    public static final Fog T_BAMBP_FOG = new Fog(0xE2DCB8, 2.0f);
+    Fog T_BAMBP_FOG = new Fog(0xE2DCB8, 2.0f, false);
     /** 蒸馏水 */
-    public static final Fog DISTILLED_WATER_FOG = new Fog(0xDCE8F0, 2.0f);
+    Fog DISTILLED_WATER_FOG = new Fog(0xDCE8F0, 2.0f, false);
     /** 液态络合剂 */
-    public static final Fog LIQUID_CHELATING_AGENT_FOG = new Fog(0xE4E8E4, 2.0f);
+    Fog LIQUID_CHELATING_AGENT_FOG = new Fog(0xE4E8E4, 2.0f, false);
     /** 冷却液 */
-    public static final Fog COOLANT_FOG = new Fog(0x9AD0C0, 2.0f);
+    Fog COOLANT_FOG = new Fog(0x9AD0C0, 2.0f, false);
     /** 苯甲醚 */
-    public static final Fog ANISOLE_FOG = new Fog(0xE6E8DC, 2.0f);
+    Fog ANISOLE_FOG = new Fog(0xE6E8DC, 2.0f, false);
     /** 去离子水 */
-    public static final Fog DEIONIZED_WATER_FOG = new Fog(0xD8E6F0, 2.0f);
+    Fog DEIONIZED_WATER_FOG = new Fog(0xD8E6F0, 2.0f, false);
     /** 甲基异丁基酮 */
-    public static final Fog METHYL_ISOBUTYL_KETONE_FOG = new Fog(0xE0E8EA, 2.0f);
+    Fog METHYL_ISOBUTYL_KETONE_FOG = new Fog(0xE0E8EA, 2.0f, false);
     /** 丙酮 */
-    public static final Fog ACETONE_FOG = new Fog(0xE2EAEC, 2.0f);
+    Fog ACETONE_FOG = new Fog(0xE2EAEC, 2.0f, false);
     /** 磷酸三丁酯 */
-    public static final Fog TRIBUTYL_PHOSPHATE_FOG = new Fog(0xE8E6D0, 2.0f);
-    /** 氯化稀土 */
+    Fog TRIBUTYL_PHOSPHATE_FOG = new Fog(0xE8E6D0, 2.0f, false);
     /** 乙基己基磷酸单-2-乙基己酯 */
-    public static final Fog P507_FOG = new Fog(0xE6E0BC, 2.0f);
+    Fog P507_FOG = new Fog(0xE6E0BC, 2.0f, false);
     /** 高放废液 */
-    public static final Fog HIGH_LEVEL_LIQUID_WASTE_FOG = new Fog(0xC8C43A, 2.0f);
+    Fog HIGH_LEVEL_LIQUID_WASTE_FOG = new Fog(0xC8C43A, 2.0f, false);
 
 
     // ==================== 化合物气体 ====================
     /** 氯化氢 */
-    public static final Fog HYDROGEN_CHLORIDE_GAS_FOG = new Fog(0xEDEDF0, 2.0f);
+    Fog HYDROGEN_CHLORIDE_GAS_FOG = new Fog(0xEDEDF0, 2.0f, false);
     /** 甲烷 */
-    public static final Fog METHANE_GAS_FOG = new Fog(0xBFD4E8, 2.0f);
+    Fog METHANE_GAS_FOG = new Fog(0xC4E2E8, 2.0f, false);
     /** 乙烷 */
-    public static final Fog ETHANE_GAS_FOG = new Fog(0xC2D6E8, 2.0f);
+    Fog ETHANE_GAS_FOG = new Fog(0xB2D6DE, 2.0f, false);
     /** 乙烯 */
-    public static final Fog ETHYLENE_GAS_FOG = new Fog(0xBFD8E0, 2.0f);
+    Fog ETHYLENE_GAS_FOG = new Fog(0xB4DEDC, 2.0f, false);
     /** 丙烷 */
-    public static final Fog PROPANE_GAS_FOG = new Fog(0xB8CCE0, 2.0f);
+    Fog PROPANE_GAS_FOG = new Fog(0x9FC8D2, 2.0f, false);
     /** 正丁烷 */
-    public static final Fog N_BUTANE_GAS_FOG = new Fog(0xB4C8DC, 2.0f);
+    Fog N_BUTANE_GAS_FOG = new Fog(0x8CBAC6, 2.0f, false);
     /** 一氧化碳 */
-    public static final Fog CARBON_MONOXIDE_GAS_FOG = new Fog(0xA8C4E0, 2.0f);
+    Fog CARBON_MONOXIDE_GAS_FOG = new Fog(0xC0C4C8, 2.0f, false);
     /** 二氧化碳 */
-    public static final Fog CARBON_DIOXIDE_GAS_FOG = new Fog(0xD8DEE4, 2.0f);
+    Fog CARBON_DIOXIDE_GAS_FOG = new Fog(0xD8DEE4, 2.0f, false);
     /** 一氧化氮 */
-    public static final Fog NITROGEN_MONOXIDE_GAS_FOG = new Fog(0xB8C8D8, 2.0f);
+    Fog NITROGEN_MONOXIDE_GAS_FOG = new Fog(0xAEB4BA, 2.0f, false);
     /** 二氧化氮 */
-    public static final Fog NITROGEN_DIOXIDE_GAS_FOG = new Fog(0xB04A24, 2.0f);
+    Fog NITROGEN_DIOXIDE_GAS_FOG = new Fog(0xB04A24, 2.0f, false);
     /** 氟化氢 */
-    public static final Fog HYDROGEN_FLUORIDE_GAS_FOG = new Fog(0xE6E8E6, 2.0f);
+    Fog HYDROGEN_FLUORIDE_GAS_FOG = new Fog(0xE6E8E6, 2.0f, false);
     /** 三氧化二砷 */
-    public static final Fog ARSENIC_TRIOXIDE_GAS_FOG = new Fog(0xE4E4E0, 2.0f);
+    Fog ARSENIC_TRIOXIDE_GAS_FOG = new Fog(0xE4E4E0, 2.0f, false);
     /** 二氧化硒 */
-    public static final Fog SELENIUM_DIOXIDE_GAS_FOG = new Fog(0xE8E4D2, 2.0f);
+    Fog SELENIUM_DIOXIDE_GAS_FOG = new Fog(0xE8E4D2, 2.0f, false);
     /** 铷 */
-    public static final Fog RUBIDIUM_GAS_FOG = new Fog(0x9A3E6E, 2.0f);
+    Fog RUBIDIUM_GAS_FOG = new Fog(0x93A874, 2.0f, false);
     /** 铯 */
-    public static final Fog CESIUM_GAS_FOG = new Fog(0x7A94C8, 2.0f);
+    Fog CESIUM_GAS_FOG = new Fog(0x7FB8A6, 2.0f, false);
     /** 铕 */
-    public static final Fog EUROPIUM_GAS_FOG = new Fog(0xC24A38, 2.0f);
+    Fog EUROPIUM_GAS_FOG = new Fog(0xC98A96, 2.0f, false);
     /** 汞 */
-    public static final Fog MERCURY_GAS_FOG = new Fog(0x9EC8C4, 2.0f);
+    Fog MERCURY_GAS_FOG = new Fog(0xAFB2B8, 2.0f, false);
     /** 氨 */
-    public static final Fog AMMONIA_GAS_FOG = new Fog(0xDCE4E8, 2.0f);
+    Fog AMMONIA_GAS_FOG = new Fog(0xDCE4E8, 2.0f, false);
     /** 石油气 */
-    public static final Fog PETROLEUM_GAS_FOG = new Fog(0xC0CCD4, 2.0f);
+    Fog PETROLEUM_GAS_FOG = new Fog(0xD3C9B4, 2.0f, false);
     /** 天然气 */
-    public static final Fog NATURAL_GAS_FOG = new Fog(0xB8C8D6, 2.0f);
+    Fog NATURAL_GAS_FOG = new Fog(0xCFDAC8, 2.0f, false);
     /** D-T燃料 */
-    public static final Fog D_T_FUEL_GAS_FOG = new Fog(0xC88ABE, 2.0f);
+    Fog D_T_FUEL_GAS_FOG = new Fog(0xC88ABE, 2.0f, false);
     /** 中子流 */
-    public static final Fog NEUTRON_FLUX_GAS_FOG = new Fog(0x8FE0C8, 2.0f);
-
-    // ==================== 流体客户端扩展配色表 ====================
-    /** 未登记的流体使用的兜底雾（同时作为桶内流体的 tint 色） */
+    Fog NEUTRON_FLUX_GAS_FOG = new Fog(0x8FE0C8, 2.0f, false);
 
     // ==================== 材料液体/气体 ====================
-    public static final Fog HEAVY_OXYGEN_WATER_FOG = new Fog(0xDCE8F0, 2.0f);
-    public static final Fog SEAWATER_FOG = new Fog(0x2F5F7A, 2.0f);
-    public static final Fog BRINE_FOG = new Fog(0xC9D6DC, 2.0f);
-    public static final Fog LIQUID_AIR_FOG = new Fog(0xC8DDF0, 2.0f);
-    public static final Fog NUCLEAR_WASTE_FOG = new Fog(0x7FCB6A, 2.0f);
-    public static final Fog PETROLEUM_FOG = new Fog(0x2E2A22, 2.0f);
-    public static final Fog LIQUEFIED_PETROLEUM_GAS_FOG = new Fog(0xE0D2A8, 2.0f);
-    /** 尘垢杂质（液态与气态同色） */
-    public static final Fog GRIME_IMPURITIES_FOG = new Fog(0x474747, 2.0f);
-    public static final Fog ASPHALT_FOG = new Fog(0x1E1A17, 2.0f);
-    public static final Fog LIQUID_ETHYLENE_FOG = new Fog(0xD8E4F2, 2.0f);
-    public static final Fog DICHLOROETHANE_FOG = new Fog(0xDCE6EC, 2.0f);
-    public static final Fog STEAM_GAS_FOG = new Fog(0xF0F4F6, 2.0f);
-    public static final Fog ETHANOL_GAS_FOG = new Fog(0xE6EEF2, 2.0f);
+    /** 重氧水 */
+    Fog HEAVY_OXYGEN_WATER_FOG = new Fog(0xD2E6EA, 2.0f, false);
+    /** 海水 */
+    Fog SEAWATER_FOG = new Fog(0x2F5F7A, 2.0f, false);
+    /** 盐水 */
+    Fog BRINE_FOG = new Fog(0xD8D4C8, 2.0f, false);
+    /** 液化空气 */
+    Fog LIQUID_AIR_FOG = new Fog(0xB4CDE0, 2.0f, false);
+    /** 核废料 */
+    Fog NUCLEAR_WASTE_FOG = new Fog(0x7FCB6A, 2.0f, false);
+    /** 石油 */
+    Fog PETROLEUM_FOG = new Fog(0x2E2A22, 2.0f, false);
+    /** 液化石油气 */
+    Fog LIQUEFIED_PETROLEUM_GAS_FOG = new Fog(0xE0D2A8, 2.0f, false);
+    /** 尘垢杂质 */
+    Fog GRIME_IMPURITIES_FOG = new Fog(0x474747, 2.0f, false);
+    /** 沥青 */
+    Fog ASPHALT_FOG = new Fog(0x1A1A1A, 2.0f, false);
+    /** 液态乙烯 */
+    Fog LIQUID_ETHYLENE_FOG = new Fog(0xD6E8DC, 2.0f, false);
+    /** 氨水 */
+    Fog DICHLOROETHANE_FOG = new Fog(0xDCDCE8, 2.0f, false);
+    /** 水蒸气 */
+    Fog STEAM_GAS_FOG = new Fog(0xF5F6F8, 2.0f, false);
+    /** 乙醇 */
+    Fog ETHANOL_GAS_FOG = new Fog(0xE6EEF2, 2.0f, false);
 
-    public static final Fog DEFAULT_FOG = new Fog(0xFFFFFF, 2.0f);
+    // ==================== 流体客户端扩展配色表 ====================
+    /** 默认颜色 */
+    Fog DEFAULT_FOG = new Fog(0xFFFFFF, 2.0f, false);
 
-    /** 流体类型注册名 → 雾色/雾距。新增流体时在此登记一行即可，颜色可自由修改。 */
-    public static final Map<String, Fog> FOGS = buildFogs();
+    Map<String, Fog> FOGS = buildFogs();
 
     private static Map<String, Fog> buildFogs() {
-        Map<String, Fog> m = new HashMap<>(512);
-        m.put("liquid_hydrogen", HYDROGEN_FOG);
-        m.put("liquid_helium", HELIUM_FOG);
-        m.put("liquid_lithium", LITHIUM_FOG);
-        m.put("liquid_beryllium", BERYLLIUM_FOG);
-        m.put("liquid_boron", BORON_FOG);
-        m.put("liquid_carbon", CARBON_FOG);
-        m.put("liquid_nitrogen", NITROGEN_FOG);
-        m.put("liquid_oxygen", OXYGEN_FOG);
-        m.put("liquid_fluorine", FLUORINE_FOG);
-        m.put("liquid_neon", NEON_FOG);
-        m.put("liquid_sodium", SODIUM_FOG);
-        m.put("liquid_magnesium", MAGNESIUM_FOG);
-        m.put("liquid_aluminum", ALUMINUM_FOG);
-        m.put("liquid_silicon", SILICON_FOG);
-        m.put("liquid_phosphorus", PHOSPHORUS_FOG);
-        m.put("liquid_sulfur", SULFUR_FOG);
-        m.put("liquid_chlorine", CHLORINE_FOG);
-        m.put("liquid_argon", ARGON_FOG);
-        m.put("liquid_potassium", POTASSIUM_FOG);
-        m.put("liquid_calcium", CALCIUM_FOG);
-        m.put("liquid_scandium", SCANDIUM_FOG);
-        m.put("liquid_titanium", TITANIUM_FOG);
-        m.put("liquid_vanadium", VANADIUM_FOG);
-        m.put("liquid_chromium", CHROMIUM_FOG);
-        m.put("liquid_manganese", MANGANESE_FOG);
-        m.put("liquid_iron", IRON_FOG);
-        m.put("liquid_cobalt", COBALT_FOG);
-        m.put("liquid_nickel", NICKEL_FOG);
-        m.put("liquid_copper", COPPER_FOG);
-        m.put("liquid_zinc", ZINC_FOG);
-        m.put("liquid_gallium", GALLIUM_FOG);
-        m.put("liquid_germanium", GERMANIUM_FOG);
-        m.put("liquid_arsenic", ARSENIC_FOG);
-        m.put("liquid_selenium", SELENIUM_FOG);
-        m.put("bromine", BROMINE_FOG);
-        m.put("liquid_krypton", KRYPTON_FOG);
-        m.put("liquid_rubidium", RUBIDIUM_FOG);
-        m.put("liquid_strontium", STRONTIUM_FOG);
-        m.put("liquid_yttrium", YTTRIUM_FOG);
-        m.put("liquid_zirconium", ZIRCONIUM_FOG);
-        m.put("liquid_niobium", NIOBIUM_FOG);
-        m.put("liquid_molybdenum", MOLYBDENUM_FOG);
-        m.put("liquid_technetium", TECHNETIUM_FOG);
-        m.put("liquid_ruthenium", RUTHENIUM_FOG);
-        m.put("liquid_rhodium", RHODIUM_FOG);
-        m.put("liquid_palladium", PALLADIUM_FOG);
-        m.put("liquid_silver", SILVER_FOG);
-        m.put("liquid_cadmium", CADMIUM_FOG);
-        m.put("liquid_indium", INDIUM_FOG);
-        m.put("liquid_tin", TIN_FOG);
-        m.put("liquid_antimony", ANTIMONY_FOG);
-        m.put("liquid_tellurium", TELLURIUM_FOG);
-        m.put("liquid_iodine", IODINE_FOG);
-        m.put("liquid_xenon", XENON_FOG);
-        m.put("liquid_cesium", CESIUM_FOG);
-        m.put("liquid_barium", BARIUM_FOG);
-        m.put("liquid_lanthanum", LANTHANUM_FOG);
-        m.put("liquid_cerium", CERIUM_FOG);
-        m.put("liquid_praseodymium", PRASEODYMIUM_FOG);
-        m.put("liquid_neodymium", NEODYMIUM_FOG);
-        m.put("liquid_promethium", PROMETHIUM_FOG);
-        m.put("liquid_samarium", SAMARIUM_FOG);
-        m.put("liquid_europium", EUROPIUM_FOG);
-        m.put("liquid_gadolinium", GADOLINIUM_FOG);
-        m.put("liquid_terbium", TERBIUM_FOG);
-        m.put("liquid_dysprosium", DYSPROSIUM_FOG);
-        m.put("liquid_holmium", HOLMIUM_FOG);
-        m.put("liquid_erbium", ERBIUM_FOG);
-        m.put("liquid_thulium", THULIUM_FOG);
-        m.put("liquid_ytterbium", YTTERBIUM_FOG);
-        m.put("liquid_lutetium", LUTETIUM_FOG);
-        m.put("liquid_hafnium", HAFNIUM_FOG);
-        m.put("liquid_tantalum", TANTALUM_FOG);
-        m.put("liquid_tungsten", TUNGSTEN_FOG);
-        m.put("liquid_rhenium", RHENIUM_FOG);
-        m.put("liquid_osmium", OSMIUM_FOG);
-        m.put("liquid_iridium", IRIDIUM_FOG);
-        m.put("liquid_platinum", PLATINUM_FOG);
-        m.put("liquid_gold", GOLD_FOG);
-        m.put("mercury", MERCURY_FOG);
-        m.put("liquid_thallium", THALLIUM_FOG);
-        m.put("liquid_lead", LEAD_FOG);
-        m.put("liquid_bismuth", BISMUTH_FOG);
-        m.put("liquid_polonium", POLONIUM_FOG);
-        m.put("liquid_astatine", ASTATINE_FOG);
-        m.put("liquid_radon", RADON_FOG);
-        m.put("liquid_francium", FRANCIUM_FOG);
-        m.put("liquid_radium", RADIUM_FOG);
-        m.put("liquid_actinium", ACTINIUM_FOG);
-        m.put("liquid_thorium", THORIUM_FOG);
-        m.put("liquid_protactinium", PROTACTINIUM_FOG);
-        m.put("liquid_uranium", URANIUM_FOG);
-        m.put("liquid_neptunium", NEPTUNIUM_FOG);
-        m.put("liquid_plutonium", PLUTONIUM_FOG);
-        m.put("liquid_americium", AMERICIUM_FOG);
-        m.put("liquid_curium", CURIUM_FOG);
-        m.put("liquid_berkelium", BERKELIUM_FOG);
-        m.put("liquid_californium", CALIFORNIUM_FOG);
-        m.put("liquid_einsteinium", EINSTEINIUM_FOG);
-        m.put("liquid_fermium", FERMIUM_FOG);
-        m.put("liquid_mendelevium", MENDELEVIUM_FOG);
-        m.put("liquid_nobelium", NOBELIUM_FOG);
-        m.put("liquid_lawrencium", LAWRENCIUM_FOG);
-        m.put("liquid_rutherfordium", RUTHERFORDIUM_FOG);
-        m.put("liquid_dubnium", DUBNIUM_FOG);
-        m.put("liquid_seaborgium", SEABORGIUM_FOG);
-        m.put("liquid_bohrium", BOHRIUM_FOG);
-        m.put("liquid_hassium", HASSIUM_FOG);
-        m.put("liquid_meitnerium", MEITNERIUM_FOG);
-        m.put("liquid_darmstadtium", DARMSTADTIUM_FOG);
-        m.put("liquid_roentgenium", ROENTGENIUM_FOG);
-        m.put("liquid_copernicium", COPERNICIUM_FOG);
-        m.put("liquid_nihonium", NIHONIUM_FOG);
-        m.put("liquid_flerovium", FLEROVIUM_FOG);
-        m.put("liquid_moscovium", MOSCOVIUM_FOG);
-        m.put("liquid_livermorium", LIVERMORIUM_FOG);
-        m.put("liquid_tennessine", TENNESSINE_FOG);
-        m.put("liquid_oganesson", OGANESSON_FOG);
-        m.put("liquid_longium", LONGIUM_FOG);
-        m.put("liquid_mysterium", MYSTERIUM_FOG);
-        m.put("liquid_lithium-7", LIQUID_LITHIUM_7_FOG);
-        m.put("bromine-79", BROMINE_79_FOG);
-        m.put("liquid_strontium-88", LIQUID_STRONTIUM_88_FOG);
-        m.put("liquid_molybdenum-98", LIQUID_MOLYBDENUM_98_FOG);
-        m.put("liquid_molybdenum-99", LIQUID_MOLYBDENUM_99_FOG);
-        m.put("liquid_tellurium-129", LIQUID_TELLURIUM_129_FOG);
-        m.put("cesium-137_solution", CESIUM_137_SOLUTION_FOG);
-        m.put("liquid_gold-197", LIQUID_GOLD_197_FOG);
-        m.put("hydrargyrum-196", HYDRARGYRUM_196_FOG);
-        m.put("hydrargyrum-197", HYDRARGYRUM_197_FOG);
-        m.put("hydrargyrum-198", HYDRARGYRUM_198_FOG);
-        m.put("liquid_lead-208", LIQUID_LEAD_208_FOG);
-        m.put("liquid_bismuth-209", LIQUID_BISMUTH_209_FOG);
-        m.put("liquid_radium-226", LIQUID_RADIUM_226_FOG);
-        m.put("liquid_thorium-230", LIQUID_THORIUM_230_FOG);
-        m.put("liquid_uranium-235", LIQUID_URANIUM_235_FOG);
-        m.put("liquid_uranium-238", LIQUID_URANIUM_238_FOG);
-        m.put("liquid_plutonium-239", LIQUID_PLUTONIUM_239_FOG);
-        m.put("liquid_plutonium-244", LIQUID_PLUTONIUM_244_FOG);
-        m.put("liquid_americium-243", LIQUID_AMERICIUM_243_FOG);
-        m.put("liquid_curium-244", LIQUID_CURIUM_244_FOG);
-        m.put("liquid_curium-248", LIQUID_CURIUM_248_FOG);
-        m.put("liquid_berkelium-249", LIQUID_BERKELIUM_249_FOG);
-        m.put("liquid_californium-249", LIQUID_CALIFORNIUM_249_FOG);
-        m.put("liquid_californium-252", LIQUID_CALIFORNIUM_252_FOG);
-        m.put("liquid_einsteinium-253", LIQUID_EINSTEINIUM_253_FOG);
-        m.put("liquid_einsteinium-254", LIQUID_EINSTEINIUM_254_FOG);
-        m.put("hydrochloric_acid", HYDROCHLORIC_ACID_FOG);
-        m.put("dilute_hydrochloric_acid", DILUTE_HYDROCHLORIC_ACID_FOG);
-        m.put("concentrated_hydrochloric_acid", CONCENTRATED_HYDROCHLORIC_ACID_FOG);
-        m.put("hydrogen_peroxide", HYDROGEN_PEROXIDE_FOG);
-        m.put("lithium_sulfate_solution", LITHIUM_SULFATE_SOLUTION_FOG);
-        m.put("lithium_carbonate_solution", LITHIUM_CARBONATE_SOLUTION_FOG);
-        m.put("lithium_chloride_solution", LITHIUM_CHLORIDE_SOLUTION_FOG);
-        m.put("boric_acid_solution", BORIC_ACID_SOLUTION_FOG);
-        m.put("hydrofluoric_acid", HYDROFLUORIC_ACID_FOG);
-        m.put("sodium_carbonate_solution", SODIUM_CARBONATE_SOLUTION_FOG);
-        m.put("sodium_hydroxide_solution", SODIUM_HYDROXIDE_SOLUTION_FOG);
-        m.put("saturated_sodium_chloride_solution", SATURATED_SODIUM_CHLORIDE_SOLUTION_FOG);
-        m.put("sodium_peroxide_sodium_hydroxide_mixed_solution", SODIUM_PEROXIDE_SODIUM_HYDROXIDE_MIXED_SOLUTION_FOG);
-        m.put("magnesium_chloride_solution", MAGNESIUM_CHLORIDE_SOLUTION_FOG);
-        m.put("liquid_white_phosphorus", LIQUID_WHITE_PHOSPHORUS_FOG);
-        m.put("sulfuric_acid", SULFURIC_ACID_FOG);
-        m.put("dilute_sulfuric_acid", DILUTE_SULFURIC_ACID_FOG);
-        m.put("concentrated_sulfuric_acid", CONCENTRATED_SULFURIC_ACID_FOG);
-        m.put("sulfur_dioxide", SULFUR_DIOXIDE_FOG);
-        m.put("sulfur_trioxide", SULFUR_TRIOXIDE_FOG);
-        m.put("potassium_chloride_solution", POTASSIUM_CHLORIDE_SOLUTION_FOG);
-        m.put("titanium_tetrachloride_solution", TITANIUM_TETRACHLORIDE_SOLUTION_FOG);
-        m.put("sodium_chromate_solution", SODIUM_CHROMATE_SOLUTION_FOG);
-        m.put("manganese_sulfate_solution", MANGANESE_SULFATE_SOLUTION_FOG);
-        m.put("cobaltous_sulfate_solution", COBALTOUS_SULFATE_SOLUTION_FOG);
-        m.put("gallium_hydroxide_solution", GALLIUM_HYDROXIDE_SOLUTION_FOG);
-        m.put("germanium_tetrachloride", GERMANIUM_TETRACHLORIDE_FOG);
-        m.put("selenious_acid_solution", SELENIOUS_ACID_SOLUTION_FOG);
-        m.put("hydrobromic_acid", HYDROBROMIC_ACID_FOG);
-        m.put("bromobenzene", BROMOBENZENE_FOG);
-        m.put("zirconium_tetrachloride", ZIRCONIUM_TETRACHLORIDE_FOG);
-        m.put("fluoroniobic_acid", FLUORONIOBIC_ACID_FOG);
-        m.put("niobium_containing_solution", NIOBIUM_CONTAINING_SOLUTION_FOG);
-        m.put("chloropalladic_acid", CHLOROPALLADIC_ACID_FOG);
-        m.put("lanthanum_rich_organic_phase", LANTHANUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("cerium_rich_organic_phase", CERIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("praseodymium_rich_organic_phase", PRASEODYMIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("neodymium_rich_organic_phase", NEODYMIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("samarium_rich_organic_phase", SAMARIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("europium_rich_organic_phase", EUROPIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("gadolinium_rich_organic_phase", GADOLINIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("terbium_rich_organic_phase", TERBIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("dysprosium_rich_organic_phase", DYSPROSIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("holmium_rich_organic_phase", HOLMIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("erbium_rich_organic_phase", ERBIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("thulium_rich_organic_phase", THULIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("ytterbium_rich_organic_phase", YTTERBIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("lutetium_rich_organic_phase", LUTETIUM_RICH_ORGANIC_PHASE_FOG);
-        m.put("hafnium_tetrachloride", HAFNIUM_TETRACHLORIDE_FOG);
-        m.put("fluorotantalic_acid", FLUOROTANTALIC_ACID_FOG);
-        m.put("tantalum_containing_solution", TANTALUM_CONTAINING_SOLUTION_FOG);
-        m.put("ammonium_tungstate_solution", AMMONIUM_TUNGSTATE_SOLUTION_FOG);
-        m.put("chloroplatinic_acid", CHLOROPLATINIC_ACID_FOG);
-        m.put("liquid_mercury", LIQUID_MERCURY_FOG);
-        m.put("thallium_sulfate_solution", THALLIUM_SULFATE_SOLUTION_FOG);
-        m.put("silver_astatide_solution", SILVER_ASTATIDE_SOLUTION_FOG);
-        m.put("radium_bromide_solution", RADIUM_BROMIDE_SOLUTION_FOG);
-        m.put("uranium_filtrate", URANIUM_FILTRATE_FOG);
-        m.put("uranium_238_solution", URANIUM_238_SOLUTION_FOG);
-        m.put("curium_nitrate", CURIUM_NITRATE_FOG);
-        m.put("berkelium_nitrate", BERKELIUM_NITRATE_FOG);
-        m.put("californium_nitrate", CALIFORNIUM_NITRATE_FOG);
-        m.put("einsteinium_nitrate", EINSTEINIUM_NITRATE_FOG);
-        m.put("fermium_nitrate", FERMIUM_NITRATE_FOG);
-        m.put("mendelevium_nitrate", MENDELEVIUM_NITRATE_FOG);
-        m.put("nobelium_nitrate", NOBELIUM_NITRATE_FOG);
-        m.put("lawrencium_nitrate", LAWRENCIUM_NITRATE_FOG);
-        m.put("rutherfordium_nitrate", RUTHERFORDIUM_NITRATE_FOG);
-        m.put("dubnium_nitrate", DUBNIUM_NITRATE_FOG);
-        m.put("seaborgium_nitrate", SEABORGIUM_NITRATE_FOG);
-        m.put("bohrium_nitrate", BOHRIUM_NITRATE_FOG);
-        m.put("hassium_nitrate", HASSIUM_NITRATE_FOG);
-        m.put("meitnerium_nitrate", MEITNERIUM_NITRATE_FOG);
-        m.put("darmstadtium_nitrate", DARMSTADTIUM_NITRATE_FOG);
-        m.put("roentgenium_nitrate", ROENTGENIUM_NITRATE_FOG);
-        m.put("copernicium_nitrate", COPERNICIUM_NITRATE_FOG);
-        m.put("nihonium_nitrate", NIHONIUM_NITRATE_FOG);
-        m.put("flerovium_nitrate", FLEROVIUM_NITRATE_FOG);
-        m.put("moscovium_nitrate", MOSCOVIUM_NITRATE_FOG);
-        m.put("livermorium_nitrate", LIVERMORIUM_NITRATE_FOG);
-        m.put("tennessine_nitrate", TENNESSINE_NITRATE_FOG);
-        m.put("oganesson_nitrate", OGANESSON_NITRATE_FOG);
-        m.put("longium_nitrate", LONGIUM_NITRATE_FOG);
-        m.put("mysterium_nitrate", MYSTERIUM_NITRATE_FOG);
-        m.put("liquefied_ammonia", LIQUEFIED_AMMONIA_FOG);
-        m.put("nitric_acid", NITRIC_ACID_FOG);
-        m.put("dilute_nitric_acid", DILUTE_NITRIC_ACID_FOG);
-        m.put("concentrated_nitric_acid", CONCENTRATED_NITRIC_ACID_FOG);
-        m.put("aqua_regia", AQUA_REGIA_FOG);
-        m.put("ethylene_oxide_gas", ETHYLENE_OXIDE_FOG);
-        m.put("ethylene_glycol", ETHYLENE_GLYCOL_FOG);
-        m.put("alcohol", ALCOHOL_FOG);
-        m.put("alcohol_95", ALCOHOL_95_FOG);
-        m.put("alcohol_75", ALCOHOL_75_FOG);
-        m.put("methylbenzene", METHYLBENZENE_FOG);
-        m.put("xylenes", XYLENES_FOG);
-        m.put("benzene", BENZENE_FOG);
-        m.put("styrene", STYRENE_FOG);
-        m.put("gasoline", GASOLINE_FOG);
-        m.put("naphtha", NAPHTHA_FOG);
-        m.put("kerosene", KEROSENE_FOG);
-        m.put("diesel_oil", DIESEL_OIL_FOG);
-        m.put("heavy_fuel_oil", HEAVY_FUEL_OIL_FOG);
-        m.put("lubricating_oil", LUBRICATING_OIL_FOG);
-        m.put("liquefied_natural_gas", LIQUEFIED_NATURAL_GAS_FOG);
-        m.put("t_bambp", T_BAMBP_FOG);
-        m.put("distilled_water", DISTILLED_WATER_FOG);
-        m.put("liquid_chelating_agent", LIQUID_CHELATING_AGENT_FOG);
-        m.put("coolant", COOLANT_FOG);
-        m.put("anisole", ANISOLE_FOG);
-        m.put("deionized_water", DEIONIZED_WATER_FOG);
-        m.put("methyl_isobutyl_ketone", METHYL_ISOBUTYL_KETONE_FOG);
-        m.put("acetone", ACETONE_FOG);
-        m.put("tributyl_phosphate", TRIBUTYL_PHOSPHATE_FOG);
-        m.put("p507", P507_FOG);
-        m.put("high_level_liquid_waste", HIGH_LEVEL_LIQUID_WASTE_FOG);
-        m.put("hydrogen_gas", HYDROGEN_FOG);
-        m.put("helium_gas", HELIUM_FOG);
-        m.put("lithium_vapor", LITHIUM_FOG);
-        m.put("beryllium_vapor", BERYLLIUM_FOG);
-        m.put("boron_vapor", BORON_FOG);
-        m.put("carbon_vapor", CARBON_FOG);
-        m.put("nitrogen_gas", NITROGEN_FOG);
-        m.put("oxygen_gas", OXYGEN_FOG);
-        m.put("fluorine_gas", FLUORINE_FOG);
-        m.put("neon_gas", NEON_FOG);
-        m.put("sodium_vapor", SODIUM_FOG);
-        m.put("magnesium_vapor", MAGNESIUM_FOG);
-        m.put("aluminum_vapor", ALUMINUM_FOG);
-        m.put("silicon_vapor", SILICON_FOG);
-        m.put("phosphorus_vapor", PHOSPHORUS_FOG);
-        m.put("sulfur_vapor", SULFUR_FOG);
-        m.put("chlorine_gas", CHLORINE_FOG);
-        m.put("argon_gas", ARGON_FOG);
-        m.put("potassium_vapor", POTASSIUM_FOG);
-        m.put("calcium_vapor", CALCIUM_FOG);
-        m.put("scandium_vapor", SCANDIUM_FOG);
-        m.put("titanium_vapor", TITANIUM_FOG);
-        m.put("vanadium_vapor", VANADIUM_FOG);
-        m.put("chromium_vapor", CHROMIUM_FOG);
-        m.put("manganese_vapor", MANGANESE_FOG);
-        m.put("iron_vapor", IRON_FOG);
-        m.put("cobalt_vapor", COBALT_FOG);
-        m.put("nickel_vapor", NICKEL_FOG);
-        m.put("copper_vapor", COPPER_FOG);
-        m.put("zinc_vapor", ZINC_FOG);
-        m.put("gallium_vapor", GALLIUM_FOG);
-        m.put("germanium_vapor", GERMANIUM_FOG);
-        m.put("arsenic_vapor", ARSENIC_FOG);
-        m.put("selenium_vapor", SELENIUM_FOG);
-        m.put("bromine_vapor", BROMINE_FOG);
-        m.put("krypton_gas", KRYPTON_FOG);
-        m.put("rubidium_vapor", RUBIDIUM_FOG);
-        m.put("strontium_vapor", STRONTIUM_FOG);
-        m.put("yttrium_vapor", YTTRIUM_FOG);
-        m.put("zirconium_vapor", ZIRCONIUM_FOG);
-        m.put("niobium_vapor", NIOBIUM_FOG);
-        m.put("molybdenum_vapor", MOLYBDENUM_FOG);
-        m.put("technetium_vapor", TECHNETIUM_FOG);
-        m.put("ruthenium_vapor", RUTHENIUM_FOG);
-        m.put("rhodium_vapor", RHODIUM_FOG);
-        m.put("palladium_vapor", PALLADIUM_FOG);
-        m.put("silver_vapor", SILVER_FOG);
-        m.put("cadmium_vapor", CADMIUM_FOG);
-        m.put("indium_vapor", INDIUM_FOG);
-        m.put("tin_vapor", TIN_FOG);
-        m.put("antimony_vapor", ANTIMONY_FOG);
-        m.put("tellurium_vapor", TELLURIUM_FOG);
-        m.put("iodine_vapor", IODINE_FOG);
-        m.put("xenon_gas", XENON_FOG);
-        m.put("cesium_vapor", CESIUM_FOG);
-        m.put("barium_vapor", BARIUM_FOG);
-        m.put("lanthanum_vapor", LANTHANUM_FOG);
-        m.put("cerium_vapor", CERIUM_FOG);
-        m.put("praseodymium_vapor", PRASEODYMIUM_FOG);
-        m.put("neodymium_vapor", NEODYMIUM_FOG);
-        m.put("promethium_vapor", PROMETHIUM_FOG);
-        m.put("samarium_vapor", SAMARIUM_FOG);
-        m.put("europium_vapor", EUROPIUM_FOG);
-        m.put("gadolinium_vapor", GADOLINIUM_FOG);
-        m.put("terbium_vapor", TERBIUM_FOG);
-        m.put("dysprosium_vapor", DYSPROSIUM_FOG);
-        m.put("holmium_vapor", HOLMIUM_FOG);
-        m.put("erbium_vapor", ERBIUM_FOG);
-        m.put("thulium_vapor", THULIUM_FOG);
-        m.put("ytterbium_vapor", YTTERBIUM_FOG);
-        m.put("lutetium_vapor", LUTETIUM_FOG);
-        m.put("hafnium_vapor", HAFNIUM_FOG);
-        m.put("tantalum_vapor", TANTALUM_FOG);
-        m.put("tungsten_vapor", TUNGSTEN_FOG);
-        m.put("rhenium_vapor", RHENIUM_FOG);
-        m.put("osmium_vapor", OSMIUM_FOG);
-        m.put("iridium_vapor", IRIDIUM_FOG);
-        m.put("platinum_vapor", PLATINUM_FOG);
-        m.put("gold_vapor", GOLD_FOG);
-        m.put("mercury_vapor", MERCURY_FOG);
-        m.put("thallium_vapor", THALLIUM_FOG);
-        m.put("lead_vapor", LEAD_FOG);
-        m.put("bismuth_vapor", BISMUTH_FOG);
-        m.put("polonium_vapor", POLONIUM_FOG);
-        m.put("astatine_vapor", ASTATINE_FOG);
-        m.put("radon_gas", RADON_FOG);
-        m.put("francium_vapor", FRANCIUM_FOG);
-        m.put("radium_vapor", RADIUM_FOG);
-        m.put("actinium_vapor", ACTINIUM_FOG);
-        m.put("thorium_vapor", THORIUM_FOG);
-        m.put("protactinium_vapor", PROTACTINIUM_FOG);
-        m.put("uranium_vapor", URANIUM_FOG);
-        m.put("neptunium_vapor", NEPTUNIUM_FOG);
-        m.put("plutonium_vapor", PLUTONIUM_FOG);
-        m.put("americium_vapor", AMERICIUM_FOG);
-        m.put("curium_vapor", CURIUM_FOG);
-        m.put("berkelium_vapor", BERKELIUM_FOG);
-        m.put("californium_vapor", CALIFORNIUM_FOG);
-        m.put("einsteinium_vapor", EINSTEINIUM_FOG);
-        m.put("fermium_vapor", FERMIUM_FOG);
-        m.put("mendelevium_vapor", MENDELEVIUM_FOG);
-        m.put("nobelium_vapor", NOBELIUM_FOG);
-        m.put("lawrencium_vapor", LAWRENCIUM_FOG);
-        m.put("rutherfordium_vapor", RUTHERFORDIUM_FOG);
-        m.put("dubnium_vapor", DUBNIUM_FOG);
-        m.put("seaborgium_vapor", SEABORGIUM_FOG);
-        m.put("bohrium_vapor", BOHRIUM_FOG);
-        m.put("hassium_vapor", HASSIUM_FOG);
-        m.put("meitnerium_vapor", MEITNERIUM_FOG);
-        m.put("darmstadtium_vapor", DARMSTADTIUM_FOG);
-        m.put("roentgenium_vapor", ROENTGENIUM_FOG);
-        m.put("copernicium_vapor", COPERNICIUM_FOG);
-        m.put("nihonium_vapor", NIHONIUM_FOG);
-        m.put("flerovium_vapor", FLEROVIUM_FOG);
-        m.put("moscovium_vapor", MOSCOVIUM_FOG);
-        m.put("livermorium_vapor", LIVERMORIUM_FOG);
-        m.put("tennessine_vapor", TENNESSINE_FOG);
-        m.put("oganesson_gas", OGANESSON_FOG);
-        m.put("longium_vapor", LONGIUM_FOG);
-        m.put("mysterium_vapor", MYSTERIUM_FOG);
-        m.put("hydrogen-2_gas", HYDROGEN_2_FOG);
-        m.put("hydrogen-3_gas", HYDROGEN_3_FOG);
-        m.put("helium-4_gas", HELIUM_4_FOG);
-        m.put("nitrogen-14_gas", NITROGEN_14_FOG);
-        m.put("nitrogen-15_gas", NITROGEN_15_FOG);
-        m.put("oxygen-18_gas", OXYGEN_18_FOG);
-        m.put("neon-20_gas", NEON_20_FOG);
-        m.put("argon-40_gas", ARGON_40_FOG);
-        m.put("titanium-48_gas", TITANIUM_48_GAS_FOG);
-        m.put("titanium-50_gas", TITANIUM_50_GAS_FOG);
-        m.put("krypton-84_gas", KRYPTON_84_FOG);
-        m.put("xenon-132_gas", XENON_132_FOG);
-        m.put("radon-222_gas", RADON_222_FOG);
-        m.put("copernicium-285_gas", COPERNICIUM_285_GAS_FOG);
-        m.put("oganesson-294_gas", OGANESSON_294_FOG);
-        m.put("hydrogen_chloride_gas", HYDROGEN_CHLORIDE_GAS_FOG);
-        m.put("methane_gas", METHANE_GAS_FOG);
-        m.put("ethane_gas", ETHANE_GAS_FOG);
-        m.put("ethylene_gas", ETHYLENE_GAS_FOG);
-        m.put("propane_gas", PROPANE_GAS_FOG);
-        m.put("n_butane_gas", N_BUTANE_GAS_FOG);
-        m.put("carbon_monoxide_gas", CARBON_MONOXIDE_GAS_FOG);
-        m.put("carbon_dioxide_gas", CARBON_DIOXIDE_GAS_FOG);
-        m.put("nitrogen_monoxide_gas", NITROGEN_MONOXIDE_GAS_FOG);
-        m.put("nitrogen_dioxide_gas", NITROGEN_DIOXIDE_GAS_FOG);
-        m.put("hydrogen_fluoride_gas", HYDROGEN_FLUORIDE_GAS_FOG);
-        m.put("arsenic_trioxide_gas", ARSENIC_TRIOXIDE_GAS_FOG);
-        m.put("selenium_dioxide_gas", SELENIUM_DIOXIDE_GAS_FOG);
-        m.put("rubidium_gas", RUBIDIUM_GAS_FOG);
-        m.put("cesium_gas", CESIUM_GAS_FOG);
-        m.put("europium_gas", EUROPIUM_GAS_FOG);
-        m.put("mercury_gas", MERCURY_GAS_FOG);
-        m.put("ammonia_gas", AMMONIA_GAS_FOG);
-        m.put("petroleum_gas", PETROLEUM_GAS_FOG);
-        m.put("natural_gas", NATURAL_GAS_FOG);
-        m.put("d_t_fuel_gas", D_T_FUEL_GAS_FOG);
-        m.put("neutron_flux_gas", NEUTRON_FLUX_GAS_FOG);
+        Map<String, Fog> map = new HashMap<>(512);
+        map.put("liquid_hydrogen", HYDROGEN_FOG.asTranslucent());
+        map.put("liquid_helium", HELIUM_FOG.asTranslucent());
+        map.put("liquid_lithium", LITHIUM_FOG);
+        map.put("liquid_beryllium", BERYLLIUM_FOG);
+        map.put("liquid_boron", BORON_FOG);
+        map.put("liquid_carbon", CARBON_FOG);
+        map.put("liquid_nitrogen", LIQUID_NITROGEN_FOG);
+        map.put("liquid_oxygen", OXYGEN_FOG.asTranslucent());
+        map.put("liquid_fluorine", FLUORINE_FOG);
+        map.put("liquid_neon", NEON_FOG);
+        map.put("liquid_sodium", SODIUM_FOG);
+        map.put("liquid_magnesium", MAGNESIUM_FOG);
+        map.put("liquid_aluminum", ALUMINUM_FOG);
+        map.put("liquid_silicon", SILICON_FOG);
+        map.put("liquid_phosphorus", PHOSPHORUS_FOG);
+        map.put("liquid_sulfur", SULFUR_FOG);
+        map.put("liquid_chlorine", CHLORINE_FOG);
+        map.put("liquid_argon", ARGON_FOG);
+        map.put("liquid_potassium", POTASSIUM_FOG);
+        map.put("liquid_calcium", CALCIUM_FOG);
+        map.put("liquid_scandium", SCANDIUM_FOG);
+        map.put("liquid_titanium", TITANIUM_FOG);
+        map.put("liquid_vanadium", VANADIUM_FOG);
+        map.put("liquid_chromium", CHROMIUM_FOG);
+        map.put("liquid_manganese", MANGANESE_FOG);
+        map.put("liquid_iron", IRON_FOG);
+        map.put("liquid_cobalt", COBALT_FOG);
+        map.put("liquid_nickel", NICKEL_FOG);
+        map.put("liquid_copper", COPPER_FOG);
+        map.put("liquid_zinc", ZINC_FOG);
+        map.put("liquid_gallium", GALLIUM_FOG);
+        map.put("liquid_germanium", GERMANIUM_FOG);
+        map.put("liquid_arsenic", ARSENIC_FOG);
+        map.put("liquid_selenium", SELENIUM_FOG);
+        map.put("bromine", BROMINE_FOG);
+        map.put("liquid_krypton", KRYPTON_FOG);
+        map.put("liquid_rubidium", RUBIDIUM_FOG);
+        map.put("liquid_strontium", STRONTIUM_FOG);
+        map.put("liquid_yttrium", YTTRIUM_FOG);
+        map.put("liquid_zirconium", ZIRCONIUM_FOG);
+        map.put("liquid_niobium", NIOBIUM_FOG);
+        map.put("liquid_molybdenum", MOLYBDENUM_FOG);
+        map.put("liquid_technetium", TECHNETIUM_FOG);
+        map.put("liquid_ruthenium", RUTHENIUM_FOG);
+        map.put("liquid_rhodium", RHODIUM_FOG);
+        map.put("liquid_palladium", PALLADIUM_FOG);
+        map.put("liquid_silver", SILVER_FOG);
+        map.put("liquid_cadmium", CADMIUM_FOG);
+        map.put("liquid_indium", INDIUM_FOG);
+        map.put("liquid_tin", TIN_FOG);
+        map.put("liquid_antimony", ANTIMONY_FOG);
+        map.put("liquid_tellurium", TELLURIUM_FOG);
+        map.put("liquid_iodine", IODINE_FOG);
+        map.put("liquid_xenon", XENON_FOG);
+        map.put("liquid_cesium", CESIUM_FOG);
+        map.put("liquid_barium", BARIUM_FOG);
+        map.put("liquid_lanthanum", LANTHANUM_FOG);
+        map.put("liquid_cerium", CERIUM_FOG);
+        map.put("liquid_praseodymium", PRASEODYMIUM_FOG);
+        map.put("liquid_neodymium", NEODYMIUM_FOG);
+        map.put("liquid_promethium", PROMETHIUM_FOG);
+        map.put("liquid_samarium", SAMARIUM_FOG);
+        map.put("liquid_europium", EUROPIUM_FOG);
+        map.put("liquid_gadolinium", GADOLINIUM_FOG);
+        map.put("liquid_terbium", TERBIUM_FOG);
+        map.put("liquid_dysprosium", DYSPROSIUM_FOG);
+        map.put("liquid_holmium", HOLMIUM_FOG);
+        map.put("liquid_erbium", ERBIUM_FOG);
+        map.put("liquid_thulium", THULIUM_FOG);
+        map.put("liquid_ytterbium", YTTERBIUM_FOG);
+        map.put("liquid_lutetium", LUTETIUM_FOG);
+        map.put("liquid_hafnium", HAFNIUM_FOG);
+        map.put("liquid_tantalum", TANTALUM_FOG);
+        map.put("liquid_tungsten", TUNGSTEN_FOG);
+        map.put("liquid_rhenium", RHENIUM_FOG);
+        map.put("liquid_osmium", OSMIUM_FOG);
+        map.put("liquid_iridium", IRIDIUM_FOG);
+        map.put("liquid_platinum", PLATINUM_FOG);
+        map.put("liquid_gold", GOLD_FOG);
+        map.put("mercury", MERCURY_FOG);
+        map.put("liquid_thallium", THALLIUM_FOG);
+        map.put("liquid_lead", LEAD_FOG);
+        map.put("liquid_bismuth", BISMUTH_FOG);
+        map.put("liquid_polonium", POLONIUM_FOG);
+        map.put("liquid_astatine", ASTATINE_FOG);
+        map.put("liquid_radon", RADON_FOG);
+        map.put("liquid_francium", FRANCIUM_FOG);
+        map.put("liquid_radium", RADIUM_FOG);
+        map.put("liquid_actinium", ACTINIUM_FOG);
+        map.put("liquid_thorium", THORIUM_FOG);
+        map.put("liquid_protactinium", PROTACTINIUM_FOG);
+        map.put("liquid_uranium", URANIUM_FOG);
+        map.put("liquid_neptunium", NEPTUNIUM_FOG);
+        map.put("liquid_plutonium", PLUTONIUM_FOG);
+        map.put("liquid_americium", AMERICIUM_FOG);
+        map.put("liquid_curium", CURIUM_FOG);
+        map.put("liquid_berkelium", BERKELIUM_FOG);
+        map.put("liquid_californium", CALIFORNIUM_FOG);
+        map.put("liquid_einsteinium", EINSTEINIUM_FOG);
+        map.put("liquid_fermium", FERMIUM_FOG);
+        map.put("liquid_mendelevium", MENDELEVIUM_FOG);
+        map.put("liquid_nobelium", NOBELIUM_FOG);
+        map.put("liquid_lawrencium", LAWRENCIUM_FOG);
+        map.put("liquid_rutherfordium", RUTHERFORDIUM_FOG);
+        map.put("liquid_dubnium", DUBNIUM_FOG);
+        map.put("liquid_seaborgium", SEABORGIUM_FOG);
+        map.put("liquid_bohrium", BOHRIUM_FOG);
+        map.put("liquid_hassium", HASSIUM_FOG);
+        map.put("liquid_meitnerium", MEITNERIUM_FOG);
+        map.put("liquid_darmstadtium", DARMSTADTIUM_FOG);
+        map.put("liquid_roentgenium", ROENTGENIUM_FOG);
+        map.put("liquid_copernicium", COPERNICIUM_FOG);
+        map.put("liquid_nihonium", NIHONIUM_FOG);
+        map.put("liquid_flerovium", FLEROVIUM_FOG);
+        map.put("liquid_moscovium", MOSCOVIUM_FOG);
+        map.put("liquid_livermorium", LIVERMORIUM_FOG);
+        map.put("liquid_tennessine", TENNESSINE_FOG);
+        map.put("liquid_oganesson", OGANESSON_FOG);
+        map.put("liquid_longium", LONGIUM_FOG);
+        map.put("liquid_mysterium", MYSTERIUM_FOG);
+        map.put("liquid_lithium-7", LIQUID_LITHIUM_7_FOG);
+        map.put("bromine-79", BROMINE_79_FOG);
+        map.put("liquid_strontium-88", LIQUID_STRONTIUM_88_FOG);
+        map.put("liquid_molybdenum-98", LIQUID_MOLYBDENUM_98_FOG);
+        map.put("liquid_molybdenum-99", LIQUID_MOLYBDENUM_99_FOG);
+        map.put("liquid_tellurium-129", LIQUID_TELLURIUM_129_FOG);
+        map.put("cesium-137_solution", CESIUM_137_SOLUTION_FOG);
+        map.put("liquid_gold-197", LIQUID_GOLD_197_FOG);
+        map.put("hydrargyrum-196", HYDRARGYRUM_196_FOG);
+        map.put("hydrargyrum-197", HYDRARGYRUM_197_FOG);
+        map.put("hydrargyrum-198", HYDRARGYRUM_198_FOG);
+        map.put("liquid_lead-208", LIQUID_LEAD_208_FOG);
+        map.put("liquid_bismuth-209", LIQUID_BISMUTH_209_FOG);
+        map.put("liquid_radium-226", LIQUID_RADIUM_226_FOG);
+        map.put("liquid_thorium-230", LIQUID_THORIUM_230_FOG);
+        map.put("liquid_uranium-235", LIQUID_URANIUM_235_FOG);
+        map.put("liquid_uranium-238", LIQUID_URANIUM_238_FOG);
+        map.put("liquid_plutonium-239", LIQUID_PLUTONIUM_239_FOG);
+        map.put("liquid_plutonium-244", LIQUID_PLUTONIUM_244_FOG);
+        map.put("liquid_americium-243", LIQUID_AMERICIUM_243_FOG);
+        map.put("liquid_curium-244", LIQUID_CURIUM_244_FOG);
+        map.put("liquid_curium-248", LIQUID_CURIUM_248_FOG);
+        map.put("liquid_berkelium-249", LIQUID_BERKELIUM_249_FOG);
+        map.put("liquid_californium-249", LIQUID_CALIFORNIUM_249_FOG);
+        map.put("liquid_californium-252", LIQUID_CALIFORNIUM_252_FOG);
+        map.put("liquid_einsteinium-253", LIQUID_EINSTEINIUM_253_FOG);
+        map.put("liquid_einsteinium-254", LIQUID_EINSTEINIUM_254_FOG);
+        map.put("hydrochloric_acid", HYDROCHLORIC_ACID_FOG.asTranslucent());
+        map.put("dilute_hydrochloric_acid", DILUTE_HYDROCHLORIC_ACID_FOG.asTranslucent());
+        map.put("concentrated_hydrochloric_acid", CONCENTRATED_HYDROCHLORIC_ACID_FOG.asTranslucent());
+        map.put("hydrogen_peroxide", HYDROGEN_PEROXIDE_FOG.asTranslucent());
+        map.put("lithium_sulfate_solution", LITHIUM_SULFATE_SOLUTION_FOG);
+        map.put("lithium_carbonate_solution", LITHIUM_CARBONATE_SOLUTION_FOG);
+        map.put("lithium_chloride_solution", LITHIUM_CHLORIDE_SOLUTION_FOG);
+        map.put("boric_acid_solution", BORIC_ACID_SOLUTION_FOG.asTranslucent());
+        map.put("hydrofluoric_acid", HYDROFLUORIC_ACID_FOG.asTranslucent());
+        map.put("sodium_carbonate_solution", SODIUM_CARBONATE_SOLUTION_FOG);
+        map.put("sodium_hydroxide_solution", SODIUM_HYDROXIDE_SOLUTION_FOG);
+        map.put("saturated_sodium_chloride_solution", SATURATED_SODIUM_CHLORIDE_SOLUTION_FOG);
+        map.put("sodium_peroxide_sodium_hydroxide_mixed_solution", SODIUM_PEROXIDE_SODIUM_HYDROXIDE_MIXED_SOLUTION_FOG);
+        map.put("magnesium_chloride_solution", MAGNESIUM_CHLORIDE_SOLUTION_FOG);
+        map.put("liquid_white_phosphorus", LIQUID_WHITE_PHOSPHORUS_FOG);
+        map.put("sulfuric_acid", SULFURIC_ACID_FOG.asTranslucent());
+        map.put("dilute_sulfuric_acid", DILUTE_SULFURIC_ACID_FOG.asTranslucent());
+        map.put("concentrated_sulfuric_acid", CONCENTRATED_SULFURIC_ACID_FOG.asTranslucent());
+        map.put("trichlorosilane", TRICHLOROSILANE_FOG);
+        map.put("phosphoric_acid", PHOSPHORIC_ACID_FOG.asTranslucent());
+        map.put("sulfur_dioxide", SULFUR_DIOXIDE_FOG);
+        map.put("sulfur_trioxide", SULFUR_TRIOXIDE_FOG);
+        map.put("potassium_chloride_solution", POTASSIUM_CHLORIDE_SOLUTION_FOG);
+        map.put("titanium_tetrachloride_solution", TITANIUM_TETRACHLORIDE_SOLUTION_FOG);
+        map.put("sodium_chromate_solution", SODIUM_CHROMATE_SOLUTION_FOG);
+        map.put("manganese_sulfate_solution", MANGANESE_SULFATE_SOLUTION_FOG);
+        map.put("cobaltous_sulfate_solution", COBALTOUS_SULFATE_SOLUTION_FOG);
+        map.put("gallium_hydroxide_solution", GALLIUM_HYDROXIDE_SOLUTION_FOG);
+        map.put("germanium_tetrachloride", GERMANIUM_TETRACHLORIDE_FOG);
+        map.put("selenious_acid_solution", SELENIOUS_ACID_SOLUTION_FOG);
+        map.put("hydrobromic_acid", HYDROBROMIC_ACID_FOG.asTranslucent());
+        map.put("bromobenzene", BROMOBENZENE_FOG);
+        map.put("zirconium_tetrachloride", ZIRCONIUM_TETRACHLORIDE_FOG);
+        map.put("fluoroniobic_acid", FLUORONIOBIC_ACID_FOG);
+        map.put("niobium_containing_solution", NIOBIUM_CONTAINING_SOLUTION_FOG);
+        map.put("chloropalladic_acid", CHLOROPALLADIC_ACID_FOG);
+        map.put("lanthanum_rich_organic_phase", LANTHANUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("cerium_rich_organic_phase", CERIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("praseodymium_rich_organic_phase", PRASEODYMIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("neodymium_rich_organic_phase", NEODYMIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("samarium_rich_organic_phase", SAMARIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("europium_rich_organic_phase", EUROPIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("gadolinium_rich_organic_phase", GADOLINIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("terbium_rich_organic_phase", TERBIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("dysprosium_rich_organic_phase", DYSPROSIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("holmium_rich_organic_phase", HOLMIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("erbium_rich_organic_phase", ERBIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("thulium_rich_organic_phase", THULIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("ytterbium_rich_organic_phase", YTTERBIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("lutetium_rich_organic_phase", LUTETIUM_RICH_ORGANIC_PHASE_FOG);
+        map.put("hafnium_tetrachloride", HAFNIUM_TETRACHLORIDE_FOG);
+        map.put("fluorotantalic_acid", FLUOROTANTALIC_ACID_FOG);
+        map.put("tantalum_containing_solution", TANTALUM_CONTAINING_SOLUTION_FOG);
+        map.put("ammonium_tungstate_solution", AMMONIUM_TUNGSTATE_SOLUTION_FOG);
+        map.put("chloroplatinic_acid", CHLOROPLATINIC_ACID_FOG);
+        map.put("liquid_mercury", LIQUID_MERCURY_FOG);
+        map.put("thallium_sulfate_solution", THALLIUM_SULFATE_SOLUTION_FOG);
+        map.put("silver_astatide_solution", SILVER_ASTATIDE_SOLUTION_FOG);
+        map.put("radium_bromide_solution", RADIUM_BROMIDE_SOLUTION_FOG);
+        map.put("uranium_filtrate", URANIUM_FILTRATE_FOG);
+        map.put("uranium_238_solution", URANIUM_238_SOLUTION_FOG);
+        map.put("curium_nitrate", CURIUM_NITRATE_FOG);
+        map.put("berkelium_nitrate", BERKELIUM_NITRATE_FOG);
+        map.put("californium_nitrate", CALIFORNIUM_NITRATE_FOG);
+        map.put("einsteinium_nitrate", EINSTEINIUM_NITRATE_FOG);
+        map.put("fermium_nitrate", FERMIUM_NITRATE_FOG);
+        map.put("mendelevium_nitrate", MENDELEVIUM_NITRATE_FOG);
+        map.put("nobelium_nitrate", NOBELIUM_NITRATE_FOG);
+        map.put("lawrencium_nitrate", LAWRENCIUM_NITRATE_FOG);
+        map.put("rutherfordium_nitrate", RUTHERFORDIUM_NITRATE_FOG);
+        map.put("dubnium_nitrate", DUBNIUM_NITRATE_FOG);
+        map.put("seaborgium_nitrate", SEABORGIUM_NITRATE_FOG);
+        map.put("bohrium_nitrate", BOHRIUM_NITRATE_FOG);
+        map.put("hassium_nitrate", HASSIUM_NITRATE_FOG);
+        map.put("meitnerium_nitrate", MEITNERIUM_NITRATE_FOG);
+        map.put("darmstadtium_nitrate", DARMSTADTIUM_NITRATE_FOG);
+        map.put("roentgenium_nitrate", ROENTGENIUM_NITRATE_FOG);
+        map.put("copernicium_nitrate", COPERNICIUM_NITRATE_FOG);
+        map.put("nihonium_nitrate", NIHONIUM_NITRATE_FOG);
+        map.put("flerovium_nitrate", FLEROVIUM_NITRATE_FOG);
+        map.put("moscovium_nitrate", MOSCOVIUM_NITRATE_FOG);
+        map.put("livermorium_nitrate", LIVERMORIUM_NITRATE_FOG);
+        map.put("tennessine_nitrate", TENNESSINE_NITRATE_FOG);
+        map.put("oganesson_nitrate", OGANESSON_NITRATE_FOG);
+        map.put("longium_nitrate", LONGIUM_NITRATE_FOG);
+        map.put("mysterium_nitrate", MYSTERIUM_NITRATE_FOG);
+        map.put("liquefied_ammonia", LIQUEFIED_AMMONIA_FOG.asTranslucent());
+        map.put("nitric_acid", NITRIC_ACID_FOG.asTranslucent());
+        map.put("dilute_nitric_acid", DILUTE_NITRIC_ACID_FOG.asTranslucent());
+        map.put("concentrated_nitric_acid", CONCENTRATED_NITRIC_ACID_FOG.asTranslucent());
+        map.put("aqua_regia", AQUA_REGIA_FOG.asTranslucent());
+        map.put("ethylene_oxide_gas", ETHYLENE_OXIDE_FOG.asTranslucent());
+        map.put("ethylene_glycol", ETHYLENE_GLYCOL_FOG.asTranslucent());
+        map.put("alcohol", ALCOHOL_FOG.asTranslucent());
+        map.put("alcohol_95", ALCOHOL_95_FOG.asTranslucent());
+        map.put("alcohol_75", ALCOHOL_75_FOG.asTranslucent());
+        map.put("methylbenzene", METHYLBENZENE_FOG.asTranslucent());
+        map.put("xylenes", XYLENES_FOG.asTranslucent());
+        map.put("benzene", BENZENE_FOG.asTranslucent());
+        map.put("styrene", STYRENE_FOG.asTranslucent());
+        map.put("gasoline", GASOLINE_FOG);
+        map.put("naphtha", NAPHTHA_FOG);
+        map.put("kerosene", KEROSENE_FOG);
+        map.put("diesel_oil", DIESEL_OIL_FOG);
+        map.put("heavy_fuel_oil", HEAVY_FUEL_OIL_FOG);
+        map.put("lubricating_oil", LUBRICATING_OIL_FOG);
+        map.put("liquefied_natural_gas", LIQUEFIED_NATURAL_GAS_FOG.asTranslucent());
+        map.put("t_bambp", T_BAMBP_FOG);
+        map.put("distilled_water", DISTILLED_WATER_FOG.asTranslucent());
+        map.put("liquid_chelating_agent", LIQUID_CHELATING_AGENT_FOG);
+        map.put("coolant", COOLANT_FOG);
+        map.put("anisole", ANISOLE_FOG.asTranslucent());
+        map.put("deionized_water", DEIONIZED_WATER_FOG.asTranslucent());
+        map.put("methyl_isobutyl_ketone", METHYL_ISOBUTYL_KETONE_FOG.asTranslucent());
+        map.put("acetone", ACETONE_FOG.asTranslucent());
+        map.put("tributyl_phosphate", TRIBUTYL_PHOSPHATE_FOG);
+        map.put("p507", P507_FOG);
+        map.put("high_level_liquid_waste", HIGH_LEVEL_LIQUID_WASTE_FOG);
+        map.put("hydrogen_gas", HYDROGEN_FOG.asTranslucent());
+        map.put("helium_gas", HELIUM_FOG.asTranslucent());
+        map.put("lithium_vapor", LITHIUM_FOG.asTranslucent());
+        map.put("beryllium_vapor", BERYLLIUM_FOG.asTranslucent());
+        map.put("boron_vapor", BORON_FOG.asTranslucent());
+        map.put("carbon_vapor", CARBON_FOG.asTranslucent());
+        map.put("nitrogen_gas", NITROGEN_FOG.asTranslucent());
+        map.put("oxygen_gas", OXYGEN_FOG.asTranslucent());
+        map.put("fluorine_gas", FLUORINE_FOG.asTranslucent());
+        map.put("neon_gas", NEON_FOG.asTranslucent());
+        map.put("sodium_vapor", SODIUM_FOG.asTranslucent());
+        map.put("magnesium_vapor", MAGNESIUM_FOG.asTranslucent());
+        map.put("aluminum_vapor", ALUMINUM_FOG.asTranslucent());
+        map.put("silicon_vapor", SILICON_FOG.asTranslucent());
+        map.put("phosphorus_vapor", PHOSPHORUS_FOG.asTranslucent());
+        map.put("sulfur_vapor", SULFUR_FOG.asTranslucent());
+        map.put("chlorine_gas", CHLORINE_FOG.asTranslucent());
+        map.put("argon_gas", ARGON_FOG.asTranslucent());
+        map.put("potassium_vapor", POTASSIUM_FOG.asTranslucent());
+        map.put("calcium_vapor", CALCIUM_FOG.asTranslucent());
+        map.put("scandium_vapor", SCANDIUM_FOG.asTranslucent());
+        map.put("titanium_vapor", TITANIUM_FOG.asTranslucent());
+        map.put("vanadium_vapor", VANADIUM_FOG.asTranslucent());
+        map.put("chromium_vapor", CHROMIUM_FOG.asTranslucent());
+        map.put("manganese_vapor", MANGANESE_FOG.asTranslucent());
+        map.put("iron_vapor", IRON_FOG.asTranslucent());
+        map.put("cobalt_vapor", COBALT_FOG.asTranslucent());
+        map.put("nickel_vapor", NICKEL_FOG.asTranslucent());
+        map.put("copper_vapor", COPPER_FOG.asTranslucent());
+        map.put("zinc_vapor", ZINC_FOG.asTranslucent());
+        map.put("gallium_vapor", GALLIUM_FOG.asTranslucent());
+        map.put("germanium_vapor", GERMANIUM_FOG.asTranslucent());
+        map.put("arsenic_vapor", ARSENIC_FOG.asTranslucent());
+        map.put("selenium_vapor", SELENIUM_FOG.asTranslucent());
+        map.put("bromine_vapor", BROMINE_FOG.asTranslucent());
+        map.put("krypton_gas", KRYPTON_FOG.asTranslucent());
+        map.put("rubidium_vapor", RUBIDIUM_FOG.asTranslucent());
+        map.put("strontium_vapor", STRONTIUM_FOG.asTranslucent());
+        map.put("yttrium_vapor", YTTRIUM_FOG.asTranslucent());
+        map.put("zirconium_vapor", ZIRCONIUM_FOG.asTranslucent());
+        map.put("niobium_vapor", NIOBIUM_FOG.asTranslucent());
+        map.put("molybdenum_vapor", MOLYBDENUM_FOG.asTranslucent());
+        map.put("technetium_vapor", TECHNETIUM_FOG.asTranslucent());
+        map.put("ruthenium_vapor", RUTHENIUM_FOG.asTranslucent());
+        map.put("rhodium_vapor", RHODIUM_FOG.asTranslucent());
+        map.put("palladium_vapor", PALLADIUM_FOG.asTranslucent());
+        map.put("silver_vapor", SILVER_FOG.asTranslucent());
+        map.put("cadmium_vapor", CADMIUM_FOG.asTranslucent());
+        map.put("indium_vapor", INDIUM_FOG.asTranslucent());
+        map.put("tin_vapor", TIN_FOG.asTranslucent());
+        map.put("antimony_vapor", ANTIMONY_FOG.asTranslucent());
+        map.put("tellurium_vapor", TELLURIUM_FOG.asTranslucent());
+        map.put("iodine_vapor", IODINE_FOG.asTranslucent());
+        map.put("xenon_gas", XENON_FOG.asTranslucent());
+        map.put("cesium_vapor", CESIUM_FOG.asTranslucent());
+        map.put("barium_vapor", BARIUM_FOG.asTranslucent());
+        map.put("lanthanum_vapor", LANTHANUM_FOG.asTranslucent());
+        map.put("cerium_vapor", CERIUM_FOG.asTranslucent());
+        map.put("praseodymium_vapor", PRASEODYMIUM_FOG.asTranslucent());
+        map.put("neodymium_vapor", NEODYMIUM_FOG.asTranslucent());
+        map.put("promethium_vapor", PROMETHIUM_FOG.asTranslucent());
+        map.put("samarium_vapor", SAMARIUM_FOG.asTranslucent());
+        map.put("europium_vapor", EUROPIUM_FOG.asTranslucent());
+        map.put("gadolinium_vapor", GADOLINIUM_FOG.asTranslucent());
+        map.put("terbium_vapor", TERBIUM_FOG.asTranslucent());
+        map.put("dysprosium_vapor", DYSPROSIUM_FOG.asTranslucent());
+        map.put("holmium_vapor", HOLMIUM_FOG.asTranslucent());
+        map.put("erbium_vapor", ERBIUM_FOG.asTranslucent());
+        map.put("thulium_vapor", THULIUM_FOG.asTranslucent());
+        map.put("ytterbium_vapor", YTTERBIUM_FOG.asTranslucent());
+        map.put("lutetium_vapor", LUTETIUM_FOG.asTranslucent());
+        map.put("hafnium_vapor", HAFNIUM_FOG.asTranslucent());
+        map.put("tantalum_vapor", TANTALUM_FOG.asTranslucent());
+        map.put("tungsten_vapor", TUNGSTEN_FOG.asTranslucent());
+        map.put("rhenium_vapor", RHENIUM_FOG.asTranslucent());
+        map.put("osmium_vapor", OSMIUM_FOG.asTranslucent());
+        map.put("iridium_vapor", IRIDIUM_FOG.asTranslucent());
+        map.put("platinum_vapor", PLATINUM_FOG.asTranslucent());
+        map.put("gold_vapor", GOLD_FOG.asTranslucent());
+        map.put("mercury_vapor", MERCURY_FOG.asTranslucent());
+        map.put("thallium_vapor", THALLIUM_FOG.asTranslucent());
+        map.put("lead_vapor", LEAD_FOG.asTranslucent());
+        map.put("bismuth_vapor", BISMUTH_FOG.asTranslucent());
+        map.put("polonium_vapor", POLONIUM_FOG.asTranslucent());
+        map.put("astatine_vapor", ASTATINE_FOG.asTranslucent());
+        map.put("radon_gas", RADON_FOG.asTranslucent());
+        map.put("francium_vapor", FRANCIUM_FOG.asTranslucent());
+        map.put("radium_vapor", RADIUM_FOG.asTranslucent());
+        map.put("actinium_vapor", ACTINIUM_FOG.asTranslucent());
+        map.put("thorium_vapor", THORIUM_FOG.asTranslucent());
+        map.put("protactinium_vapor", PROTACTINIUM_FOG.asTranslucent());
+        map.put("uranium_vapor", URANIUM_FOG.asTranslucent());
+        map.put("neptunium_vapor", NEPTUNIUM_FOG.asTranslucent());
+        map.put("plutonium_vapor", PLUTONIUM_FOG.asTranslucent());
+        map.put("americium_vapor", AMERICIUM_FOG.asTranslucent());
+        map.put("curium_vapor", CURIUM_FOG.asTranslucent());
+        map.put("berkelium_vapor", BERKELIUM_FOG.asTranslucent());
+        map.put("californium_vapor", CALIFORNIUM_FOG.asTranslucent());
+        map.put("einsteinium_vapor", EINSTEINIUM_FOG.asTranslucent());
+        map.put("fermium_vapor", FERMIUM_FOG.asTranslucent());
+        map.put("mendelevium_vapor", MENDELEVIUM_FOG.asTranslucent());
+        map.put("nobelium_vapor", NOBELIUM_FOG.asTranslucent());
+        map.put("lawrencium_vapor", LAWRENCIUM_FOG.asTranslucent());
+        map.put("rutherfordium_vapor", RUTHERFORDIUM_FOG.asTranslucent());
+        map.put("dubnium_vapor", DUBNIUM_FOG.asTranslucent());
+        map.put("seaborgium_vapor", SEABORGIUM_FOG.asTranslucent());
+        map.put("bohrium_vapor", BOHRIUM_FOG.asTranslucent());
+        map.put("hassium_vapor", HASSIUM_FOG.asTranslucent());
+        map.put("meitnerium_vapor", MEITNERIUM_FOG.asTranslucent());
+        map.put("darmstadtium_vapor", DARMSTADTIUM_FOG.asTranslucent());
+        map.put("roentgenium_vapor", ROENTGENIUM_FOG.asTranslucent());
+        map.put("copernicium_vapor", COPERNICIUM_FOG.asTranslucent());
+        map.put("nihonium_vapor", NIHONIUM_FOG.asTranslucent());
+        map.put("flerovium_vapor", FLEROVIUM_FOG.asTranslucent());
+        map.put("moscovium_vapor", MOSCOVIUM_FOG.asTranslucent());
+        map.put("livermorium_vapor", LIVERMORIUM_FOG.asTranslucent());
+        map.put("tennessine_vapor", TENNESSINE_FOG.asTranslucent());
+        map.put("oganesson_gas", OGANESSON_FOG.asTranslucent());
+        map.put("longium_vapor", LONGIUM_FOG.asTranslucent());
+        map.put("mysterium_vapor", MYSTERIUM_FOG.asTranslucent());
+        map.put("hydrogen-2_gas", HYDROGEN_2_FOG.asTranslucent());
+        map.put("hydrogen-3_gas", HYDROGEN_3_FOG.asTranslucent());
+        map.put("helium-4_gas", HELIUM_4_FOG.asTranslucent());
+        map.put("nitrogen-14_gas", NITROGEN_14_FOG.asTranslucent());
+        map.put("nitrogen-15_gas", NITROGEN_15_FOG.asTranslucent());
+        map.put("oxygen-18_gas", OXYGEN_18_FOG.asTranslucent());
+        map.put("neon-20_gas", NEON_20_FOG.asTranslucent());
+        map.put("argon-40_gas", ARGON_40_FOG.asTranslucent());
+        map.put("titanium-48_gas", TITANIUM_48_GAS_FOG.asTranslucent());
+        map.put("titanium-50_gas", TITANIUM_50_GAS_FOG.asTranslucent());
+        map.put("krypton-84_gas", KRYPTON_84_FOG.asTranslucent());
+        map.put("xenon-132_gas", XENON_132_FOG.asTranslucent());
+        map.put("radon-222_gas", RADON_222_FOG.asTranslucent());
+        map.put("copernicium-285_gas", COPERNICIUM_285_GAS_FOG.asTranslucent());
+        map.put("oganesson-294_gas", OGANESSON_294_FOG.asTranslucent());
+        map.put("hydrogen_chloride_gas", HYDROGEN_CHLORIDE_GAS_FOG.asTranslucent());
+        map.put("methane_gas", METHANE_GAS_FOG.asTranslucent());
+        map.put("ethane_gas", ETHANE_GAS_FOG.asTranslucent());
+        map.put("ethylene_gas", ETHYLENE_GAS_FOG.asTranslucent());
+        map.put("propane_gas", PROPANE_GAS_FOG.asTranslucent());
+        map.put("n_butane_gas", N_BUTANE_GAS_FOG.asTranslucent());
+        map.put("carbon_monoxide_gas", CARBON_MONOXIDE_GAS_FOG.asTranslucent());
+        map.put("carbon_dioxide_gas", CARBON_DIOXIDE_GAS_FOG.asTranslucent());
+        map.put("nitrogen_monoxide_gas", NITROGEN_MONOXIDE_GAS_FOG.asTranslucent());
+        map.put("nitrogen_dioxide_gas", NITROGEN_DIOXIDE_GAS_FOG.asTranslucent());
+        map.put("hydrogen_fluoride_gas", HYDROGEN_FLUORIDE_GAS_FOG.asTranslucent());
+        map.put("arsenic_trioxide_gas", ARSENIC_TRIOXIDE_GAS_FOG.asTranslucent());
+        map.put("selenium_dioxide_gas", SELENIUM_DIOXIDE_GAS_FOG.asTranslucent());
+        map.put("rubidium_gas", RUBIDIUM_GAS_FOG.asTranslucent());
+        map.put("cesium_gas", CESIUM_GAS_FOG.asTranslucent());
+        map.put("europium_gas", EUROPIUM_GAS_FOG.asTranslucent());
+        map.put("mercury_gas", MERCURY_GAS_FOG.asTranslucent());
+        map.put("ammonia_gas", AMMONIA_GAS_FOG.asTranslucent());
+        map.put("petroleum_gas", PETROLEUM_GAS_FOG.asTranslucent());
+        map.put("natural_gas", NATURAL_GAS_FOG.asTranslucent());
+        map.put("d_t_fuel_gas", D_T_FUEL_GAS_FOG.asTranslucent());
+        map.put("neutron_flux_gas", NEUTRON_FLUX_GAS_FOG.asTranslucent());
 
         // 材料液体/气体
-        m.put("heavy_oxygen_water", HEAVY_OXYGEN_WATER_FOG);
-        m.put("seawater", SEAWATER_FOG);
-        m.put("brine", BRINE_FOG);
-        m.put("liquid_air", LIQUID_AIR_FOG);
-        m.put("nuclear_waste", NUCLEAR_WASTE_FOG);
-        m.put("petroleum", PETROLEUM_FOG);
-        m.put("liquefied_petroleum_gas", LIQUEFIED_PETROLEUM_GAS_FOG);
-        m.put("asphalt", ASPHALT_FOG);
-        m.put("liquid_ethylene", LIQUID_ETHYLENE_FOG);
-        m.put("dichloroethane", DICHLOROETHANE_FOG);
-        m.put("steam_gas", STEAM_GAS_FOG);
-        m.put("ethanol_gas", ETHANOL_GAS_FOG);
-        m.put("liquid_grime_impurities", GRIME_IMPURITIES_FOG);
-        m.put("grime_impurities_gas", GRIME_IMPURITIES_FOG);
-        return Map.copyOf(m);
+        map.put("heavy_oxygen_water", HEAVY_OXYGEN_WATER_FOG.asTranslucent());
+        map.put("seawater", SEAWATER_FOG.asTranslucent());
+        map.put("brine", BRINE_FOG.asTranslucent());
+        map.put("liquid_air", LIQUID_AIR_FOG);
+        map.put("nuclear_waste", NUCLEAR_WASTE_FOG);
+        map.put("petroleum", PETROLEUM_FOG);
+        map.put("liquefied_petroleum_gas", LIQUEFIED_PETROLEUM_GAS_FOG.asTranslucent());
+        map.put("asphalt", ASPHALT_FOG);
+        map.put("liquid_ethylene", LIQUID_ETHYLENE_FOG);
+        map.put("dichloroethane", DICHLOROETHANE_FOG);
+        map.put("steam_gas", STEAM_GAS_FOG.asTranslucent());
+        map.put("ethanol_gas", ETHANOL_GAS_FOG.asTranslucent());
+        map.put("liquid_grime_impurities", GRIME_IMPURITIES_FOG);
+        map.put("grime_impurities_gas", GRIME_IMPURITIES_FOG.asTranslucent());
+        return Map.copyOf(map);
     }
 
 }

@@ -1,0 +1,24 @@
+{
+  "values": [
+    "elementum_core:liquid_helium",
+    "elementum_core:flowing_liquid_helium",
+    "elementum_core:liquid_hydrogen",
+    "elementum_core:flowing_liquid_hydrogen",
+    "elementum_core:liquid_neon",
+    "elementum_core:flowing_liquid_neon",
+    "elementum_core:liquid_fluorine",
+    "elementum_core:flowing_liquid_fluorine",
+    "elementum_core:liquid_oxygen",
+    "elementum_core:flowing_liquid_oxygen",
+    "elementum_core:liquid_nitrogen",
+    "elementum_core:flowing_liquid_nitrogen",
+    "elementum_core:liquid_air",
+    "elementum_core:flowing_liquid_air",
+    "elementum_core:liquid_argon",
+    "elementum_core:flowing_liquid_argon",
+    "elementum_core:liquefied_natural_gas",
+    "elementum_core:flowing_liquefied_natural_gas",
+    "elementum_core:liquid_krypton",
+    "elementum_core:flowing_liquid_krypton"
+  ]
+}

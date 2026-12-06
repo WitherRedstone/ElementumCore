@@ -3,21 +3,24 @@ package com.chinaex123.elementum_core.client;
 import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.init.*;
 import com.chinaex123.elementum_core.item.FluidContainerItem;
+import com.chinaex123.elementum_core.util.ECColors;
 import net.minecraft.client.color.item.ItemColor;
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.item.ItemProperties;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.material.Fluid;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.neoforge.client.event.EntityRenderersEvent;
-import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
+import net.neoforged.neoforge.client.event.*;
 import net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions;
 import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
+import net.neoforged.neoforge.client.gui.VanillaGuiLayers;
 import net.neoforged.neoforge.client.model.DynamicFluidContainerModel;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -33,14 +36,43 @@ public class ECClient {
 
         modEventBus.addListener(FMLClientSetupEvent.class, ECClient::onClientSetup);
 
+        modEventBus.addListener(RegisterItemDecorationsEvent.class, ECClient::registerFrostOverlay);
+        modEventBus.addListener(ModelEvent.ModifyBakingResult.class, FrozenItemModels::onModifyBakingResult);
+
+        modEventBus.addListener(RegisterGuiLayersEvent.class,
+                event -> event.registerAbove(VanillaGuiLayers.CAMERA_OVERLAYS, ElementumCore.id("radiation_overlay"), new RadiationOverlay()));
         modEventBus.addListener(EntityRenderersEvent.RegisterRenderers.class,
                 event -> event.registerBlockEntityRenderer(ECLabwareBlocks.GLASS_BAR_ENTITY.get(), GlassBarRenderer::new));
+        modEventBus.addListener(EntityRenderersEvent.RegisterRenderers.class,
+                event -> event.registerEntityRenderer(ECEntities.ICE_STATUE.get(), IceStatueRenderer::new));
     }
 
     private static void onClientSetup(FMLClientSetupEvent event) {
         ItemBlockRenderTypes.setRenderLayer(ECLabwareBlocks.GLASS_BAR.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(ECLabwareBlocks.LARGE_GLASS_BAR.get(), RenderType.cutout());
+        registerFluidRenderLayers();
         event.enqueueWork(ECClient::registerLabwareFillProperty);
+    }
+
+    private static void registerFluidRenderLayers() {
+        for (DeferredHolder<Fluid, ? extends Fluid> holder : ECElementFluids.FLUIDS.getEntries()) {
+            setTranslucentIfListed(holder);
+        }
+        for (DeferredHolder<Fluid, ? extends Fluid> holder : ECElementGases.GASID.getEntries()) {
+            setTranslucentIfListed(holder);
+        }
+    }
+
+    private static void setTranslucentIfListed(DeferredHolder<Fluid, ? extends Fluid> holder) {
+        Fluid fluid = holder.get();
+        String path = BuiltInRegistries.FLUID.getKey(fluid).getPath();
+        if (path.startsWith("flowing_")) {
+            path = path.substring("flowing_".length());
+        }
+        ECColors.Fog fog = ECColors.FOGS.get(path);
+        if (fog != null && fog.translucent()) {
+            ItemBlockRenderTypes.setRenderLayer(fluid, RenderType.translucent());
+        }
     }
 
     private static void registerLabwareFillProperty() {
@@ -56,6 +88,13 @@ public class ECClient {
                 }
                 return (float) FluidContainerItem.getFluid(stack).getAmount() / (float) capacity;
             });
+        }
+    }
+
+    private static void registerFrostOverlay(RegisterItemDecorationsEvent event) {
+        FrostOverlayDecorator decorator = new FrostOverlayDecorator();
+        for (Item item : BuiltInRegistries.ITEM) {
+            event.register(item, decorator);
         }
     }
 

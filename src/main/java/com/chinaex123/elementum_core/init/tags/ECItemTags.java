@@ -1,5 +1,6 @@
 package com.chinaex123.elementum_core.init.tags;
 
+import com.chinaex123.elementum_core.ElementumCore;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
@@ -7,15 +8,37 @@ import net.minecraft.world.item.Item;
 
 public interface ECItemTags {
 
+    // ==================== 模组本体 ====================
+    /** 可以被液氮/干冰冻住的物品。 */
+    TagKey<Item> FROZEN = modTag("frozen");
+    /** 手持会冰冻且有缓慢的物品 */
+    TagKey<Item> FROZEN_INJURED_ITEMS = modTag("frozen_injured_items");
+    /** 手持会持续受到辐射的物品。 */
+    TagKey<Item> RADIATION_ITEMS = modTag("radiation_items");
+
+    // ==================== neoforge ====================
+    /** 所有锭 */
     TagKey<Item> INGOTS = neoforgeItemTag("ingots");
+    /** 所有粒 */
     TagKey<Item> NUGGETS = neoforgeItemTag("nuggets");
+    /** 所有齿轮 */
     TagKey<Item> GEARS = neoforgeItemTag("gears");
+    /** 所有粉 */
     TagKey<Item> DUSTS = neoforgeItemTag("dusts");
+    /** 所有板 */
     TagKey<Item> PLATES = neoforgeItemTag("plates");
+    /** 所有棍 */
     TagKey<Item> RODS = neoforgeItemTag("rods");
+    /** 所有线 */
     TagKey<Item> WIRES = neoforgeItemTag("wires");
+    /** 所有粗材料 */
     TagKey<Item> RAW_MATERIALS = neoforgeItemTag("raw_materials");
+    /** 所有粉碎粗矿 */
     TagKey<Item> CRUSHED_RAW = neoforgeItemTag("crushed_raw");
+
+    static TagKey<Item> modTag(String name) {
+        return TagKey.create(Registries.ITEM, ElementumCore.id(name));
+    }
 
     static TagKey<Item> neoforgeItemTag(String name) {
         return TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("c", name));

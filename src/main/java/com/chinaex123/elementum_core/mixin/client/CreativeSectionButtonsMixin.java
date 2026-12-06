@@ -13,6 +13,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
@@ -30,18 +31,19 @@ public abstract class CreativeSectionButtonsMixin extends AbstractContainerScree
     @Final
     private boolean displayOperatorCreativeTab;
 
-    private final List<CreativeTabSectionButton> elementumcore$sectionButtons = new ArrayList<>();
+    @Unique
+    private final List<CreativeTabSectionButton> EC$sectionButtons = new ArrayList<>();
 
     protected CreativeSectionButtonsMixin(CreativeModeInventoryScreen.ItemPickerMenu menu, Inventory inventory, Component title) {
         super(menu, inventory, title);
     }
 
     @Inject(method = "selectTab", at = @At("HEAD"))
-    private void elementumcore$buildSectionButtons(CreativeModeTab tab, CallbackInfo ci) {
-        for (CreativeTabSectionButton button : this.elementumcore$sectionButtons) {
+    private void EC$buildSectionButtons(CreativeModeTab tab, CallbackInfo ci) {
+        for (CreativeTabSectionButton button : this.EC$sectionButtons) {
             this.removeWidget(button);
         }
-        this.elementumcore$sectionButtons.clear();
+        this.EC$sectionButtons.clear();
 
         String tabId = ECCreativeTabs.tabIdOf(tab);
         if (tabId == null) {
@@ -55,13 +57,13 @@ public abstract class CreativeSectionButtonsMixin extends AbstractContainerScree
                     this.leftPos - 27 - (i / 4) * 28,
                     this.topPos + 10 + (i % 4) * 28,
                     tabId, index, sections.get(i),
-                    b -> this.elementumcore$onSectionPressed(tabId, index));
-            this.elementumcore$sectionButtons.add(button);
+                    b -> this.EC$onSectionPressed(tabId, index));
+            this.EC$sectionButtons.add(button);
             this.addRenderableWidget(button);
         }
     }
 
-    private void elementumcore$onSectionPressed(String tabId, int index) {
+    private void EC$onSectionPressed(String tabId, int index) {
         if (Screen.hasShiftDown()) {
             ECCreativeSections.toggleSection(tabId, index);
         } else {
@@ -77,6 +79,6 @@ public abstract class CreativeSectionButtonsMixin extends AbstractContainerScree
                 minecraft.player.canUseGameMasterBlocks() && this.displayOperatorCreativeTab,
                 minecraft.player.level().registryAccess());
         selectedTab.buildContents(parameters);
-        ((CreativeModeInventoryScreenInvoker) this).elementumcore$refreshCurrentTabContents(selectedTab.getDisplayItems());
+        ((CreativeModeInventoryScreenInvoker) this).EC$$refreshCurrentTabContents(selectedTab.getDisplayItems());
     }
 }
