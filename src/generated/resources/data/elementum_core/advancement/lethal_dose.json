@@ -1,0 +1,26 @@
+{
+  "parent": "elementum_core:root",
+  "criteria": {
+    "radiation_death": {
+      "trigger": "elementum_core:radiation_death"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.elementum_core.lethal_dose.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "elementum_core:uranium_dust"
+    },
+    "title": {
+      "translate": "advancement.elementum_core.lethal_dose.title"
+    }
+  },
+  "requirements": [
+    [
+      "radiation_death"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

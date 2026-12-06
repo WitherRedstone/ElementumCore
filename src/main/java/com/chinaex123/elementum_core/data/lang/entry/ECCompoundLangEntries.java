@@ -10,6 +10,7 @@ public final class ECCompoundLangEntries {
     private static List<ECLangEntries.Entry> block() {
         return List.of(
                 new ECLangEntries.Entry("block.elementum_core.hydrogen_peroxide", "Hydrogen Peroxide", "过氧化氢"),
+                new ECLangEntries.Entry("block.elementum_core.hydrogen_cyanide", "Hydrogen Cyanide", "氰化氢"),
                 new ECLangEntries.Entry("block.elementum_core.lithium_carbonate_solution", "Lithium Carbonate Solution", "碳酸锂溶液"),
                 new ECLangEntries.Entry("block.elementum_core.lithium_chloride_solution", "Lithium Chloride Solution", "氯化锂溶液"),
                 new ECLangEntries.Entry("block.elementum_core.lithium_sulfate_solution", "Lithium Sulfate Solution", "硫酸锂溶液"),
@@ -129,6 +130,7 @@ public final class ECCompoundLangEntries {
                 new ECLangEntries.Entry("item.elementum_core.hydrogen_chloride_gas_bucket", "Hydrogen Chloride Gas Bucket", "氯化氢桶"),
                 new ECLangEntries.Entry("item.elementum_core.hydrogen_fluoride_gas_bucket", "Hydrogen Fluoride Gas Bucket", "氟化氢桶"),
                 new ECLangEntries.Entry("item.elementum_core.hydrogen_peroxide_bucket", "Hydrogen Peroxide Bucket", "过氧化氢桶"),
+        new ECLangEntries.Entry("item.elementum_core.hydrogen_cyanide_bucket", "Hydrogen Cyanide Bucket", "氰化氢桶"),
                 new ECLangEntries.Entry("item.elementum_core.lithium_carbonate", "Lithium Carbonate", "碳酸锂"),
                 new ECLangEntries.Entry("item.elementum_core.lithium_chloride", "Lithium Chloride", "氯化锂"),
                 new ECLangEntries.Entry("item.elementum_core.lithium_fluoride", "Lithium Fluoride", "氟化锂"),
@@ -151,6 +153,8 @@ public final class ECCompoundLangEntries {
                 new ECLangEntries.Entry("item.elementum_core.sodium_hydroxide", "Sodium Hydroxide", "氢氧化钠"),
                 new ECLangEntries.Entry("item.elementum_core.sodium_metavanadate", "Sodium Metavanadate", "偏钒酸钠"),
                 new ECLangEntries.Entry("item.elementum_core.sodium_peroxide", "Sodium Peroxide", "过氧化钠"),
+        new ECLangEntries.Entry("item.elementum_core.potassium_cyanide", "Potassium Cyanide", "氰化钾"),
+        new ECLangEntries.Entry("item.elementum_core.sodium_cyanide", "Sodium Cyanide", "氰化钠"),
                 new ECLangEntries.Entry("item.elementum_core.sodium_plumbate", "Sodium Plumbate", "铅酸钠"),
                 new ECLangEntries.Entry("item.elementum_core.sodium_silicate", "Sodium Silicate", "硅酸钠"),
                 new ECLangEntries.Entry("item.elementum_core.sodium_sulfate", "Sodium Sulfate", "硫酸钠(芒硝)"),
@@ -527,6 +531,7 @@ public final class ECCompoundLangEntries {
     private static List<ECLangEntries.Entry> fluid() {
         return List.of(
                 new ECLangEntries.Entry("fluid_type.elementum_core.hydrogen_peroxide", "Hydrogen Peroxide", "过氧化氢"),
+        new ECLangEntries.Entry("fluid_type.elementum_core.hydrogen_cyanide", "Hydrogen Cyanide", "氰化氢"),
                 new ECLangEntries.Entry("fluid_type.elementum_core.lithium_carbonate_solution", "Lithium Carbonate Solution", "碳酸锂溶液"),
                 new ECLangEntries.Entry("fluid_type.elementum_core.lithium_chloride_solution", "Lithium Chloride Solution", "氯化锂溶液"),
                 new ECLangEntries.Entry("fluid_type.elementum_core.lithium_sulfate_solution", "Lithium Sulfate Solution", "硫酸锂溶液"),

@@ -323,6 +323,8 @@ public interface ECElementFluidBlocks {
     DeferredBlock<LiquidBlock> CONCENTRATED_HYDROCHLORIC_ACID = register("concentrated_hydrochloric_acid", ECCompoundFluids.CONCENTRATED_HYDROCHLORIC_ACID.source, 100.0F, 0.88F, 0.87F, 0.82F, MapColor.SAND);
     /** 过氧化氢 */
     DeferredBlock<LiquidBlock> HYDROGEN_PEROXIDE = register("hydrogen_peroxide", ECCompoundFluids.HYDROGEN_PEROXIDE.source, 100.0F, 0.91F, 0.94F, 0.95F, MapColor.SNOW);
+    /** 氰化氢 */
+    DeferredBlock<LiquidBlock> HYDROGEN_CYANIDE = register("hydrogen_cyanide", ECCompoundFluids.HYDROGEN_CYANIDE.source, 100.0F, 0.90F, 0.92F, 0.94F, MapColor.SNOW);
     /** 硫酸锂溶液 */
     DeferredBlock<LiquidBlock> LITHIUM_SULFATE_SOLUTION = register("lithium_sulfate_solution", ECCompoundFluids.LITHIUM_SULFATE_SOLUTION.source, 100.0F, 0.89F, 0.91F, 0.93F, MapColor.SNOW);
     /** 碳酸锂溶液 */

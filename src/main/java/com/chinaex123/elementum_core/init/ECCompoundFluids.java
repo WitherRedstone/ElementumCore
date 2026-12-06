@@ -24,6 +24,9 @@ public interface ECCompoundFluids {
     ECElementFluids.FluidHolder HYDROGEN_PEROXIDE = registerFluid("hydrogen_peroxide", () -> ECCompoundItems.HYDROGEN_PEROXIDE_BUCKET, () -> ECElementFluidBlocks.HYDROGEN_PEROXIDE,
             ECElementFluidTypes.HYDROGEN_PEROXIDE_TYPE, 100.0F, 4, 1, 10);
     /** 硫酸锂溶液 */
+    /** 氰化氢 */
+    ECElementFluids.FluidHolder HYDROGEN_CYANIDE = registerFluid("hydrogen_cyanide", () -> ECCompoundItems.HYDROGEN_CYANIDE_BUCKET, () -> ECElementFluidBlocks.HYDROGEN_CYANIDE,
+            ECElementFluidTypes.HYDROGEN_CYANIDE_TYPE, 100.0F, 4, 1, 10);
     ECElementFluids.FluidHolder LITHIUM_SULFATE_SOLUTION = registerFluid("lithium_sulfate_solution", () -> ECCompoundItems.LITHIUM_SULFATE_SOLUTION_BUCKET, () -> ECElementFluidBlocks.LITHIUM_SULFATE_SOLUTION,
             ECElementFluidTypes.LITHIUM_SULFATE_SOLUTION_TYPE, 100.0F, 4, 1, 10);
     /** 碳酸锂溶液 */

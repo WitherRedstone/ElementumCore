@@ -95,7 +95,6 @@ configurations {
 }
 
 dependencies {
-
     implementation "curse.maven:jei-238222:9882346"
     implementation "curse.maven:mezzconfig-1689768:9527937"
     

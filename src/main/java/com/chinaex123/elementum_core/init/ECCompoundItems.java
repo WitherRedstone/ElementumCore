@@ -48,6 +48,10 @@ public interface ECCompoundItems {
     DeferredItem<Item> TRISODIUM_PHOSPHATE = ITEMS.register("trisodium_phosphate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 过氧化钠 */
     DeferredItem<Item> SODIUM_PEROXIDE = ITEMS.register("sodium_peroxide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 氰化钾 */
+    DeferredItem<Item> POTASSIUM_CYANIDE = ITEMS.register("potassium_cyanide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
+    /** 氰化钠 */
+    DeferredItem<Item> SODIUM_CYANIDE = ITEMS.register("sodium_cyanide", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 碳酸镁 */
     DeferredItem<Item> MAGNESIUM_CARBONATE = ITEMS.register("magnesium_carbonate", () -> new Item(new Item.Properties().rarity(Rarity.EPIC)));
     /** 氟化镁 */
@@ -582,6 +586,8 @@ public interface ECCompoundItems {
     DeferredItem<BucketItem> CONCENTRATED_HYDROCHLORIC_ACID_BUCKET = ITEMS.register("concentrated_hydrochloric_acid_bucket", () -> new BucketItem(ECCompoundFluids.CONCENTRATED_HYDROCHLORIC_ACID.source.get(), BUCKET));
     /** 过氧化氢桶 */
     DeferredItem<BucketItem> HYDROGEN_PEROXIDE_BUCKET = ITEMS.register("hydrogen_peroxide_bucket", () -> new BucketItem(ECCompoundFluids.HYDROGEN_PEROXIDE.source.get(), BUCKET));
+    /** 氰化氢桶 */
+    DeferredItem<BucketItem> HYDROGEN_CYANIDE_BUCKET = ITEMS.register("hydrogen_cyanide_bucket", () -> new BucketItem(ECCompoundFluids.HYDROGEN_CYANIDE.source.get(), BUCKET));
     /** 硫酸锂溶液桶 */
     DeferredItem<BucketItem> LITHIUM_SULFATE_SOLUTION_BUCKET = ITEMS.register("lithium_sulfate_solution_bucket", () -> new BucketItem(ECCompoundFluids.LITHIUM_SULFATE_SOLUTION.source.get(), BUCKET));
     /** 碳酸锂溶液桶 */

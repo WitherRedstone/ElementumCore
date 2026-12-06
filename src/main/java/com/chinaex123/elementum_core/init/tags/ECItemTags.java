@@ -15,6 +15,10 @@ public interface ECItemTags {
     TagKey<Item> FROZEN_INJURED_ITEMS = modTag("frozen_injured_items");
     /** 手持会持续受到辐射的物品。 */
     TagKey<Item> RADIATION_ITEMS = modTag("radiation_items");
+    /** 掉进水里会溶解消失的物品。 */
+    TagKey<Item> WATER_DISSOLVES = modTag("water_dissolves");
+    /** 掉进水里会剧烈反应、随后爆炸的物品。 */
+    TagKey<Item> WATER_EXPLODES = modTag("water_explodes");
 
     // ==================== neoforge ====================
     /** 所有锭 */

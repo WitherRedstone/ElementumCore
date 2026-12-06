@@ -5,9 +5,6 @@ import java.util.List;
 /** 辐射相关的本地化 */
 public final class ECRadiationLangEntries {
 
-    private ECRadiationLangEntries() {
-    }
-
     public static List<ECLangEntries.Entry> effects() {
         return List.of(
                 new ECLangEntries.Entry("effect.elementum_core.radiation", "Radiation", "辐射"),

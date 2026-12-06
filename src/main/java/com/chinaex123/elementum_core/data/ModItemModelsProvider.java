@@ -424,6 +424,8 @@ public class ModItemModelsProvider extends ItemModelProvider {
         basicCompoundItem(ECCompoundItems.DISODIUM_HYDROGEN_PHOSPHATE);
         basicCompoundItem(ECCompoundItems.TRISODIUM_PHOSPHATE);
         basicCompoundItem(ECCompoundItems.SODIUM_PEROXIDE);
+        basicCompoundItem(ECCompoundItems.POTASSIUM_CYANIDE);
+        basicCompoundItem(ECCompoundItems.SODIUM_CYANIDE);
         basicCompoundItem(ECCompoundItems.MAGNESIUM_CARBONATE);
         basicCompoundItem(ECCompoundItems.MAGNESIUM_FLUORIDE);
         basicCompoundItem(ECCompoundItems.MAGNESIUM_OXIDE);
@@ -818,6 +820,7 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ModelProviderUtil.bucketFluids(ECCompoundItems.DILUTE_HYDROCHLORIC_ACID_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.CONCENTRATED_HYDROCHLORIC_ACID_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.HYDROGEN_PEROXIDE_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECCompoundItems.HYDROGEN_CYANIDE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.LITHIUM_SULFATE_SOLUTION_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.LITHIUM_CARBONATE_SOLUTION_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECCompoundItems.LITHIUM_CHLORIDE_SOLUTION_BUCKET, this);

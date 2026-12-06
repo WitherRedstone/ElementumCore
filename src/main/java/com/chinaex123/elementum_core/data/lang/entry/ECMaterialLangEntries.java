@@ -401,7 +401,6 @@ public final class ECMaterialLangEntries {
         );
     }
 
-
     /** 材料 - 物品 */
     private static List<ECLangEntries.Entry> materials() {
         return List.of(                new ECLangEntries.Entry("item.elementum_core.rubber", "Rubber", "橡胶"),
@@ -540,7 +539,9 @@ public final class ECMaterialLangEntries {
         return List.of(
                 new ECLangEntries.Entry("entity.elementum_core.ice_statue", "Ice Statue", "冰雕"),
                 new ECLangEntries.Entry("item.elementum_core.frozen_tooltip", "Frozen", "已冻结"),
-                new ECLangEntries.Entry("tooltip.elementum_core.frozen_injured", "Freezing cold, handle with care", "低温冻伤，小心接触")
+                new ECLangEntries.Entry("tooltip.elementum_core.frozen_injured", "Freezing cold, handle with care", "低温冻伤，小心接触"),
+                new ECLangEntries.Entry("tooltip.elementum_core.water_dissolves", "Dissolves in water", "遇水溶解"),
+                new ECLangEntries.Entry("tooltip.elementum_core.water_explodes", "Reacts violently with water", "遇水剧烈反应")
         );
     }
 

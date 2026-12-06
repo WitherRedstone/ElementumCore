@@ -1,5 +1,6 @@
 package com.chinaex123.elementum_core.event.freezing;
 
+import com.chinaex123.elementum_core.config.ECServerConfig;
 import com.chinaex123.elementum_core.entity.IceStatueEntity;
 import com.chinaex123.elementum_core.init.ECDataComponents;
 import com.chinaex123.elementum_core.init.ECEntities;
@@ -95,6 +96,9 @@ public final class FreezingLogic {
 
     public static boolean freezeIntoStatue(LivingEntity target) {
         if (!(target.level() instanceof ServerLevel level)) {
+            return false;
+        }
+        if (!ECServerConfig.canFreeze(target.getType())) {
             return false;
         }
         IceStatueEntity statue = ECEntities.ICE_STATUE.get().create(level);

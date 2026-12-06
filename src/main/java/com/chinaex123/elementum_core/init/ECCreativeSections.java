@@ -730,6 +730,8 @@ public final class ECCreativeSections {
                 output.accept(ECCompoundItems.DISODIUM_HYDROGEN_PHOSPHATE.get());
                 output.accept(ECCompoundItems.TRISODIUM_PHOSPHATE.get());
                 output.accept(ECCompoundItems.SODIUM_PEROXIDE.get());
+            output.accept(ECCompoundItems.POTASSIUM_CYANIDE.get());
+            output.accept(ECCompoundItems.SODIUM_CYANIDE.get());
                 output.accept(ECCompoundItems.MAGNESIUM_CARBONATE.get());
                 output.accept(ECCompoundItems.MAGNESIUM_FLUORIDE.get());
                 output.accept(ECCompoundItems.MAGNESIUM_OXIDE.get());
@@ -975,6 +977,7 @@ public final class ECCreativeSections {
                 output.accept(ECCompoundItems.DILUTE_HYDROCHLORIC_ACID_BUCKET.get());
                 output.accept(ECCompoundItems.CONCENTRATED_HYDROCHLORIC_ACID_BUCKET.get());
                 output.accept(ECCompoundItems.HYDROGEN_PEROXIDE_BUCKET.get());
+            output.accept(ECCompoundItems.HYDROGEN_CYANIDE_BUCKET.get());
                 output.accept(ECCompoundItems.LITHIUM_SULFATE_SOLUTION_BUCKET.get());
                 output.accept(ECCompoundItems.LITHIUM_CARBONATE_SOLUTION_BUCKET.get());
                 output.accept(ECCompoundItems.LITHIUM_CHLORIDE_SOLUTION_BUCKET.get());

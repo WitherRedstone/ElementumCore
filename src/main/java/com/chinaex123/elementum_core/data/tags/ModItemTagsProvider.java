@@ -234,5 +234,37 @@ public class ModItemTagsProvider extends ItemTagsProvider {
             }
         });
 
+        this.tag(ECItemTags.WATER_DISSOLVES)
+                .add(ECCompoundItems.CALCIUM_OXIDE_LIME.get())
+                .add(ECCompoundItems.MAGNESIUM_OXIDE.get())
+                .add(ECCompoundItems.BARIUM_OXIDE.get())
+                .add(ECCompoundItems.STRONTIUM_OXIDE.get())
+                .add(ECCompoundItems.SODIUM_PEROXIDE.get())
+                .add(ECCompoundItems.ALUMINUM_CHLORIDE.get())
+                .add(ECCompoundItems.HAFNIUM_OXYCHLORIDE.get())
+                .add(ECCompoundItems.ZIRCONYL_CHLORIDE.get())
+                .add(ECCompoundItems.PHOSPHORUS_PENTOXIDE.get())
+                .add(ECCompoundItems.SODIUM_SILICATE.get())
+                .add(ECCompoundItems.CALCIUM_SILICATE.get())
+                .add(ECCompoundItems.TRISODIUM_PHOSPHATE.get())
+                .add(ECCompoundItems.AMMONIUM_HYDRIDE.get())
+                .add(ECCompoundItems.LITHIUM_CHLORIDE.get())
+                .add(ECCompoundItems.CALCIUM_CHLORIDE.get())
+                .add(ECCompoundItems.MAGNESIUM_CHLORIDE.get())
+                .add(ECCompoundItems.POTASSIUM_HYDROXIDE.get())
+                .add(ECCompoundItems.SODIUM_HYDROXIDE.get())
+                .add(ECCompoundItems.POTASSIUM_CYANIDE.get())
+                .add(ECCompoundItems.SODIUM_CYANIDE.get());
+
+        for (ECElementItems.OreItems ore : ECElementItems.OreItems.ALL_ORE_ITEMS) {
+            String path = ore.INGOT.getId().getPath();
+            if (path.startsWith("lithium_") || path.startsWith("sodium_")
+                    || path.startsWith("potassium_") || path.startsWith("rubidium_")
+                    || path.startsWith("cesium_")) {
+                this.tag(ECItemTags.WATER_EXPLODES)
+                        .add(ore.INGOT.get(), ore.NUGGET.get(), ore.DUST.get(), ore.CRUSHED_RAW.get());
+            }
+        }
+
     }
 }

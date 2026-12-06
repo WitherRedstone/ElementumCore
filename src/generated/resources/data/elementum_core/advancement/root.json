@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "joined": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "background": "minecraft:textures/block/deepslate.png",
+    "description": {
+      "translate": "advancement.elementum_core.root.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "elementum_core:hydrogen_ingot"
+    },
+    "title": {
+      "translate": "advancement.elementum_core.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "joined"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

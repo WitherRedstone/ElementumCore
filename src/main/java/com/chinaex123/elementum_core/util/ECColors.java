@@ -355,6 +355,8 @@ public interface ECColors {
     Fog CONCENTRATED_HYDROCHLORIC_ACID_FOG = new Fog(0xE2EAE4, 2.0f, false);
     /** 过氧化氢 */
     Fog HYDROGEN_PEROXIDE_FOG = new Fog(0xE8F0F2, 2.0f, false);
+    /** 氰化氢 */
+    Fog HYDROGEN_CYANIDE_FOG = new Fog(0xE8F0F2, 2.0f, false);
     /** 硫酸锂溶液 */
     Fog LITHIUM_SULFATE_SOLUTION_FOG = new Fog(0xE4E8EC, 2.0f, false);
     /** 碳酸锂溶液 */
@@ -820,6 +822,7 @@ public interface ECColors {
         map.put("dilute_hydrochloric_acid", DILUTE_HYDROCHLORIC_ACID_FOG.asTranslucent());
         map.put("concentrated_hydrochloric_acid", CONCENTRATED_HYDROCHLORIC_ACID_FOG.asTranslucent());
         map.put("hydrogen_peroxide", HYDROGEN_PEROXIDE_FOG.asTranslucent());
+        map.put("hydrogen_cyanide", HYDROGEN_CYANIDE_FOG.asTranslucent());
         map.put("lithium_sulfate_solution", LITHIUM_SULFATE_SOLUTION_FOG);
         map.put("lithium_carbonate_solution", LITHIUM_CARBONATE_SOLUTION_FOG);
         map.put("lithium_chloride_solution", LITHIUM_CHLORIDE_SOLUTION_FOG);

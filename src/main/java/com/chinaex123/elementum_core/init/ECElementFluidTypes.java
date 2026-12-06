@@ -321,6 +321,8 @@ public interface ECElementFluidTypes {
     DeferredHolder<FluidType, FluidType> CONCENTRATED_HYDROCHLORIC_ACID_TYPE = registerFluid("concentrated_hydrochloric_acid", 0, 0, 1190, 293, 2300, 0.014, false, false, false, false, true, false, false);
     /** 过氧化氢 */
     DeferredHolder<FluidType, FluidType> HYDROGEN_PEROXIDE_TYPE = registerFluid("hydrogen_peroxide", 0, 0, 1110, 293, 1200, 0.014, false, false, false, false, true, false, false);
+    /** 氰化氢 */
+    DeferredHolder<FluidType, FluidType> HYDROGEN_CYANIDE_TYPE = registerFluid("hydrogen_cyanide", 0, 0, 688, 293, 350, 0.014, false, false, false, false, true, false, false);
     /** 硫酸锂溶液 */
     DeferredHolder<FluidType, FluidType> LITHIUM_SULFATE_SOLUTION_TYPE = registerFluid("lithium_sulfate_solution", 0, 0, 1100, 293, 1500, 0.014, false, false, false, false, true, false, false);
     /** 碳酸锂溶液 */

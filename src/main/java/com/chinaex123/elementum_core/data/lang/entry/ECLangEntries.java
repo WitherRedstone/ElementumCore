@@ -54,6 +54,7 @@ public final class ECLangEntries {
             ECIsotopeLangEntries.ALL,
             ECCompoundLangEntries.ALL,
             ECMaterialLangEntries.ALL,
-            ECRadiationLangEntries.effects()
+            ECRadiationLangEntries.effects(),
+            ECAdvancementLangEntries.advancements()
     ).flatMap(List::stream).toList();
 }
