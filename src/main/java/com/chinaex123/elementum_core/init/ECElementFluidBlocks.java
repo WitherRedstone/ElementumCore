@@ -489,6 +489,7 @@ public interface ECElementFluidBlocks {
     DeferredBlock<LiquidBlock> MYSTERIUM_NITRATE = register("mysterium_nitrate", ECCompoundFluids.MYSTERIUM_NITRATE.source, 100.0F, 0.71F, 0.49F, 0.19F, MapColor.COLOR_ORANGE);
     /** 液氨 */
     DeferredBlock<LiquidBlock> LIQUEFIED_AMMONIA = register("liquefied_ammonia", ECMaterialFluids.LIQUEFIED_AMMONIA.source, 100.0F, 0.78F, 0.88F, 0.91F, MapColor.SNOW);
+    DeferredBlock<LiquidBlock> AMMONIA_WATER = register("ammonia_water", ECMaterialFluids.AMMONIA_WATER.source, 100.0F, 0.86F, 0.89F, 0.91F, MapColor.SNOW);
     /** 硝酸 */
     DeferredBlock<LiquidBlock> NITRIC_ACID = register("nitric_acid", ECMaterialFluids.NITRIC_ACID.source, 100.0F, 0.91F, 0.92F, 0.72F, MapColor.SAND);
     /** 稀硝酸 */

@@ -1,6 +1,7 @@
 package com.chinaex123.elementum_core.event.radiation;
 
 import com.chinaex123.elementum_core.ElementumCore;
+import com.chinaex123.elementum_core.init.ECEffects;
 import com.chinaex123.elementum_core.init.tags.ECItemTags;
 import com.chinaex123.elementum_core.util.ECGradientText;
 import net.minecraft.network.chat.Component;
@@ -48,6 +49,12 @@ public final class RadiationHandler {
     public static void onPlayerTick(PlayerTickEvent.Post event) {
         Player player = event.getEntity();
         if (player.level().isClientSide || !player.isAlive() || player.isSpectator()) {
+            return;
+        }
+        if (player.isCreative()) {
+            if (player.hasEffect(ECEffects.RADIATION)) {
+                player.removeEffect(ECEffects.RADIATION);
+            }
             return;
         }
         RadiationLogic.tickExposure(player);

@@ -230,11 +230,19 @@ public interface ECMaterialItems {
     DeferredItem<BucketItem> LIQUID_ETHYLENE_BUCKET = ITEMS.register("liquid_ethylene_bucket", () -> new BucketItem(ECMaterialFluids.LIQUID_ETHYLENE.source.get(), BUCKET));
     /** 二氯乙烷桶 */
     DeferredItem<BucketItem> DICHLOROETHANE_BUCKET = ITEMS.register("dichloroethane_bucket", () -> new BucketItem(ECMaterialFluids.DICHLOROETHANE.source.get(), BUCKET));
+    /** 液氨桶 */
     DeferredItem<BucketItem> LIQUEFIED_AMMONIA_BUCKET = ITEMS.register("liquefied_ammonia_bucket", () -> new BucketItem(ECMaterialFluids.LIQUEFIED_AMMONIA.source.get(), BUCKET));
+    /** 氨水桶 */
+    DeferredItem<BucketItem> AMMONIA_WATER_BUCKET = ITEMS.register("ammonia_water_bucket", () -> new BucketItem(ECMaterialFluids.AMMONIA_WATER.source.get(), BUCKET));
+    /** 硝酸桶 */
     DeferredItem<BucketItem> NITRIC_ACID_BUCKET = ITEMS.register("nitric_acid_bucket", () -> new BucketItem(ECMaterialFluids.NITRIC_ACID.source.get(), BUCKET));
+    /** 稀硝酸桶 */
     DeferredItem<BucketItem> DILUTE_NITRIC_ACID_BUCKET = ITEMS.register("dilute_nitric_acid_bucket", () -> new BucketItem(ECMaterialFluids.DILUTE_NITRIC_ACID.source.get(), BUCKET));
+    /** 浓硝酸桶 */
     DeferredItem<BucketItem> CONCENTRATED_NITRIC_ACID_BUCKET = ITEMS.register("concentrated_nitric_acid_bucket", () -> new BucketItem(ECMaterialFluids.CONCENTRATED_NITRIC_ACID.source.get(), BUCKET));
+    /** 王水桶 */
     DeferredItem<BucketItem> AQUA_REGIA_BUCKET = ITEMS.register("aqua_regia_bucket", () -> new BucketItem(ECMaterialFluids.AQUA_REGIA.source.get(), BUCKET));
+    /** 钨酸铵溶液桶 */
     DeferredItem<BucketItem> AMMONIUM_TUNGSTATE_SOLUTION_BUCKET = ITEMS.register("ammonium_tungstate_solution_bucket", () -> new BucketItem(ECMaterialFluids.AMMONIUM_TUNGSTATE_SOLUTION.source.get(), BUCKET));
 
     // ==================== 材料气体桶 ====================
@@ -242,6 +250,7 @@ public interface ECMaterialItems {
     DeferredItem<GasBucketItem> STEAM_GAS_BUCKET = ITEMS.register("steam_gas_bucket", () -> new GasBucketItem(ECMaterialGases.STEAM_GAS.get(), BUCKET));
     /** 乙醇桶 */
     DeferredItem<GasBucketItem> ETHANOL_GAS_BUCKET = ITEMS.register("ethanol_gas_bucket", () -> new GasBucketItem(ECMaterialGases.ETHANOL_GAS.get(), BUCKET));
+    /** 氨气桶 */
     DeferredItem<GasBucketItem> AMMONIA_GAS_BUCKET = ITEMS.register("ammonia_gas_bucket", () -> new GasBucketItem(ECMaterialGases.AMMONIA_GAS.get(), BUCKET));
 
     // ==================== 化工材料 ====================

@@ -1406,6 +1406,7 @@ public final class ECCreativeSections {
                 output.accept(ECMaterialItems.LIQUID_ETHYLENE_BUCKET.get());
                 output.accept(ECMaterialItems.DICHLOROETHANE_BUCKET.get());
                 output.accept(ECMaterialItems.LIQUEFIED_AMMONIA_BUCKET.get());
+                output.accept(ECMaterialItems.AMMONIA_WATER_BUCKET.get());
                 output.accept(ECMaterialItems.NITRIC_ACID_BUCKET.get());
                 output.accept(ECMaterialItems.DILUTE_NITRIC_ACID_BUCKET.get());
                 output.accept(ECMaterialItems.CONCENTRATED_NITRIC_ACID_BUCKET.get());

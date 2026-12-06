@@ -939,6 +939,7 @@ public class ModItemModelsProvider extends ItemModelProvider {
         ModelProviderUtil.bucketFluids(ECMaterialItems.LIQUID_ETHYLENE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECMaterialItems.DICHLOROETHANE_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECMaterialItems.LIQUEFIED_AMMONIA_BUCKET, this);
+        ModelProviderUtil.bucketFluids(ECMaterialItems.AMMONIA_WATER_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECMaterialItems.NITRIC_ACID_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECMaterialItems.DILUTE_NITRIC_ACID_BUCKET, this);
         ModelProviderUtil.bucketFluids(ECMaterialItems.CONCENTRATED_NITRIC_ACID_BUCKET, this);

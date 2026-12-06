@@ -41,9 +41,12 @@ public interface ECMaterialFluids {
     /** 二氯乙烷 */
     ECElementFluids.FluidHolder DICHLOROETHANE = registerFluid("dichloroethane", () -> ECMaterialItems.DICHLOROETHANE_BUCKET, () -> ECElementFluidBlocks.DICHLOROETHANE,
             ECElementFluidTypes.DICHLOROETHANE_TYPE, 100.0F, 4, 1, 10);
-    /** 氨水 */
+    /** 液氨 */
     ECElementFluids.FluidHolder LIQUEFIED_AMMONIA = registerFluid("liquefied_ammonia", () -> ECMaterialItems.LIQUEFIED_AMMONIA_BUCKET, () -> ECElementFluidBlocks.LIQUEFIED_AMMONIA,
             ECElementFluidTypes.LIQUEFIED_AMMONIA_TYPE, 100.0F, 4, 1, 10);
+    /** 氨水 */
+    ECElementFluids.FluidHolder AMMONIA_WATER = registerFluid("ammonia_water", () -> ECMaterialItems.AMMONIA_WATER_BUCKET, () -> ECElementFluidBlocks.AMMONIA_WATER,
+            ECElementFluidTypes.AMMONIA_WATER_TYPE, 100.0F, 4, 1, 10);
     /** 硝酸 */
     ECElementFluids.FluidHolder NITRIC_ACID = registerFluid("nitric_acid", () -> ECMaterialItems.NITRIC_ACID_BUCKET, () -> ECElementFluidBlocks.NITRIC_ACID,
             ECElementFluidTypes.NITRIC_ACID_TYPE, 100.0F, 4, 1, 10);

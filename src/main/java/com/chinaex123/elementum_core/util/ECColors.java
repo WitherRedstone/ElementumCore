@@ -521,6 +521,8 @@ public interface ECColors {
     Fog MYSTERIUM_NITRATE_FOG = new Fog(0xB67C30, 2.0f, false);
     /** 液氨 */
     Fog LIQUEFIED_AMMONIA_FOG = new Fog(0xC8E0E8, 2.0f, false);
+    /** 氨水 */
+    Fog AMMONIA_WATER_FOG = new Fog(0xD8E8EC, 2.0f, false);
     /** 硝酸 */
     Fog NITRIC_ACID_FOG = new Fog(0xE8EAB8, 2.0f, false);
     /** 稀硝酸 */
@@ -901,6 +903,7 @@ public interface ECColors {
         map.put("longium_nitrate", LONGIUM_NITRATE_FOG);
         map.put("mysterium_nitrate", MYSTERIUM_NITRATE_FOG);
         map.put("liquefied_ammonia", LIQUEFIED_AMMONIA_FOG.asTranslucent());
+        map.put("ammonia_water", AMMONIA_WATER_FOG.asTranslucent());
         map.put("nitric_acid", NITRIC_ACID_FOG.asTranslucent());
         map.put("dilute_nitric_acid", DILUTE_NITRIC_ACID_FOG.asTranslucent());
         map.put("concentrated_nitric_acid", CONCENTRATED_NITRIC_ACID_FOG.asTranslucent());

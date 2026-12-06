@@ -1,6 +1,7 @@
 package com.chinaex123.elementum_core.event.freezing;
 
 import com.chinaex123.elementum_core.ElementumCore;
+import com.chinaex123.elementum_core.init.ECEffects;
 import com.chinaex123.elementum_core.init.tags.ECItemTags;
 import com.chinaex123.elementum_core.util.ECGradientText;
 import net.minecraft.ChatFormatting;
@@ -37,8 +38,8 @@ public final class FreezingHandler {
         if (!living.isAlive()) {
             return;
         }
-        if (living instanceof Player player && player.isSpectator()) {
-            return;
+        if (living instanceof Player player) {
+            player.isSpectator();
         }
 
         if (FreezingRules.hasFrozenEquipment(living) && FreezingRules.shouldThaw(living)) {
@@ -54,6 +55,15 @@ public final class FreezingHandler {
     public static void onPlayerTick(PlayerTickEvent.Post event) {
         Player player = event.getEntity();
         if (player.level().isClientSide() || !player.isAlive() || player.isSpectator()) {
+            return;
+        }
+        if (player.isCreative()) {
+            if (FreezingRules.hasFrozenEquipment(player)) {
+                FreezingRules.thawEquipment(player);
+            }
+            if (player.hasEffect(ECEffects.RADIATION)) {
+                player.removeEffect(ECEffects.RADIATION);
+            }
             return;
         }
         if (FreezingRules.hasFrozenEquipment(player) && FreezingRules.shouldThaw(player)) {

@@ -487,6 +487,8 @@ public interface ECElementFluidTypes {
     DeferredHolder<FluidType, FluidType> MYSTERIUM_NITRATE_TYPE = registerFluid("mysterium_nitrate", 0, 0, 1690, 293, 5900, 0.014, false, false, false, false, true, false, false);
     /** 液氨 */
     DeferredHolder<FluidType, FluidType> LIQUEFIED_AMMONIA_TYPE = registerFluid("liquefied_ammonia", 0, 0, 682, 240, 250, 0.014, false, false, false, false, true, false, false);
+    /** 氨水 */
+    DeferredHolder<FluidType, FluidType> AMMONIA_WATER_TYPE = registerFluid("ammonia_water", 0, 0, 910, 293, 1200, 0.014, false, false, false, false, false, false, false);
     /** 硝酸 */
     DeferredHolder<FluidType, FluidType> NITRIC_ACID_TYPE = registerFluid("nitric_acid", 0, 0, 1410, 293, 1600, 0.014, false, false, false, false, true, false, false);
     /** 稀硝酸 */
