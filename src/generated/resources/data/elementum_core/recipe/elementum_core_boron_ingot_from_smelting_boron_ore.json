@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "boron_ore",
+  "ingredient": "#c:ores/boron",
+  "result": {
+    "id": "elementum_core:boron_ingot"
+  }
+}

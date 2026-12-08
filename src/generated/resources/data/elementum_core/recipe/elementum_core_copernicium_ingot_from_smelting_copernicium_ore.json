@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "copernicium_ore",
+  "ingredient": "#c:ores/copernicium",
+  "result": {
+    "id": "elementum_core:copernicium_ingot"
+  }
+}

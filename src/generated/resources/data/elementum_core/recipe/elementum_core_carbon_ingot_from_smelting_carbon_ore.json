@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "carbon_ore",
+  "ingredient": "#c:ores/carbon",
+  "result": {
+    "id": "elementum_core:carbon_ingot"
+  }
+}

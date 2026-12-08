@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "nitrogen_ore",
+  "ingredient": "#c:ores/nitrogen",
+  "result": {
+    "id": "elementum_core:nitrogen_ingot"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "elementum_core:element_family",
+  "criteria": {
+    "collected": {
+      "conditions": {
+        "kind": "block",
+        "required": 120
+      },
+      "trigger": "elementum_core:element_collected"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.elementum_core.element_master.desc"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "id": "minecraft:nether_star"
+    },
+    "title": {
+      "translate": "advancement.elementum_core.element_master.title"
+    }
+  },
+  "requirements": [
+    [
+      "collected"
+    ]
+  ],
+  "rewards": {
+    "experience": 300
+  },
+  "sends_telemetry_event": true
+}

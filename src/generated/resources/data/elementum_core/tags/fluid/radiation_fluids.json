@@ -1,0 +1,12 @@
+{
+  "values": [
+    "elementum_core:liquid_uranium",
+    "elementum_core:flowing_liquid_uranium",
+    "elementum_core:liquid_plutonium",
+    "elementum_core:flowing_liquid_plutonium",
+    "elementum_core:liquid_radium",
+    "elementum_core:flowing_liquid_radium",
+    "elementum_core:liquid_thorium",
+    "elementum_core:flowing_liquid_thorium"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "oxygen_raw_block",
+  "ingredient": "#c:storage_blocks/raw_oxygen",
+  "result": {
+    "id": "elementum_core:oxygen_block"
+  }
+}

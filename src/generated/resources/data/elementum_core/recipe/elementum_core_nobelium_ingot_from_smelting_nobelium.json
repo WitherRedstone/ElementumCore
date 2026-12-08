@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "nobelium",
+  "ingredient": "#c:raw_materials/nobelium",
+  "result": {
+    "id": "elementum_core:nobelium_ingot"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "livermorium_ore",
+  "ingredient": "#c:ores/livermorium",
+  "result": {
+    "id": "elementum_core:livermorium_ingot"
+  }
+}

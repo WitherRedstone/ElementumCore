@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "helium_ore",
+  "ingredient": "#c:ores/helium",
+  "result": {
+    "id": "elementum_core:helium_ingot"
+  }
+}

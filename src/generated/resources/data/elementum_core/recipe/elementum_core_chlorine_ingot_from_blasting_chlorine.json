@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "chlorine",
+  "ingredient": "#c:raw_materials/chlorine",
+  "result": {
+    "id": "elementum_core:chlorine_ingot"
+  }
+}

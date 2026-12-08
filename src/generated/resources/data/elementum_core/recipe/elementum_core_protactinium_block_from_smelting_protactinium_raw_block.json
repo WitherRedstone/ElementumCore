@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "protactinium_raw_block",
+  "ingredient": "#c:storage_blocks/raw_protactinium",
+  "result": {
+    "id": "elementum_core:protactinium_block"
+  }
+}

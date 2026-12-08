@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "cadmium_ore",
+  "ingredient": "#c:ores/cadmium",
+  "result": {
+    "id": "elementum_core:cadmium_ingot"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "com.chinaex123.elementum_core.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AbstractContainerMenuMixin"
+  ],
+  "client": [
+    "client.CreativeModeInventoryScreenInvoker",
+    "client.CreativeSectionButtonsMixin",
+    "client.HudRadiationHealthMixin",
+    "client.ItemStackRenderStateInvoker",
+    "client.LayerRenderStateAccessor",
+        "client.LivingEntityRendererGlowMixin",
+        "client.EntityRendererRadiationMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

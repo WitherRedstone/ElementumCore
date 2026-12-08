@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "hassium",
+  "ingredient": "#c:raw_materials/hassium",
+  "result": {
+    "id": "elementum_core:hassium_ingot"
+  }
+}

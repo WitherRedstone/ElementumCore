@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "mysterium",
+  "ingredient": "#c:raw_materials/mysterium",
+  "result": {
+    "id": "elementum_core:mysterium_ingot"
+  }
+}

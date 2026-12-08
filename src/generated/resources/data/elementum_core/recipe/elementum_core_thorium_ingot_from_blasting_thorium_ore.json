@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "thorium_ore",
+  "ingredient": "#c:ores/thorium",
+  "result": {
+    "id": "elementum_core:thorium_ingot"
+  }
+}

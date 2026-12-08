@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:ingots/aluminum_7075"
+  ],
+  "result": {
+    "count": 9,
+    "id": "elementum_core:aluminum_7075_nugget"
+  }
+}

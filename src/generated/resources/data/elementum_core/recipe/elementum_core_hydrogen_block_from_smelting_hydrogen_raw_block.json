@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "hydrogen_raw_block",
+  "ingredient": "#c:storage_blocks/raw_hydrogen",
+  "result": {
+    "id": "elementum_core:hydrogen_block"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "fluorine",
+  "ingredient": "#c:raw_materials/fluorine",
+  "result": {
+    "id": "elementum_core:fluorine_ingot"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:ingots/rutherfordium"
+  ],
+  "result": {
+    "count": 9,
+    "id": "elementum_core:rutherfordium_nugget"
+  }
+}

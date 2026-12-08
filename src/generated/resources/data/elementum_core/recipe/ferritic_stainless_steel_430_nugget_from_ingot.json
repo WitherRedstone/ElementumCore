@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:ingots/ferritic_stainless_steel_430"
+  ],
+  "result": {
+    "count": 9,
+    "id": "elementum_core:ferritic_stainless_steel_430_nugget"
+  }
+}

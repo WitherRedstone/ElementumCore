@@ -1,0 +1,33 @@
+{
+  "parent": "elementum_core:root",
+  "criteria": {
+    "collected": {
+      "conditions": {
+        "kind": "ingot",
+        "required": 120
+      },
+      "trigger": "elementum_core:element_collected"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.elementum_core.element_family.desc"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "minecraft:iron_ingot"
+    },
+    "title": {
+      "translate": "advancement.elementum_core.element_family.title"
+    }
+  },
+  "requirements": [
+    [
+      "collected"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

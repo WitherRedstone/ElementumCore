@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "roentgenium",
+  "ingredient": "#c:raw_materials/roentgenium",
+  "result": {
+    "id": "elementum_core:roentgenium_ingot"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "mercury_ore",
+  "ingredient": "#c:ores/mercury",
+  "result": {
+    "id": "elementum_core:mercury_ingot"
+  }
+}

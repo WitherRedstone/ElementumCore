@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "zirconium_raw_block",
+  "ingredient": "#c:storage_blocks/raw_zirconium",
+  "result": {
+    "id": "elementum_core:zirconium_block"
+  }
+}

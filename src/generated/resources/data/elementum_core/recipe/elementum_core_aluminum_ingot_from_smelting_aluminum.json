@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "aluminum",
+  "ingredient": "#c:raw_materials/aluminum",
+  "result": {
+    "id": "elementum_core:aluminum_ingot"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "hafnium",
+  "ingredient": "#c:raw_materials/hafnium",
+  "result": {
+    "id": "elementum_core:hafnium_ingot"
+  }
+}

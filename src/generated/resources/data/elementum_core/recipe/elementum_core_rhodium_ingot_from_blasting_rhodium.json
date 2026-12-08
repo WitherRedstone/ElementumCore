@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "rhodium",
+  "ingredient": "#c:raw_materials/rhodium",
+  "result": {
+    "id": "elementum_core:rhodium_ingot"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "technetium_raw_block",
+  "ingredient": "#c:storage_blocks/raw_technetium",
+  "result": {
+    "id": "elementum_core:technetium_block"
+  }
+}

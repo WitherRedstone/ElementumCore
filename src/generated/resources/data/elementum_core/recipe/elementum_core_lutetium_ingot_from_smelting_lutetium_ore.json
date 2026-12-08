@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "lutetium_ore",
+  "ingredient": "#c:ores/lutetium",
+  "result": {
+    "id": "elementum_core:lutetium_ingot"
+  }
+}

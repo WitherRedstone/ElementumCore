@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "strontium",
+  "ingredient": "#c:raw_materials/strontium",
+  "result": {
+    "id": "elementum_core:strontium_ingot"
+  }
+}

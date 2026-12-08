@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "thorium",
+  "ingredient": "#c:raw_materials/thorium",
+  "result": {
+    "id": "elementum_core:thorium_ingot"
+  }
+}

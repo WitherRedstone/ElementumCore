@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "phosphorus",
+  "ingredient": "#c:raw_materials/phosphorus",
+  "result": {
+    "id": "elementum_core:phosphorus_ingot"
+  }
+}

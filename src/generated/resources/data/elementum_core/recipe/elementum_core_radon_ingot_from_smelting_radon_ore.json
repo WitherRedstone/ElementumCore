@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "radon_ore",
+  "ingredient": "#c:ores/radon",
+  "result": {
+    "id": "elementum_core:radon_ingot"
+  }
+}

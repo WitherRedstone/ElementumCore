@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "magnesium",
+  "ingredient": "#c:raw_materials/magnesium",
+  "result": {
+    "id": "elementum_core:magnesium_ingot"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "fluorine_ore",
+  "ingredient": "#c:ores/fluorine",
+  "result": {
+    "id": "elementum_core:fluorine_ingot"
+  }
+}

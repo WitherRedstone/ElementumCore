@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "chromium",
+  "ingredient": "#c:raw_materials/chromium",
+  "result": {
+    "id": "elementum_core:chromium_ingot"
+  }
+}

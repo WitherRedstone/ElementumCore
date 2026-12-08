@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "potassium",
+  "ingredient": "#c:raw_materials/potassium",
+  "result": {
+    "id": "elementum_core:potassium_ingot"
+  }
+}

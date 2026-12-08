@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/alloy/hadfield_manganese_steel/hadfield_manganese_steel_dust"
+  }
+}

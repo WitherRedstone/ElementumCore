@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "livermorium_ore",
+  "ingredient": "#c:ores/livermorium",
+  "result": {
+    "id": "elementum_core:livermorium_ingot"
+  }
+}

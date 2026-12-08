@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "hassium",
+  "ingredient": "#c:raw_materials/hassium",
+  "result": {
+    "id": "elementum_core:hassium_ingot"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "tungsten_raw_block",
+  "ingredient": "#c:storage_blocks/raw_tungsten",
+  "result": {
+    "id": "elementum_core:tungsten_block"
+  }
+}

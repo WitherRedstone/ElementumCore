@@ -1,0 +1,15 @@
+{
+  "values": [
+    "elementum_core:nuclear_fuel_rod",
+    "elementum_core:nuclear_fuel_rod-u_pu_np",
+    "elementum_core:deuteron",
+    "elementum_core:tritium_nucleus",
+    "elementum_core:uranium_hexafluoride",
+    "elementum_core:uranium_dust",
+    "elementum_core:uranium_ingot",
+    "elementum_core:plutonium_dust",
+    "elementum_core:plutonium_ingot",
+    "elementum_core:thorium_dust",
+    "elementum_core:thorium_ingot"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "germanium",
+  "ingredient": "#c:raw_materials/germanium",
+  "result": {
+    "id": "elementum_core:germanium_ingot"
+  }
+}

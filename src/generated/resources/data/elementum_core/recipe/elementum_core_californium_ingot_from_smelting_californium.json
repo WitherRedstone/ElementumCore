@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "californium",
+  "ingredient": "#c:raw_materials/californium",
+  "result": {
+    "id": "elementum_core:californium_ingot"
+  }
+}

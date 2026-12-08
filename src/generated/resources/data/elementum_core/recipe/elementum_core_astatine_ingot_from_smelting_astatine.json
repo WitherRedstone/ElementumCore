@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "astatine",
+  "ingredient": "#c:raw_materials/astatine",
+  "result": {
+    "id": "elementum_core:astatine_ingot"
+  }
+}

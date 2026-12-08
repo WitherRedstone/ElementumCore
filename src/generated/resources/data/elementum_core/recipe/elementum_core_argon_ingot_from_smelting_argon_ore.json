@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "argon_ore",
+  "ingredient": "#c:ores/argon",
+  "result": {
+    "id": "elementum_core:argon_ingot"
+  }
+}

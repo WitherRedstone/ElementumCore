@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "yttrium_raw_block",
+  "ingredient": "#c:storage_blocks/raw_yttrium",
+  "result": {
+    "id": "elementum_core:yttrium_block"
+  }
+}

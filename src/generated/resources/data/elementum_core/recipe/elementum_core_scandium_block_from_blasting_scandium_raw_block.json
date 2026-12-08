@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "scandium_raw_block",
+  "ingredient": "#c:storage_blocks/raw_scandium",
+  "result": {
+    "id": "elementum_core:scandium_block"
+  }
+}

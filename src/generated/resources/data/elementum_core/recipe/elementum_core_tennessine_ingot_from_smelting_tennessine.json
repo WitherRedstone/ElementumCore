@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "tennessine",
+  "ingredient": "#c:raw_materials/tennessine",
+  "result": {
+    "id": "elementum_core:tennessine_ingot"
+  }
+}

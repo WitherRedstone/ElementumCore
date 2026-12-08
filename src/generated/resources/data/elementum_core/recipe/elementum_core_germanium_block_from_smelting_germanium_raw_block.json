@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "germanium_raw_block",
+  "ingredient": "#c:storage_blocks/raw_germanium",
+  "result": {
+    "id": "elementum_core:germanium_block"
+  }
+}

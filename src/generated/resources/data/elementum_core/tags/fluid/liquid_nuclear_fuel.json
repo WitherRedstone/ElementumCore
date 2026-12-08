@@ -1,0 +1,20 @@
+{
+  "values": [
+    "elementum_core:liquid_uranium",
+    "elementum_core:flowing_liquid_uranium",
+    "elementum_core:liquid_plutonium",
+    "elementum_core:flowing_liquid_plutonium",
+    "elementum_core:liquid_thorium",
+    "elementum_core:flowing_liquid_thorium",
+    "elementum_core:liquid_neptunium",
+    "elementum_core:flowing_liquid_neptunium",
+    "elementum_core:liquid_americium",
+    "elementum_core:flowing_liquid_americium",
+    "elementum_core:liquid_curium",
+    "elementum_core:flowing_liquid_curium",
+    "elementum_core:uranium_filtrate",
+    "elementum_core:flowing_uranium_filtrate",
+    "elementum_core:uranium-238_solution",
+    "elementum_core:flowing_uranium-238_solution"
+  ]
+}

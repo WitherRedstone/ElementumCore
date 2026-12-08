@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "iodine_raw_block",
+  "ingredient": "#c:storage_blocks/raw_iodine",
+  "result": {
+    "id": "elementum_core:iodine_block"
+  }
+}

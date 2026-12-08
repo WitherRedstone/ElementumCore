@@ -1,0 +1,24 @@
+{
+  "values": [
+    "elementum_core:lithium_ingot",
+    "elementum_core:lithium_nugget",
+    "elementum_core:lithium_dust",
+    "elementum_core:crushed_raw_lithium",
+    "elementum_core:sodium_ingot",
+    "elementum_core:sodium_nugget",
+    "elementum_core:sodium_dust",
+    "elementum_core:crushed_raw_sodium",
+    "elementum_core:potassium_ingot",
+    "elementum_core:potassium_nugget",
+    "elementum_core:potassium_dust",
+    "elementum_core:crushed_raw_potassium",
+    "elementum_core:rubidium_ingot",
+    "elementum_core:rubidium_nugget",
+    "elementum_core:rubidium_dust",
+    "elementum_core:crushed_raw_rubidium",
+    "elementum_core:cesium_ingot",
+    "elementum_core:cesium_nugget",
+    "elementum_core:cesium_dust",
+    "elementum_core:crushed_raw_cesium"
+  ]
+}

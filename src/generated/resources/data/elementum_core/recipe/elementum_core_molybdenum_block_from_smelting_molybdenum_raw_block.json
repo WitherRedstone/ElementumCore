@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "molybdenum_raw_block",
+  "ingredient": "#c:storage_blocks/raw_molybdenum",
+  "result": {
+    "id": "elementum_core:molybdenum_block"
+  }
+}

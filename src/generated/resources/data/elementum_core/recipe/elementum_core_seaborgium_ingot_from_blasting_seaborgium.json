@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "seaborgium",
+  "ingredient": "#c:raw_materials/seaborgium",
+  "result": {
+    "id": "elementum_core:seaborgium_ingot"
+  }
+}

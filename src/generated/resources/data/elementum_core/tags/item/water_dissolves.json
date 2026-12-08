@@ -1,0 +1,24 @@
+{
+  "values": [
+    "elementum_core:calcium_oxide_lime",
+    "elementum_core:magnesium_oxide",
+    "elementum_core:barium_oxide",
+    "elementum_core:strontium_oxide",
+    "elementum_core:sodium_peroxide",
+    "elementum_core:aluminum_chloride",
+    "elementum_core:hafnium_oxychloride",
+    "elementum_core:zirconyl_chloride",
+    "elementum_core:phosphorus_pentoxide",
+    "elementum_core:sodium_silicate",
+    "elementum_core:calcium_silicate",
+    "elementum_core:trisodium_phosphate",
+    "elementum_core:ammonium_hydride",
+    "elementum_core:lithium_chloride",
+    "elementum_core:calcium_chloride",
+    "elementum_core:magnesium_chloride",
+    "elementum_core:potassium_hydroxide",
+    "elementum_core:sodium_hydroxide",
+    "elementum_core:potassium_cyanide",
+    "elementum_core:sodium_cyanide"
+  ]
+}

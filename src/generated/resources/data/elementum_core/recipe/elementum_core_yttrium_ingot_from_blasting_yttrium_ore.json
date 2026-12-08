@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "yttrium_ore",
+  "ingredient": "#c:ores/yttrium",
+  "result": {
+    "id": "elementum_core:yttrium_ingot"
+  }
+}

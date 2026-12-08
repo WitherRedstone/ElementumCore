@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "ytterbium",
+  "ingredient": "#c:raw_materials/ytterbium",
+  "result": {
+    "id": "elementum_core:ytterbium_ingot"
+  }
+}

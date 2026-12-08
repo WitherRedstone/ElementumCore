@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "praseodymium",
+  "ingredient": "#c:raw_materials/praseodymium",
+  "result": {
+    "id": "elementum_core:praseodymium_ingot"
+  }
+}

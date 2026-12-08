@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "manganese_ore",
+  "ingredient": "#c:ores/manganese",
+  "result": {
+    "id": "elementum_core:manganese_ingot"
+  }
+}

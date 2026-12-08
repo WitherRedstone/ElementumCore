@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:ingots/zircaloy"
+  ],
+  "result": {
+    "count": 9,
+    "id": "elementum_core:zircaloy_nugget"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "erbium",
+  "ingredient": "#c:raw_materials/erbium",
+  "result": {
+    "id": "elementum_core:erbium_ingot"
+  }
+}

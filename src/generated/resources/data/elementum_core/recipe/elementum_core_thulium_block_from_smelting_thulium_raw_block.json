@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "thulium_raw_block",
+  "ingredient": "#c:storage_blocks/raw_thulium",
+  "result": {
+    "id": "elementum_core:thulium_block"
+  }
+}

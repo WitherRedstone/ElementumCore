@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "rutherfordium_ore",
+  "ingredient": "#c:ores/rutherfordium",
+  "result": {
+    "id": "elementum_core:rutherfordium_ingot"
+  }
+}

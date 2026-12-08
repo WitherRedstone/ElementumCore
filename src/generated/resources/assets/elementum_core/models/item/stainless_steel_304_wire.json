@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "elementum_core:item/alloy/stainless_steel_304/stainless_steel_304_wire"
+  }
+}

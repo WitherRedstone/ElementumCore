@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "mendelevium",
+  "ingredient": "#c:raw_materials/mendelevium",
+  "result": {
+    "id": "elementum_core:mendelevium_ingot"
+  }
+}

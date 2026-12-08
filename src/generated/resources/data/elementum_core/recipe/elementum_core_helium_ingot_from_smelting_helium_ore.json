@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "helium_ore",
+  "ingredient": "#c:ores/helium",
+  "result": {
+    "id": "elementum_core:helium_ingot"
+  }
+}

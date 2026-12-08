@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "polonium_raw_block",
+  "ingredient": "#c:storage_blocks/raw_polonium",
+  "result": {
+    "id": "elementum_core:polonium_block"
+  }
+}

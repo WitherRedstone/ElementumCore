@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "rhodium_ore",
+  "ingredient": "#c:ores/rhodium",
+  "result": {
+    "id": "elementum_core:rhodium_ingot"
+  }
+}

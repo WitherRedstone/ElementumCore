@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "palladium_ore",
+  "ingredient": "#c:ores/palladium",
+  "result": {
+    "id": "elementum_core:palladium_ingot"
+  }
+}

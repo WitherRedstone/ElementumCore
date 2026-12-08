@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "moscovium",
+  "ingredient": "#c:raw_materials/moscovium",
+  "result": {
+    "id": "elementum_core:moscovium_ingot"
+  }
+}

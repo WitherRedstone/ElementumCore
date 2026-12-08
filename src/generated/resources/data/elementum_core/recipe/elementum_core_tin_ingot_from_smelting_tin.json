@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "tin",
+  "ingredient": "#c:raw_materials/tin",
+  "result": {
+    "id": "elementum_core:tin_ingot"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "group": "darmstadtium_ore",
+  "ingredient": "#c:ores/darmstadtium",
+  "result": {
+    "id": "elementum_core:darmstadtium_ingot"
+  }
+}

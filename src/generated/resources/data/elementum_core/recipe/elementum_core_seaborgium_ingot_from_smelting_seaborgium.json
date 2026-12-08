@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "seaborgium",
+  "ingredient": "#c:raw_materials/seaborgium",
+  "result": {
+    "id": "elementum_core:seaborgium_ingot"
+  }
+}

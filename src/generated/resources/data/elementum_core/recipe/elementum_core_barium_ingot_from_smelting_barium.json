@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "barium",
+  "ingredient": "#c:raw_materials/barium",
+  "result": {
+    "id": "elementum_core:barium_ingot"
+  }
+}

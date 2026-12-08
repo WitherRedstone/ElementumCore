@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_elementum_core_high_speed_steel_m2_nugget": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:nuggets/high_speed_steel_m2"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "elementum_core:high_speed_steel_m2_ingot_from_nugget"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_elementum_core_high_speed_steel_m2_nugget"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "elementum_core:high_speed_steel_m2_ingot_from_nugget"
+    ]
+  }
+}

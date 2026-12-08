@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "barium_raw_block",
+  "ingredient": "#c:storage_blocks/raw_barium",
+  "result": {
+    "id": "elementum_core:barium_block"
+  }
+}

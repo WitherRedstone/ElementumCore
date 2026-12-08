@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "selenium",
+  "ingredient": "#c:raw_materials/selenium",
+  "result": {
+    "id": "elementum_core:selenium_ingot"
+  }
+}

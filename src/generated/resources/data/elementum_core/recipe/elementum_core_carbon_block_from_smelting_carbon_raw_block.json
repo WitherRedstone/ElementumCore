@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "carbon_raw_block",
+  "ingredient": "#c:storage_blocks/raw_carbon",
+  "result": {
+    "id": "elementum_core:carbon_block"
+  }
+}
