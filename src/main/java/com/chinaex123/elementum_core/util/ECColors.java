@@ -1140,4 +1140,7 @@ public interface ECColors {
                 (color & 0xFFFFFF) | 0xFF000000);
     }
 
+    static void renderGasIcon(GuiGraphicsExtractor graphics, int x, int y, int width, int height, int color) {
+        renderGasTinted(graphics, x, y, width, height, color);
+    }
 }
