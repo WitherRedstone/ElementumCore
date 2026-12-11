@@ -5627,6 +5627,7 @@
   "itemGroup.elementum_core.isotopes": "Elementum Core: Isotopes",
   "itemGroup.elementum_core.materials": "Elementum Core: Materials",
   "jei.elementum_core.gas": "Gases",
+  "message.elementum_core.radiation": "You are being irradiated!",
   "rarity.ancient": "Ancient",
   "rarity.legendary": "Legendary",
   "rarity.mythic": "Mythic",
@@ -5634,7 +5635,10 @@
   "tooltip.elementum_core.container.content": "%s %s/%s ml",
   "tooltip.elementum_core.container.empty": "Empty (%s ml)",
   "tooltip.elementum_core.frozen_injured": "Freezing cold, handle with care",
+  "tooltip.elementum_core.gas.radioactivity": "Radioactivity: %s mSv/h",
   "tooltip.elementum_core.radioactive": "Contains radiation, handle with care",
   "tooltip.elementum_core.water_dissolves": "Dissolves in water",
-  "tooltip.elementum_core.water_explodes": "Reacts violently with water"
+  "tooltip.elementum_core.water_explodes": "Reacts violently with water",
+  "tooltip.elementum_core.gas.burn_time": "Burn time: %s t",
+  "tooltip.elementum_core.gas.energy": "Energy: %s FE/mB"
 }

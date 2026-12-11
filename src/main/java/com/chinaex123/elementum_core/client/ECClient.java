@@ -1,6 +1,8 @@
 package com.chinaex123.elementum_core.client;
 
 import com.chinaex123.elementum_core.ElementumCore;
+import com.chinaex123.elementum_core.client.particle.RadiationParticle;
+import com.chinaex123.elementum_core.client.particle.RadiationParticles;
 import com.chinaex123.elementum_core.init.*;
 import com.chinaex123.elementum_core.util.ECColors;
 import net.minecraft.client.Minecraft;
@@ -31,6 +33,11 @@ public class ECClient {
         modEventBus.addListener(RegisterFluidModelsEvent.class, ECClient::onRegisterFluidModels);
         modEventBus.addListener(RegisterItemDecorationsEvent.class, ECClient::onRegisterItemDecorations);
         modEventBus.addListener(EntityRenderersEvent.RegisterRenderers.class, ECClient::onRegisterRenderers);
+
+        modEventBus.addListener(RegisterParticleProvidersEvent.class,
+                event -> event.registerSpriteSet(ECParticles.RADIATION.get(), RadiationParticle.Provider::new));
+
+        NeoForge.EVENT_BUS.addListener(ClientTickEvent.Post.class, event -> RadiationParticles.tick());
 
         modEventBus.addListener(RegisterGuiLayersEvent.class,
                 event -> event.registerAbove(VanillaGuiLayers.CAMERA_OVERLAYS, ElementumCore.id("radiation_overlay"), RadiationOverlay.INSTANCE));

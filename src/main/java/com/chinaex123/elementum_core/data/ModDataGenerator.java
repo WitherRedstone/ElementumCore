@@ -45,6 +45,7 @@ public class ModDataGenerator {
         event.addProvider(new ModBlockTagsProvider(packOutput, lookupProvider, ElementumCore.MODID));
         event.addProvider(new ModFluidTagsProvider(packOutput, lookupProvider, ElementumCore.MODID));
         event.addProvider(new ModGasTagsProvider(packOutput, lookupProvider, ElementumCore.MODID));
+        event.addProvider(new ModGasDataMapProvider(packOutput, lookupProvider));
         event.addProvider(new ModZhCnLangProvider(packOutput));
         event.addProvider(new ModEnUsLangProvider(packOutput));
     }

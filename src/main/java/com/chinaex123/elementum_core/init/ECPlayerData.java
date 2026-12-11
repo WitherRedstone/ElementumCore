@@ -27,6 +27,13 @@ public class ECPlayerData {
                     .copyOnDeath()
                     .build());
 
+    /** 玩家当前累积的辐射剂量 */
+    public static final DeferredHolder<AttachmentType<?>, AttachmentType<Float>> RADIATION =
+            ATTACHMENTS.register("radiation", () -> AttachmentType
+                    .<Float>builder(() -> 0.0F)
+                    .serialize(Codec.FLOAT.fieldOf("value"))
+                    .build());
+
     public static void register(IEventBus bus) {
         ATTACHMENTS.register(bus);
     }

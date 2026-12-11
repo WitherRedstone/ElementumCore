@@ -1,0 +1,14 @@
+{
+  "values": {
+    "elementum_core:americium_vapor": 0.01,
+    "elementum_core:californium_vapor": 0.01,
+    "elementum_core:curium_vapor": 0.01,
+    "elementum_core:d-t_fuel": 0.02,
+    "elementum_core:neptunium_vapor": 0.01,
+    "elementum_core:plutonium_vapor": 0.02,
+    "elementum_core:radon-222_gas": 0.02,
+    "elementum_core:radon_gas": 0.01,
+    "elementum_core:thorium_vapor": 0.005,
+    "elementum_core:uranium_vapor": 0.01
+  }
+}

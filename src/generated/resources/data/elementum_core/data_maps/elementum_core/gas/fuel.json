@@ -1,0 +1,60 @@
+{
+  "values": {
+    "elementum_core:acetylene": {
+      "burn_time": 1,
+      "energy": 170
+    },
+    "elementum_core:ammonia": {
+      "burn_time": 1,
+      "energy": 60
+    },
+    "elementum_core:butane": {
+      "burn_time": 1,
+      "energy": 170
+    },
+    "elementum_core:carbon_monoxide": {
+      "burn_time": 1,
+      "energy": 50
+    },
+    "elementum_core:ethane": {
+      "burn_time": 1,
+      "energy": 150
+    },
+    "elementum_core:ethanol": {
+      "burn_time": 1,
+      "energy": 80
+    },
+    "elementum_core:ethylene": {
+      "burn_time": 1,
+      "energy": 160
+    },
+    "elementum_core:ethylene_oxide": {
+      "burn_time": 1,
+      "energy": 150
+    },
+    "elementum_core:hydrogen_gas": {
+      "burn_time": 1,
+      "energy": 80
+    },
+    "elementum_core:hydrogen_sulfide": {
+      "burn_time": 1,
+      "energy": 50
+    },
+    "elementum_core:methane": {
+      "burn_time": 1,
+      "energy": 160
+    },
+    "elementum_core:natural_gas": {
+      "burn_time": 1,
+      "energy": 150
+    },
+    "elementum_core:petroleum_gas": {
+      "burn_time": 1,
+      "energy": 140
+    },
+    "elementum_core:propane": {
+      "burn_time": 1,
+      "energy": 160
+    }
+  }
+}

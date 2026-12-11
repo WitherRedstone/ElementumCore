@@ -18,6 +18,7 @@ public class ElementumCore {
     public ElementumCore(IEventBus modEventBus, ModContainer modContainer) {
         modContainer.registerConfig(ModConfig.Type.SYNCED, ECServerConfig.SPEC);
         modEventBus.addListener(ECGas::registerRegistry);
+        modEventBus.addListener(ECGasDataMaps::register);
         ECElementBlocks.register(modEventBus);
         ECLabwareBlocks.register(modEventBus);
         ECElementItems.register(modEventBus);
@@ -28,6 +29,7 @@ public class ElementumCore {
         ECDataComponents.register(modEventBus);
         ECEntities.register(modEventBus);
         ECEffects.register(modEventBus);
+        ECParticles.register(modEventBus);
         ECTriggers.register(modEventBus);
         ECPlayerData.register(modEventBus);
         ECCreativeTabs.register(modEventBus);

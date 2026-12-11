@@ -5627,6 +5627,7 @@
   "itemGroup.elementum_core.isotopes": "化学元素核心：同位素",
   "itemGroup.elementum_core.materials": "化学元素核心：材料",
   "jei.elementum_core.gas": "气体列表",
+  "message.elementum_core.radiation": "你正在受到辐射！",
   "rarity.ancient": "远古",
   "rarity.legendary": "传奇",
   "rarity.mythic": "神话",
@@ -5634,7 +5635,10 @@
   "tooltip.elementum_core.container.content": "%s %s/%s ml",
   "tooltip.elementum_core.container.empty": "空（%s ml）",
   "tooltip.elementum_core.frozen_injured": "低温冻伤，小心接触",
+  "tooltip.elementum_core.gas.radioactivity": "放射性：%s mSv/h",
   "tooltip.elementum_core.radioactive": "内含辐射，小心使用",
   "tooltip.elementum_core.water_dissolves": "遇水溶解",
-  "tooltip.elementum_core.water_explodes": "遇水剧烈反应"
+  "tooltip.elementum_core.water_explodes": "遇水剧烈反应",
+  "tooltip.elementum_core.gas.burn_time": "燃烧时间：%s t",
+  "tooltip.elementum_core.gas.energy": "能量：%s FE/mB"
 }
