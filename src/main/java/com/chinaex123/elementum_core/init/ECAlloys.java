@@ -30,17 +30,15 @@ public final class ECAlloys {
     public static final List<DeferredBlock<Block>> ALL_BLOCKS = new ArrayList<>();
 
     // ==================== 钢 ====================
-    /** 碳钢 */
-    public static final Alloy CARBON_STEEL = new Alloy("carbon_steel");
-    /** 304不锈钢 */
-    public static final Alloy STAINLESS_STEEL_304 = new Alloy("stainless_steel_304");
-    /** 430铁素体不锈钢 */
-    public static final Alloy FERRITIC_STAINLESS_STEEL_430 = new Alloy("ferritic_stainless_steel_430");
-    /** 哈德菲尔德锰钢 */
+    /** 钢 */
+    public static final Alloy STEEL = new Alloy("steel");
+    /** 不锈钢 */
+    public static final Alloy STAINLESS_STEEL = new Alloy("stainless_steel");
+    /** 锰钢 */
     public static final Alloy HADFIELD_MANGANESE_STEEL = new Alloy("hadfield_manganese_steel");
     /** 硅钢 */
     public static final Alloy ELECTRICAL_STEEL = new Alloy("electrical_steel");
-    /** 高速钢 M2 */
+    /** 高速钢 */
     public static final Alloy HIGH_SPEED_STEEL_M2 = new Alloy("high_speed_steel_m2");
 
     // ==================== 铜合金 ====================
@@ -64,7 +62,7 @@ public final class ECAlloys {
     public static final Alloy TITANIUM_GRADE_5 = new Alloy("titanium_grade_5");
 
     // ==================== 镍基 / 锆基 ====================
-    /** 蒙乃尔 400 */
+    /** 蒙乃尔合金 */
     public static final Alloy MONEL_400 = new Alloy("monel_400");
     /** 因康镍 600 */
     public static final Alloy INCONEL_600 = new Alloy("inconel_600");

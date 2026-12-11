@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "elementum_core:block/alloy/ferritic_stainless_steel_430/ferritic_stainless_steel_430_block"
-  }
-}
