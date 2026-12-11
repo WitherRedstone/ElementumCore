@@ -1,8 +1,6 @@
 {
   "values": [
     "elementum_core:liquid_mercury",
-    "elementum_core:mercury",
-    "elementum_core:mercury_gas",
-    "elementum_core:mercury_vapor"
+    "elementum_core:mercury"
   ]
 }

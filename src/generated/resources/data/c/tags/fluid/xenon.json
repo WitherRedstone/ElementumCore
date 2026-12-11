@@ -1,7 +1,5 @@
 {
   "values": [
-    "elementum_core:liquid_xenon",
-    "elementum_core:xenon-132_gas",
-    "elementum_core:xenon_gas"
+    "elementum_core:liquid_xenon"
   ]
 }

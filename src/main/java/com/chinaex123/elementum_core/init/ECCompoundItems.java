@@ -1,7 +1,6 @@
 package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
-import com.chinaex123.elementum_core.item.GasBucketItem;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
@@ -527,56 +526,6 @@ public interface ECCompoundItems {
     DeferredItem<Item> OXALIC_ACID = ITEMS.registerItem("oxalic_acid", Item::new, () -> new Item.Properties().rarity(Rarity.EPIC));
     /** 不溶金(铱铑钌锇) */
     DeferredItem<Item> INSOLUBLE_RESIDUE_IR_RH_RU_OS = ITEMS.registerItem("insoluble_residue-ir_rh_ru_os", Item::new, () -> new Item.Properties().rarity(Rarity.EPIC));
-
-
-    // ==================== 化合物气体桶 ====================
-    /** 氯化氢桶 */
-    DeferredItem<GasBucketItem> HYDROGEN_CHLORIDE_GAS_BUCKET = ITEMS.registerItem("hydrogen_chloride_gas_bucket", props -> new GasBucketItem(ECCompoundGases.HYDROGEN_CHLORIDE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 甲烷桶 */
-    DeferredItem<GasBucketItem> METHANE_GAS_BUCKET = ITEMS.registerItem("methane_gas_bucket", props -> new GasBucketItem(ECCompoundGases.METHANE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 乙烷桶 */
-    DeferredItem<GasBucketItem> ETHANE_GAS_BUCKET = ITEMS.registerItem("ethane_gas_bucket", props -> new GasBucketItem(ECCompoundGases.ETHANE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 乙烯桶 */
-    DeferredItem<GasBucketItem> ETHYLENE_GAS_BUCKET = ITEMS.registerItem("ethylene_gas_bucket", props -> new GasBucketItem(ECCompoundGases.ETHYLENE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 环氧乙烷 */
-    DeferredItem<GasBucketItem> ETHYLENE_OXIDE_GAS_BUCKET = ITEMS.registerItem("ethylene_oxide_gas_bucket", props -> new GasBucketItem(ECCompoundGases.ETHYLENE_OXIDE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 丙烷桶 */
-    DeferredItem<GasBucketItem> PROPANE_GAS_BUCKET = ITEMS.registerItem("propane_gas_bucket", props -> new GasBucketItem(ECCompoundGases.PROPANE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 正丁烷桶 */
-    DeferredItem<GasBucketItem> BUTANE_GAS_BUCKET = ITEMS.registerItem("butane_gas_bucket", props -> new GasBucketItem(ECCompoundGases.BUTANE_GAS.get(),props), ECElementItems::bucketProps);
-    DeferredItem<GasBucketItem> HYDROGEN_SULFIDE_GAS_BUCKET = ITEMS.registerItem("hydrogen_sulfide_gas_bucket", props -> new GasBucketItem(ECCompoundGases.HYDROGEN_SULFIDE_GAS.get(),props), ECElementItems::bucketProps);
-    DeferredItem<GasBucketItem> ACETYLENE_GAS_BUCKET = ITEMS.registerItem("acetylene_gas_bucket", props -> new GasBucketItem(ECCompoundGases.ACETYLENE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 一氧化碳桶 */
-    DeferredItem<GasBucketItem> CARBON_MONOXIDE_GAS_BUCKET = ITEMS.registerItem("carbon_monoxide_gas_bucket", props -> new GasBucketItem(ECCompoundGases.CARBON_MONOXIDE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 二氧化碳桶 */
-    DeferredItem<GasBucketItem> CARBON_DIOXIDE_GAS_BUCKET = ITEMS.registerItem("carbon_dioxide_gas_bucket", props -> new GasBucketItem(ECCompoundGases.CARBON_DIOXIDE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 一氧化氮桶 */
-    DeferredItem<GasBucketItem> NITROGEN_MONOXIDE_GAS_BUCKET = ITEMS.registerItem("nitrogen_monoxide_gas_bucket", props -> new GasBucketItem(ECCompoundGases.NITROGEN_MONOXIDE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 二氧化氮桶 */
-    DeferredItem<GasBucketItem> NITROGEN_DIOXIDE_GAS_BUCKET = ITEMS.registerItem("nitrogen_dioxide_gas_bucket", props -> new GasBucketItem(ECCompoundGases.NITROGEN_DIOXIDE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氟化氢桶 */
-    DeferredItem<GasBucketItem> HYDROGEN_FLUORIDE_GAS_BUCKET = ITEMS.registerItem("hydrogen_fluoride_gas_bucket", props -> new GasBucketItem(ECCompoundGases.HYDROGEN_FLUORIDE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 三氧化二砷桶 */
-    DeferredItem<GasBucketItem> ARSENIC_TRIOXIDE_GAS_BUCKET = ITEMS.registerItem("arsenic_trioxide_gas_bucket", props -> new GasBucketItem(ECCompoundGases.ARSENIC_TRIOXIDE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 二氧化硒蒸气桶 */
-    DeferredItem<GasBucketItem> SELENIUM_DIOXIDE_GAS_BUCKET = ITEMS.registerItem("selenium_dioxide_gas_bucket", props -> new GasBucketItem(ECCompoundGases.SELENIUM_DIOXIDE_GAS.get(),props), ECElementItems::bucketProps);
-    /** 铷蒸气桶 */
-    DeferredItem<GasBucketItem> RUBIDIUM_GAS_BUCKET = ITEMS.registerItem("rubidium_gas_bucket", props -> new GasBucketItem(ECCompoundGases.RUBIDIUM_GAS.get(),props), ECElementItems::bucketProps);
-    /** 铯蒸气桶 */
-    DeferredItem<GasBucketItem> CESIUM_GAS_BUCKET = ITEMS.registerItem("cesium_gas_bucket", props -> new GasBucketItem(ECCompoundGases.CESIUM_GAS.get(),props), ECElementItems::bucketProps);
-    /** 铕蒸气桶 */
-    DeferredItem<GasBucketItem> EUROPIUM_GAS_BUCKET = ITEMS.registerItem("europium_gas_bucket", props -> new GasBucketItem(ECCompoundGases.EUROPIUM_GAS.get(),props), ECElementItems::bucketProps);
-    /** 汞蒸气桶 */
-    DeferredItem<GasBucketItem> MERCURY_GAS_BUCKET = ITEMS.registerItem("mercury_gas_bucket", props -> new GasBucketItem(ECCompoundGases.MERCURY_GAS.get(),props), ECElementItems::bucketProps);
-    /** 石油气桶 */
-    DeferredItem<GasBucketItem> PETROLEUM_GAS_BUCKET = ITEMS.registerItem("petroleum_gas_bucket", props -> new GasBucketItem(ECCompoundGases.PETROLEUM_GAS.get(),props), ECElementItems::bucketProps);
-    /** 天然气桶 */
-    DeferredItem<GasBucketItem> NATURAL_GAS_BUCKET = ITEMS.registerItem("natural_gas_bucket", props -> new GasBucketItem(ECCompoundGases.NATURAL_GAS.get(),props), ECElementItems::bucketProps);
-    /** D-T燃料桶 */
-    DeferredItem<GasBucketItem> D_T_FUEL_GAS_BUCKET = ITEMS.registerItem("d_t_fuel_gas_bucket", props -> new GasBucketItem(ECCompoundGases.D_T_FUEL_GAS.get(),props), ECElementItems::bucketProps);
-    /** 中子流桶 */
-    DeferredItem<GasBucketItem> NEUTRON_FLUX_GAS_BUCKET = ITEMS.registerItem("neutron_flux_gas_bucket", props -> new GasBucketItem(ECCompoundGases.NEUTRON_FLUX_GAS.get(),props), ECElementItems::bucketProps);
-
 
     // ==================== 化合物流体桶 ====================
     /** 盐酸桶 */

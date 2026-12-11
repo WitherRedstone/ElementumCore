@@ -26,7 +26,6 @@ public class ECClient {
 
     public ECClient(IEventBus modEventBus) {
         modEventBus.addListener(RegisterClientExtensionsEvent.class, ECElementFluids::onRegisterFluidType);
-        modEventBus.addListener(RegisterClientExtensionsEvent.class, ECElementGases::onRegisterGasType);
         modEventBus.addListener(FMLClientSetupEvent.class, ECClient::onClientSetup);
         modEventBus.addListener(ModelEvent.ModifyBakingResult.class, FrozenItemModels::onModifyBakingResult);
         modEventBus.addListener(RegisterFluidModelsEvent.class, ECClient::onRegisterFluidModels);
@@ -48,25 +47,13 @@ public class ECClient {
         for (DeferredHolder<Fluid, ? extends Fluid> holder : ECElementFluids.FLUIDS.getEntries()) {
             registerFluidModel(event, holder);
         }
-        for (DeferredHolder<Fluid, ? extends Fluid> holder : ECElementGases.GASID.getEntries()) {
-            registerFluidModel(event, holder);
-        }
         for (DeferredHolder<Fluid, ? extends Fluid> holder : ECCompoundFluids.FLUIDS.getEntries()) {
-            registerFluidModel(event, holder);
-        }
-        for (DeferredHolder<Fluid, ? extends Fluid> holder : ECCompoundGases.GASID.getEntries()) {
             registerFluidModel(event, holder);
         }
         for (DeferredHolder<Fluid, ? extends Fluid> holder : ECIsotopeFluids.FLUIDS.getEntries()) {
             registerFluidModel(event, holder);
         }
-        for (DeferredHolder<Fluid, ? extends Fluid> holder : ECIsotopeGases.GASID.getEntries()) {
-            registerFluidModel(event, holder);
-        }
         for (DeferredHolder<Fluid, ? extends Fluid> holder : ECMaterialFluids.FLUIDS.getEntries()) {
-            registerFluidModel(event, holder);
-        }
-        for (DeferredHolder<Fluid, ? extends Fluid> holder : ECMaterialGases.GASID.getEntries()) {
             registerFluidModel(event, holder);
         }
     }

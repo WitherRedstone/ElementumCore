@@ -1,7 +1,5 @@
 {
   "values": [
-    "elementum_core:liquid_oxygen",
-    "elementum_core:oxygen-18_gas",
-    "elementum_core:oxygen_gas"
+    "elementum_core:liquid_oxygen"
   ]
 }

@@ -1,7 +1,6 @@
 {
   "values": [
     "elementum_core:liquid_thorium",
-    "elementum_core:liquid_thorium-230",
-    "elementum_core:thorium_vapor"
+    "elementum_core:liquid_thorium-230"
   ]
 }

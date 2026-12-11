@@ -2,7 +2,6 @@ package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.item.FluidContainerItem;
-import com.chinaex123.elementum_core.item.GasBucketItem;
 import com.chinaex123.elementum_core.item.GlassBarItem;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.BucketItem;
@@ -246,11 +245,8 @@ public interface ECMaterialItems {
 
     // ==================== 材料气体桶 ====================
     /** 水蒸气桶 */
-    DeferredItem<GasBucketItem> STEAM_GAS_BUCKET = ITEMS.registerItem("steam_gas_bucket", props -> new GasBucketItem(ECMaterialGases.STEAM_GAS.get(),props), ECElementItems::bucketProps);
     /** 乙醇桶 */
-    DeferredItem<GasBucketItem> ETHANOL_GAS_BUCKET = ITEMS.registerItem("ethanol_gas_bucket", props -> new GasBucketItem(ECMaterialGases.ETHANOL_GAS.get(),props), ECElementItems::bucketProps);
     /** 氨气桶 */
-    DeferredItem<GasBucketItem> AMMONIA_GAS_BUCKET = ITEMS.registerItem("ammonia_gas_bucket", props -> new GasBucketItem(ECMaterialGases.AMMONIA_GAS.get(),props), ECElementItems::bucketProps);
 
     // ==================== 化工材料 ====================
     /** 邻苯酚 */
@@ -307,6 +303,4 @@ public interface ECMaterialItems {
     DeferredItem<BlockItem> GRIME_IMPURITIES_BLOCK = ITEMS.registerItem("grime_impurities_block", props -> new BlockItem(ECMaterialBlocks.GRIME_IMPURITIES_BLOCK.get(),props), () -> new Item.Properties().rarity(Rarity.COMMON));
     /** 液态尘垢杂质桶 */
     DeferredItem<BucketItem> LIQUID_GRIME_IMPURITIES_BUCKET = ITEMS.registerItem("liquid_grime_impurities_bucket", props -> new BucketItem(ECMaterialFluids.LIQUID_GRIME_IMPURITIES.source.get(),props), ECElementItems::bucketProps);
-    /** 气态尘垢杂质桶 */
-    DeferredItem<GasBucketItem> GRIME_IMPURITIES_GAS_BUCKET = ITEMS.registerItem("grime_impurities_gas_bucket", props -> new GasBucketItem(ECMaterialGases.GRIME_IMPURITIES_GAS.get(),props), ECElementItems::bucketProps);
 }

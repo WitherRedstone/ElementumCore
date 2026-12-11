@@ -1,6 +1,8 @@
 package com.chinaex123.elementum_core.data.tags;
 
-import com.chinaex123.elementum_core.init.*;
+import com.chinaex123.elementum_core.init.ECCompoundFluids;
+import com.chinaex123.elementum_core.init.ECElementFluids;
+import com.chinaex123.elementum_core.init.ECMaterialFluids;
 import com.chinaex123.elementum_core.init.tags.ECFluidTags;
 import com.chinaex123.elementum_core.util.FluidTagGroups;
 import net.minecraft.core.HolderLookup;
@@ -43,17 +45,10 @@ public class ModFluidTagsProvider extends FluidTagsProvider {
     @Override
     protected void addTags(HolderLookup.@NotNull Provider provider) {
         Map<String, List<Fluid>> liquids = new TreeMap<>();
-        Map<String, List<Fluid>> gases = new TreeMap<>();
         List<Fluid> allLiquids = new ArrayList<>();
-        List<Fluid> allGases = new ArrayList<>();
 
         collectLiquids(ECElementFluids.FLUIDS, liquids, allLiquids);
         collectLiquids(ECMaterialFluids.FLUIDS, liquids, allLiquids);
-        collectGases(ECElementGases.GASID, gases, allGases);
-        collectGases(ECIsotopeGases.GASID, gases, allGases);
-        collectGases(ECCompoundGases.GASID, gases, allGases);
-        collectGases(ECMaterialGases.GASID, gases, allGases);
-
         this.tag(ECFluidTags.LIQUID_FUEL)
                 .add(fluidTagKey(ECMaterialFluids.PETROLEUM.source.get()))
                 .add(fluidTagKey(ECMaterialFluids.PETROLEUM.flowing.get()))
@@ -106,23 +101,6 @@ public class ModFluidTagsProvider extends FluidTagsProvider {
                 ;
         this.tag(ECFluidTags.C_LIQUID_FUEL).addTag(ECFluidTags.LIQUID_FUEL);
 
-        this.tag(ECFluidTags.GASEOUS_FUEL)
-                .add(fluidTagKey(ECElementGases.HYDROGEN_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.METHANE_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.ETHANE_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.PROPANE_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.ETHYLENE_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.ETHYLENE_OXIDE_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.CARBON_MONOXIDE_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.BUTANE_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.HYDROGEN_SULFIDE_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.ACETYLENE_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.NATURAL_GAS.get()))
-                .add(fluidTagKey(ECCompoundGases.PETROLEUM_GAS.get()))
-                .add(fluidTagKey(ECMaterialGases.AMMONIA_GAS.get()))
-                .add(fluidTagKey(ECMaterialGases.ETHANOL_GAS.get()));
-        this.tag(ECFluidTags.C_GASEOUS_FUEL).addTag(ECFluidTags.GASEOUS_FUEL);
-
         this.tag(ECFluidTags.LIQUID_NUCLEAR_FUEL)
                 .add(fluidTagKey(ECElementFluids.LIQUID_URANIUM.source.get()))
                 .add(fluidTagKey(ECElementFluids.LIQUID_URANIUM.flowing.get()))
@@ -142,13 +120,6 @@ public class ModFluidTagsProvider extends FluidTagsProvider {
                 .add(fluidTagKey(ECCompoundFluids.URANIUM_238_SOLUTION.flowing.get()));
         this.tag(ECFluidTags.C_LIQUID_NUCLEAR_FUEL).addTag(ECFluidTags.LIQUID_NUCLEAR_FUEL);
 
-        this.tag(ECFluidTags.GASEOUS_NUCLEAR_FUEL)
-                .add(fluidTagKey(ECCompoundGases.D_T_FUEL_GAS.get()))
-                .add(fluidTagKey(ECElementGases.URANIUM_VAPOR.get()))
-                .add(fluidTagKey(ECElementGases.PLUTONIUM_VAPOR.get()))
-                .add(fluidTagKey(ECElementGases.THORIUM_VAPOR.get()));
-        this.tag(ECFluidTags.C_GASEOUS_NUCLEAR_FUEL).addTag(ECFluidTags.GASEOUS_NUCLEAR_FUEL);
-
         var liquidRadioactive = this.tag(ECFluidTags.LIQUID_RADIOACTIVE);
         liquidRadioactive.addTag(ECFluidTags.RADIATION_FLUIDS);
         ECElementFluids.FLUIDS.getEntries().forEach(holder -> {
@@ -167,25 +138,6 @@ public class ModFluidTagsProvider extends FluidTagsProvider {
             }
         });
         this.tag(ECFluidTags.C_LIQUID_RADIOACTIVE).addTag(ECFluidTags.LIQUID_RADIOACTIVE);
-
-        var gasRadioactive = this.tag(ECFluidTags.GASEOUS_RADIOACTIVE);
-        ECElementGases.GASID.getEntries().forEach(holder -> {
-            if (isRadioactive(holder.getId().getPath())) {
-                gasRadioactive.add(fluidTagKey(holder.get()));
-            }
-        });
-        ECCompoundGases.GASID.getEntries().forEach(holder -> {
-            if (isRadioactive(holder.getId().getPath())) {
-                gasRadioactive.add(fluidTagKey(holder.get()));
-            }
-        });
-        ECMaterialGases.GASID.getEntries().forEach(holder -> {
-            if (isRadioactive(holder.getId().getPath())) {
-                gasRadioactive.add(fluidTagKey(holder.get()));
-            }
-        });
-        gasRadioactive.add(fluidTagKey(ECCompoundGases.D_T_FUEL_GAS.get()));
-        this.tag(ECFluidTags.C_GASEOUS_RADIOACTIVE).addTag(ECFluidTags.GASEOUS_RADIOACTIVE);
 
         this.tag(ECFluidTags.FROZEN_ICE_STATUE_FLUIDS)
                 .add(fluidTagKey(ECElementFluids.LIQUID_HELIUM.source.get()))
@@ -220,19 +172,10 @@ public class ModFluidTagsProvider extends FluidTagsProvider {
                 .add(fluidTagKey(ECElementFluids.LIQUID_THORIUM.flowing.get()));
 
         addAll(ECFluidTags.C_FLUIDS, allLiquids);
-        addAll(ECFluidTags.C_GASES, allGases);
 
         liquids.forEach((group, fluids) -> addAll(ECFluidTags.fluidGroup(group), fluids));
-        gases.forEach((group, fluids) -> addAll(ECFluidTags.gasGroup(group), fluids));
 
-        Set<String> groups = new TreeSet<>(liquids.keySet());
-        groups.addAll(gases.keySet());
-        for (String group : groups) {
-            List<Fluid> combined = new ArrayList<>();
-            combined.addAll(liquids.getOrDefault(group, List.of()));
-            combined.addAll(gases.getOrDefault(group, List.of()));
-            addAll(ECFluidTags.neoforgeFluidTag(group), combined);
-        }
+        liquids.forEach((group, fluids) -> addAll(ECFluidTags.neoforgeFluidTag(group), fluids));
     }
 
     private void collectLiquids(DeferredRegister<Fluid> registry,
@@ -244,15 +187,6 @@ public class ModFluidTagsProvider extends FluidTagsProvider {
                 continue;
             }
             register(groups, all, FluidTagGroups.liquid(id), holder.get());
-        }
-    }
-
-    private void collectGases(DeferredRegister<Fluid> registry,
-                              Map<String, List<Fluid>> groups,
-                              List<Fluid> all) {
-        for (DeferredHolder<Fluid, ? extends Fluid> holder : registry.getEntries()) {
-            String id = holder.getId().getPath();
-            register(groups, all, FluidTagGroups.gas(id), holder.get());
         }
     }
 

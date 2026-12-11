@@ -1,15 +1,16 @@
 package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
+import com.chinaex123.elementum_core.api.gas.IGasHandler;
 import com.chinaex123.elementum_core.item.FluidContainerItem;
-import com.chinaex123.elementum_core.item.GasBucketItem;
+import net.minecraft.core.Direction;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.capabilities.BlockCapability;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
-import net.neoforged.neoforge.transfer.fluid.BucketResourceHandler;
 
 /**
  * 模组能力注册类。
@@ -20,6 +21,7 @@ import net.neoforged.neoforge.transfer.fluid.BucketResourceHandler;
  */
 @EventBusSubscriber(modid = ElementumCore.MODID)
 public class ECCapabilities {
+    public static final BlockCapability<IGasHandler, Direction> GAS = BlockCapability.createSided(ElementumCore.id("gas"), IGasHandler.class);
 
     /**
      * 注册物品与方块实体能力。
@@ -51,13 +53,7 @@ public class ECCapabilities {
                                                  Iterable<DeferredHolder<Item, ? extends Item>> entries) {
         for (DeferredHolder<Item, ? extends Item> entry : entries) {
             Item item = entry.get();
-            if (item instanceof GasBucketItem) {
-                event.registerItem(
-                        Capabilities.Fluid.ITEM,
-                        (stack, access) -> new BucketResourceHandler(access),
-                        item
-                );
-            } else if (item instanceof FluidContainerItem) {
+            if (item instanceof FluidContainerItem) {
                 event.registerItem(
                         Capabilities.Fluid.ITEM,
                         (stack, access) -> new FluidContainerItem.Handler(stack),

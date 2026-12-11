@@ -1,6 +1,5 @@
 {
   "values": [
-    "elementum_core:liquid_selenium",
-    "elementum_core:selenium_vapor"
+    "elementum_core:liquid_selenium"
   ]
 }

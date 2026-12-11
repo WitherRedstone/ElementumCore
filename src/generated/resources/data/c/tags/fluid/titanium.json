@@ -1,8 +1,5 @@
 {
   "values": [
-    "elementum_core:liquid_titanium",
-    "elementum_core:titanium-48_gas",
-    "elementum_core:titanium-50_gas",
-    "elementum_core:titanium_vapor"
+    "elementum_core:liquid_titanium"
   ]
 }

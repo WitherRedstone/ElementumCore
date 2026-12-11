@@ -1,7 +1,6 @@
 package com.chinaex123.elementum_core.init;
 
 import com.chinaex123.elementum_core.ElementumCore;
-import com.chinaex123.elementum_core.item.GasBucketItem;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
@@ -338,38 +337,5 @@ public interface ECIsotopeItems {
     DeferredItem<BucketItem> LIQUID_EINSTEINIUM_253_BUCKET = ITEMS.registerItem("liquid_einsteinium-253_bucket", props -> new BucketItem(ECIsotopeFluids.LIQUID_EINSTEINIUM_253.source.get(),props), ECElementItems::bucketProps);
     /** 液态锿-254 桶 */
     DeferredItem<BucketItem> LIQUID_EINSTEINIUM_254_BUCKET = ITEMS.registerItem("liquid_einsteinium-254_bucket", props -> new BucketItem(ECIsotopeFluids.LIQUID_EINSTEINIUM_254.source.get(),props), ECElementItems::bucketProps);
-
-
-    // ==================== 同位素气体桶 ====================
-    /** 氘（氢-2）桶 */
-    DeferredItem<GasBucketItem> HYDROGEN_2_GAS_BUCKET = ITEMS.registerItem("hydrogen-2_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.HYDROGEN_2_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氚（氢-3）桶 */
-    DeferredItem<GasBucketItem> HYDROGEN_3_GAS_BUCKET = ITEMS.registerItem("hydrogen-3_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.HYDROGEN_3_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氦-4 桶 */
-    DeferredItem<GasBucketItem> HELIUM_4_GAS_BUCKET = ITEMS.registerItem("helium-4_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.HELIUM_4_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氮-14 桶 */
-    DeferredItem<GasBucketItem> NITROGEN_14_GAS_BUCKET = ITEMS.registerItem("nitrogen-14_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.NITROGEN_14_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氮-15 桶 */
-    DeferredItem<GasBucketItem> NITROGEN_15_GAS_BUCKET = ITEMS.registerItem("nitrogen-15_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.NITROGEN_15_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氧-18（重氧） 桶 */
-    DeferredItem<GasBucketItem> OXYGEN_18_GAS_BUCKET = ITEMS.registerItem("oxygen-18_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.OXYGEN_18_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氖-20 桶 */
-    DeferredItem<GasBucketItem> NEON_20_GAS_BUCKET = ITEMS.registerItem("neon-20_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.NEON_20_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氩-40 桶 */
-    DeferredItem<GasBucketItem> ARGON_40_GAS_BUCKET = ITEMS.registerItem("argon-40_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.ARGON_40_GAS.get(),props), ECElementItems::bucketProps);
-    /** 气态钛-48（四氟化钛） 桶 */
-    DeferredItem<GasBucketItem> TITANIUM_48_GAS_BUCKET = ITEMS.registerItem("titanium-48_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.TITANIUM_48_GAS.get(),props), ECElementItems::bucketProps);
-    /** 气态钛-50（四氟化钛） 桶 */
-    DeferredItem<GasBucketItem> TITANIUM_50_GAS_BUCKET = ITEMS.registerItem("titanium-50_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.TITANIUM_50_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氪-84 桶 */
-    DeferredItem<GasBucketItem> KRYPTON_84_GAS_BUCKET = ITEMS.registerItem("krypton-84_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.KRYPTON_84_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氙-132 桶 */
-    DeferredItem<GasBucketItem> XENON_132_GAS_BUCKET = ITEMS.registerItem("xenon-132_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.XENON_132_GAS.get(),props), ECElementItems::bucketProps);
-    /** 氡-222 桶 */
-    DeferredItem<GasBucketItem> RADON_222_GAS_BUCKET = ITEMS.registerItem("radon-222_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.RADON_222_GAS.get(),props), ECElementItems::bucketProps);
-    /** 鿔-285 桶 */
-    DeferredItem<GasBucketItem> COPERNICIUM_285_GAS_BUCKET = ITEMS.registerItem("copernicium-285_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.COPERNICIUM_285_GAS.get(),props), ECElementItems::bucketProps);
-    /** 鿫-294 桶 */
-    DeferredItem<GasBucketItem> OGANESSON_294_BUCKET = ITEMS.registerItem("oganesson-294_gas_bucket", props -> new GasBucketItem(ECIsotopeGases.OGANESSON_294_GAS.get(),props), ECElementItems::bucketProps);
 
 }

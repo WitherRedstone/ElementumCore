@@ -1,7 +1,6 @@
 {
   "values": [
     "elementum_core:liquid_radium",
-    "elementum_core:liquid_radium-226",
-    "elementum_core:radium_vapor"
+    "elementum_core:liquid_radium-226"
   ]
 }

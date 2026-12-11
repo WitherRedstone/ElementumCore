@@ -17,12 +17,13 @@ public class ElementumCore {
 
     public ElementumCore(IEventBus modEventBus, ModContainer modContainer) {
         modContainer.registerConfig(ModConfig.Type.SYNCED, ECServerConfig.SPEC);
+        modEventBus.addListener(ECGas::registerRegistry);
         ECElementBlocks.register(modEventBus);
         ECLabwareBlocks.register(modEventBus);
         ECElementItems.register(modEventBus);
         ECContainers.register(modEventBus);
         ECElementFluids.register(modEventBus);
-        ECElementGases.register(modEventBus);
+        ECGas.register(modEventBus);
         ECAlloys.register(modEventBus);
         ECDataComponents.register(modEventBus);
         ECEntities.register(modEventBus);

@@ -1,9 +1,17 @@
 package com.chinaex123.elementum_core.util;
 
+import com.chinaex123.elementum_core.ElementumCore;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.resources.Identifier;
+
 import java.util.HashMap;
 import java.util.Map;
 
 public interface ECColors {
+
+    /** 气体渲染色调使用的自定义白色纹理。 */
+    Identifier GAS_TEXTURE = ElementumCore.id("textures/gui/gas_texture.png");
 
     record Fog(int color, float distance, boolean translucent) {
         public Fog asTranslucent() {
@@ -1081,8 +1089,8 @@ public interface ECColors {
         map.put("ethylene_gas", ETHYLENE_GAS_FOG.asTranslucent());
         map.put("propane_gas", PROPANE_GAS_FOG.asTranslucent());
         map.put("butane", BUTANE_GAS_FOG.asTranslucent());
-    map.put("hydrogen_sulfide", HYDROGEN_SULFIDE_GAS_FOG.asTranslucent());
-    map.put("acetylene", ACETYLENE_GAS_FOG.asTranslucent());
+        map.put("hydrogen_sulfide", HYDROGEN_SULFIDE_GAS_FOG.asTranslucent());
+        map.put("acetylene", ACETYLENE_GAS_FOG.asTranslucent());
         map.put("carbon_monoxide_gas", CARBON_MONOXIDE_GAS_FOG.asTranslucent());
         map.put("carbon_dioxide_gas", CARBON_DIOXIDE_GAS_FOG.asTranslucent());
         map.put("nitrogen_monoxide_gas", NITROGEN_MONOXIDE_GAS_FOG.asTranslucent());
@@ -1116,6 +1124,20 @@ public interface ECColors {
         map.put("liquid_grime_impurities", GRIME_IMPURITIES_FOG);
         map.put("grime_impurities_gas", GRIME_IMPURITIES_FOG.asTranslucent());
         return Map.copyOf(map);
+    }
+
+    static void renderTintedTexture(GuiGraphicsExtractor graphics, Identifier texture,
+                                    int textureWidth, int textureHeight,
+                                    int x, int y, int width, int height, int color) {
+        graphics.blit(RenderPipelines.GUI_TEXTURED, texture, x, y, 0.0F, 0.0F, width, height, textureWidth, textureHeight,
+                (color & 0xFFFFFF) | 0xFF000000);
+    }
+
+    static void renderGasTinted(GuiGraphicsExtractor graphics, int x, int y, int width, int height, int color) {
+        int frame = (int) ((System.currentTimeMillis() / 64L) % 10);
+        float v = frame * 16.0F;
+        graphics.blit(RenderPipelines.GUI_TEXTURED, GAS_TEXTURE, x, y, 0.0F, v, width, height, 16, 160,
+                (color & 0xFFFFFF) | 0xFF000000);
     }
 
 }

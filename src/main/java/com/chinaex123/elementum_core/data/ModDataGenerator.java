@@ -5,6 +5,7 @@ import com.chinaex123.elementum_core.data.lang.ModEnUsLangProvider;
 import com.chinaex123.elementum_core.data.lang.ModZhCnLangProvider;
 import com.chinaex123.elementum_core.data.tags.ModBlockTagsProvider;
 import com.chinaex123.elementum_core.data.tags.ModFluidTagsProvider;
+import com.chinaex123.elementum_core.data.tags.ModGasTagsProvider;
 import com.chinaex123.elementum_core.data.tags.ModItemTagsProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
@@ -43,6 +44,7 @@ public class ModDataGenerator {
         event.addProvider(new ModItemTagsProvider(packOutput, lookupProvider, ElementumCore.MODID));
         event.addProvider(new ModBlockTagsProvider(packOutput, lookupProvider, ElementumCore.MODID));
         event.addProvider(new ModFluidTagsProvider(packOutput, lookupProvider, ElementumCore.MODID));
+        event.addProvider(new ModGasTagsProvider(packOutput, lookupProvider, ElementumCore.MODID));
         event.addProvider(new ModZhCnLangProvider(packOutput));
         event.addProvider(new ModEnUsLangProvider(packOutput));
     }

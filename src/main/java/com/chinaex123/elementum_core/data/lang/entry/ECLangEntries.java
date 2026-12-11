@@ -32,7 +32,8 @@ public final class ECLangEntries {
                 new Entry("creative_tab.elementum_core.materials_blocks", "Material Blocks", "材料方块"),
                 new Entry("creative_tab.elementum_core.materials_fluids", "Material Fluids", "材料流体"),
                 new Entry("creative_tab.elementum_core.materials_gases", "Material Gases", "材料气体"),
-                new Entry("creative_tab.elementum_core.shift_hint", "Hold Shift to select multiple sections", "按住 Shift 可选择多个分类")
+                new Entry("creative_tab.elementum_core.shift_hint", "Hold Shift to select multiple sections", "按住 Shift 可选择多个分类"),
+                new Entry("jei.elementum_core.gas", "Gases", "气体列表")
         );
     }
 
@@ -54,7 +55,9 @@ public final class ECLangEntries {
             ECIsotopeLangEntries.ALL,
             ECCompoundLangEntries.ALL,
             ECMaterialLangEntries.ALL,
+            ECFluidBlockLangEntries.ALL,
             ECRadiationLangEntries.effects(),
+            ECGasLangEntries.ALL,
             ECAdvancementLangEntries.advancements()
     ).flatMap(List::stream).toList();
 }
