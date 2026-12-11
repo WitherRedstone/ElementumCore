@@ -79,6 +79,7 @@ public class FluidTypesUtil {
                 .canExtinguish(canExtinguish)
                 .supportsBoating(supportsBoating)
                 .motionScale(motionScale)
+                .isWaterLike(true)
                 .sound(SoundActions.BUCKET_FILL, SoundEvents.BUCKET_FILL)
                 .sound(SoundActions.BUCKET_EMPTY, SoundEvents.BUCKET_EMPTY)
         ));

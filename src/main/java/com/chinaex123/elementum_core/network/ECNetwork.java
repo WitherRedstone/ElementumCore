@@ -2,9 +2,11 @@ package com.chinaex123.elementum_core.network;
 
 import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.client.IceStatueClientHandler;
+import com.chinaex123.elementum_core.client.particle.RadiationParticles;
 import com.chinaex123.elementum_core.network.entityfreezing.IceCapturePayload;
 import com.chinaex123.elementum_core.network.entityfreezing.IceMeshPayload;
 import com.chinaex123.elementum_core.network.entityfreezing.IceMeshUploadPayload;
+import com.chinaex123.elementum_core.network.radiation.RadiationSourcePayload;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
@@ -33,5 +35,10 @@ public final class ECNetwork {
         // 服务端 → 客户端：把保存好的网格同步给其他玩家
         registrar.playToClient(IceMeshPayload.TYPE, IceMeshPayload.STREAM_CODEC,
                 (payload, context) -> context.enqueueWork(() -> IceStatueClientHandler.receive(payload)));
+
+        // 服务端 → 客户端：同步辐射泄漏源（mSvH <= 0 表示清空）
+        registrar.playToClient(RadiationSourcePayload.TYPE, RadiationSourcePayload.STREAM_CODEC,
+                (payload, context) -> context.enqueueWork(
+                        () -> RadiationParticles.onSourceSync(payload.pos(), payload.mSvH(), payload.ticks())));
     }
 }

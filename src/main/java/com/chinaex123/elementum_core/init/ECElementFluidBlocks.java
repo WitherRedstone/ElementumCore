@@ -1,5 +1,6 @@
 package com.chinaex123.elementum_core.init;
 
+import com.chinaex123.elementum_core.block.CoreLiquidBlock;
 import com.chinaex123.elementum_core.block.LiquidNitrogenBlock;
 import net.minecraft.world.level.block.LiquidBlock;
 import net.minecraft.world.level.block.SoundType;
@@ -567,7 +568,7 @@ public interface ECElementFluidBlocks {
      */
     private static DeferredBlock<LiquidBlock> register(String name, Supplier<BaseFlowingFluid.Source> fluid, float hardness, float friction, float speedFactor, float jumpFactor, MapColor mapColor) {
         return ECElementBlocks.BLOCKS.registerBlock(name,
-                props -> new LiquidBlock(fluid.get(), props),
+                props -> new CoreLiquidBlock(fluid.get(), props),
                 () -> BlockBehaviour.Properties.of()
                         .noLootTable().liquid().replaceable().noCollision().strength(hardness).friction(friction)
                         .speedFactor(speedFactor).jumpFactor(jumpFactor).mapColor(mapColor).sound(SoundType.EMPTY));

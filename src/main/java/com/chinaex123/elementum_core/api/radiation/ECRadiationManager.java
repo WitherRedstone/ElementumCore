@@ -3,6 +3,7 @@ package com.chinaex123.elementum_core.api.radiation;
 import com.chinaex123.elementum_core.api.gas.GasStack;
 import com.chinaex123.elementum_core.init.ECEffects;
 import com.chinaex123.elementum_core.init.ECGasAttributes;
+import com.chinaex123.elementum_core.network.radiation.RadiationSourcePayload;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
@@ -10,6 +11,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.Level;
+import net.neoforged.neoforge.network.PacketDistributor;
 
 import java.util.List;
 import java.util.Map;
@@ -32,6 +34,10 @@ public final class ECRadiationManager {
         }
         SOURCES.computeIfAbsent(level.dimension(), l -> new java.util.concurrent.CopyOnWriteArrayList<>())
                 .add(new RadiationSource(pos.immutable(), mSvH, durationTicks));
+        RadiationSourcePayload payload = new RadiationSourcePayload(pos.immutable(), mSvH, durationTicks);
+        for (ServerPlayer player : level.players()) {
+            PacketDistributor.sendToPlayer(player, payload);
+        }
     }
 
     public static void leakGas(ServerLevel level, BlockPos pos, GasStack gas, int durationTicks) {
@@ -80,5 +86,9 @@ public final class ECRadiationManager {
 
     public static void clear(ServerLevel level) {
         SOURCES.remove(level.dimension());
+        RadiationSourcePayload clear = new RadiationSourcePayload(BlockPos.ZERO, 0.0, 0);
+        for (ServerPlayer player : level.players()) {
+            PacketDistributor.sendToPlayer(player, clear);
+        }
     }
 }
