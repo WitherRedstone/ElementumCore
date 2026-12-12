@@ -7,7 +7,6 @@ import net.minecraft.world.item.Rarity;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-
 /** 同位素物品 */
 public interface ECIsotopeItems {
     DeferredRegister.Items ITEMS = DeferredRegister.createItems(ElementumCore.MODID);

@@ -7,7 +7,6 @@ import net.minecraft.world.item.Rarity;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-
 /** 化合物物品 */
 public interface ECCompoundItems {
     DeferredRegister.Items ITEMS = DeferredRegister.createItems(ElementumCore.MODID);

@@ -47,7 +47,11 @@ public final class ECLangEntries {
                 new Entry("rarity.trash", "Trash", "垃圾"),
                 new Entry("rarity.legendary", "Legendary", "传奇"),
                 new Entry("rarity.ancient", "Ancient", "远古"),
-                new Entry("rarity.mythic", "Mythic", "神话")
+                new Entry("rarity.mythic", "Mythic", "神话"),
+                new Entry("ali.enum.rarity.elementum_core_trash", "Trash", "垃圾"),
+                new Entry("ali.enum.rarity.elementum_core_legendary", "Legendary", "传奇"),
+                new Entry("ali.enum.rarity.elementum_core_ancient", "Ancient", "远古"),
+                new Entry("ali.enum.rarity.elementum_core_mythic", "Mythic", "神话")
         );
     }
 

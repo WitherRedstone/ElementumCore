@@ -4,6 +4,7 @@ import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.client.particle.RadiationParticle;
 import com.chinaex123.elementum_core.client.particle.RadiationParticles;
 import com.chinaex123.elementum_core.init.*;
+import com.chinaex123.elementum_core.client.FluidLevelItemModelProperty;
 import com.chinaex123.elementum_core.util.ECColors;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.block.FluidModel;
@@ -32,6 +33,8 @@ public class ECClient {
         modEventBus.addListener(ModelEvent.ModifyBakingResult.class, FrozenItemModels::onModifyBakingResult);
         modEventBus.addListener(RegisterFluidModelsEvent.class, ECClient::onRegisterFluidModels);
         modEventBus.addListener(RegisterItemDecorationsEvent.class, ECClient::onRegisterItemDecorations);
+        modEventBus.addListener(RegisterRangeSelectItemModelPropertyEvent.class,
+                event -> event.register(ElementumCore.id("fluid_level"), FluidLevelItemModelProperty.MAP_CODEC));
         modEventBus.addListener(EntityRenderersEvent.RegisterRenderers.class, ECClient::onRegisterRenderers);
 
         modEventBus.addListener(RegisterParticleProvidersEvent.class,

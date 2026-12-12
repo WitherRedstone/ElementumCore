@@ -2,6 +2,7 @@ package com.chinaex123.elementum_core.data;
 
 import com.chinaex123.elementum_core.ElementumCore;
 import com.chinaex123.elementum_core.block.GlassBarBlock;
+import com.chinaex123.elementum_core.item.FluidContainerItem;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
@@ -57,10 +58,7 @@ public class ModModelProvider extends ModelProvider {
     protected Stream<Holder<Item>> getKnownItems() {
         return super.getKnownItems()
                 .<Holder<Item>>map(holder -> holder)
-                .filter(holder -> {
-                    Identifier id = BuiltInRegistries.ITEM.getKey(holder.value());
-                    return !id.getPath().equals("glass_bar") && !id.getPath().equals("large_glass_bar");
-                });
+                .filter(holder -> !(holder.value() instanceof FluidContainerItem));
     }
 
     @Override
@@ -215,7 +213,7 @@ public class ModModelProvider extends ModelProvider {
                             index.putIfAbsent(name, relative);
                         });
             } catch (IOException ignored) {
-                // 扫描失败时退回默认路径
+
             }
         }
         return index;

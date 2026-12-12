@@ -21,9 +21,11 @@ import net.minecraft.world.phys.HitResult;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.SimpleFluidContent;
+import net.neoforged.neoforge.transfer.ItemAccessResourceHandler;
 import net.neoforged.neoforge.transfer.ResourceHandler;
+import net.neoforged.neoforge.transfer.access.ItemAccess;
 import net.neoforged.neoforge.transfer.fluid.FluidResource;
-import net.neoforged.neoforge.transfer.fluid.FluidStacksResourceHandler;
+import net.neoforged.neoforge.transfer.item.ItemResource;
 import net.neoforged.neoforge.transfer.transaction.Transaction;
 import org.jetbrains.annotations.NotNull;
 
@@ -212,26 +214,39 @@ public class FluidContainerItem extends Item {
         }
     }
 
-    public static class Handler extends FluidStacksResourceHandler {
+    public static class Handler extends ItemAccessResourceHandler<FluidResource> {
 
-        private final ItemStack container;
+        private final int capacity;
 
-        public Handler(ItemStack container) {
-            super(1, capacityOf(container));
-            this.container = container;
-            FluidStack existing = getFluid(container);
-            if (!existing.isEmpty()) {
-                this.stacks.set(0, existing.copy());
-            }
-        }
-
-        public ItemStack getContainer() {
-            return this.container;
+        public Handler(ItemAccess access) {
+            super(access, 1);
+            this.capacity = access.getResource().getItem() instanceof FluidContainerItem container
+                    ? container.getCapacity() : 0;
         }
 
         @Override
-        protected void onContentsChanged(int index, FluidStack stack) {
-            setFluid(this.container, stack == null || stack.isEmpty() ? FluidStack.EMPTY : stack.copy());
+        protected FluidResource getResourceFrom(ItemResource accessResource, int index) {
+            FluidStack fluid = getFluid(accessResource.toStack(1));
+            return fluid.isEmpty() ? FluidResource.EMPTY : FluidResource.of(fluid);
+        }
+
+        @Override
+        protected int getAmountFrom(ItemResource accessResource, int index) {
+            return getFluid(accessResource.toStack(1)).getAmount();
+        }
+
+        @Override
+        protected ItemResource update(ItemResource accessResource, int index, FluidResource newResource, int newAmount) {
+            ItemStack stack = accessResource.toStack(1);
+            setFluid(stack, newResource.isEmpty() || newAmount <= 0
+                    ? FluidStack.EMPTY
+                    : new FluidStack(newResource.value(), newAmount));
+            return ItemResource.of(stack);
+        }
+
+        @Override
+        protected int getCapacity(int index, FluidResource resource) {
+            return this.capacity;
         }
     }
 }

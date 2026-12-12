@@ -35,8 +35,7 @@ public class GasIngredientRenderer implements IIngredientRenderer<GasStack> {
     @Override
     public List<Component> getTooltip(GasStack ingredient, TooltipFlag tooltipFlag) {
         return List.of(
-                Component.translatable(ingredient.gas().getTranslationKey()),
-                Component.literal(ingredient.amount() + " mB")
+                Component.translatable(ingredient.gas().getTranslationKey())
         );
     }
 
@@ -44,7 +43,6 @@ public class GasIngredientRenderer implements IIngredientRenderer<GasStack> {
     public void getTooltip(ITooltipBuilder tooltip, GasStack ingredient, Item.TooltipContext tooltipContext,
                            Player player, TooltipFlag tooltipFlag) {
         tooltip.add(Component.translatable(ingredient.gas().getTranslationKey()));
-        tooltip.add(Component.literal(ingredient.amount() + " mB"));
 
         Minecraft minecraft = Minecraft.getInstance();
         if (minecraft.level != null) {

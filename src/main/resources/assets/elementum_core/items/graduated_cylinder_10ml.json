@@ -1,0 +1,149 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "elementum_core:fluid_level",
+    "scale": 1.0,
+    "entries": [
+      {
+        "threshold": 0.125,
+        "model": {
+          "type": "neoforge:fluid_container",
+          "textures": {
+            "particle": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "base": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "fluid": "elementum_core:item/labware/graduated_cylinder_10ml_fluid_1",
+            "cover": "elementum_core:item/labware/graduated_cylinder_10ml"
+          },
+          "fluid": "minecraft:water",
+          "flip_gas": false,
+          "cover_is_mask": false,
+          "apply_fluid_luminosity": true,
+          "force_opaque_fluid": false
+        }
+      },
+      {
+        "threshold": 0.25,
+        "model": {
+          "type": "neoforge:fluid_container",
+          "textures": {
+            "particle": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "base": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "fluid": "elementum_core:item/labware/graduated_cylinder_10ml_fluid_2",
+            "cover": "elementum_core:item/labware/graduated_cylinder_10ml"
+          },
+          "fluid": "minecraft:water",
+          "flip_gas": false,
+          "cover_is_mask": false,
+          "apply_fluid_luminosity": true,
+          "force_opaque_fluid": false
+        }
+      },
+      {
+        "threshold": 0.375,
+        "model": {
+          "type": "neoforge:fluid_container",
+          "textures": {
+            "particle": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "base": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "fluid": "elementum_core:item/labware/graduated_cylinder_10ml_fluid_3",
+            "cover": "elementum_core:item/labware/graduated_cylinder_10ml"
+          },
+          "fluid": "minecraft:water",
+          "flip_gas": false,
+          "cover_is_mask": false,
+          "apply_fluid_luminosity": true,
+          "force_opaque_fluid": false
+        }
+      },
+      {
+        "threshold": 0.5,
+        "model": {
+          "type": "neoforge:fluid_container",
+          "textures": {
+            "particle": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "base": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "fluid": "elementum_core:item/labware/graduated_cylinder_10ml_fluid_4",
+            "cover": "elementum_core:item/labware/graduated_cylinder_10ml"
+          },
+          "fluid": "minecraft:water",
+          "flip_gas": false,
+          "cover_is_mask": false,
+          "apply_fluid_luminosity": true,
+          "force_opaque_fluid": false
+        }
+      },
+      {
+        "threshold": 0.625,
+        "model": {
+          "type": "neoforge:fluid_container",
+          "textures": {
+            "particle": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "base": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "fluid": "elementum_core:item/labware/graduated_cylinder_10ml_fluid_5",
+            "cover": "elementum_core:item/labware/graduated_cylinder_10ml"
+          },
+          "fluid": "minecraft:water",
+          "flip_gas": false,
+          "cover_is_mask": false,
+          "apply_fluid_luminosity": true,
+          "force_opaque_fluid": false
+        }
+      },
+      {
+        "threshold": 0.75,
+        "model": {
+          "type": "neoforge:fluid_container",
+          "textures": {
+            "particle": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "base": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "fluid": "elementum_core:item/labware/graduated_cylinder_10ml_fluid_6",
+            "cover": "elementum_core:item/labware/graduated_cylinder_10ml"
+          },
+          "fluid": "minecraft:water",
+          "flip_gas": false,
+          "cover_is_mask": false,
+          "apply_fluid_luminosity": true,
+          "force_opaque_fluid": false
+        }
+      },
+      {
+        "threshold": 0.875,
+        "model": {
+          "type": "neoforge:fluid_container",
+          "textures": {
+            "particle": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "base": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "fluid": "elementum_core:item/labware/graduated_cylinder_10ml_fluid_7",
+            "cover": "elementum_core:item/labware/graduated_cylinder_10ml"
+          },
+          "fluid": "minecraft:water",
+          "flip_gas": false,
+          "cover_is_mask": false,
+          "apply_fluid_luminosity": true,
+          "force_opaque_fluid": false
+        }
+      },
+      {
+        "threshold": 1.0,
+        "model": {
+          "type": "neoforge:fluid_container",
+          "textures": {
+            "particle": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "base": "elementum_core:item/labware/graduated_cylinder_10ml",
+            "fluid": "elementum_core:item/labware/graduated_cylinder_10ml_fluid_8",
+            "cover": "elementum_core:item/labware/graduated_cylinder_10ml"
+          },
+          "fluid": "minecraft:water",
+          "flip_gas": false,
+          "cover_is_mask": false,
+          "apply_fluid_luminosity": true,
+          "force_opaque_fluid": false
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "elementum_core:item/graduated_cylinder_10ml"
+    }
+  }
+}
