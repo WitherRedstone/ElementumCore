@@ -91,7 +91,7 @@ public final class ECGasLangEntries {
         ZH.put("lead_vapor", "铅蒸气");
         ZH.put("lithium_vapor", "锂蒸气");
         ZH.put("livermorium_vapor", "𫟷蒸气");
-        ZH.put("longium_vapor", "longium蒸气");
+        ZH.put("longium_vapor", "鑨蒸气");
         ZH.put("lutetium_vapor", "镥蒸气");
         ZH.put("magnesium_vapor", "镁蒸气");
         ZH.put("manganese_vapor", "锰蒸气");
@@ -102,8 +102,8 @@ public final class ECGasLangEntries {
         ZH.put("methane", "甲烷");
         ZH.put("molybdenum_vapor", "钼蒸气");
         ZH.put("moscovium_vapor", "镆蒸气");
-        ZH.put("mysterium_vapor", "mysterium蒸气");
-        ZH.put("natural_gas", "natural气");
+        ZH.put("mysterium_vapor", "镾蒸气");
+        ZH.put("natural_gas", "天然气");
         ZH.put("neodymium_vapor", "钕蒸气");
         ZH.put("neon-20_gas", "氖-20 气");
         ZH.put("neon_gas", "氖气");
@@ -124,7 +124,7 @@ public final class ECGasLangEntries {
         ZH.put("oxygen-18_gas", "氧-18 气");
         ZH.put("oxygen_gas", "氧气");
         ZH.put("palladium_vapor", "钯蒸气");
-        ZH.put("petroleum_gas", "petroleum气");
+        ZH.put("petroleum_gas", "石油气");
         ZH.put("phosphorus_vapor", "磷蒸气");
         ZH.put("platinum_vapor", "铂蒸气");
         ZH.put("plutonium_vapor", "钚蒸气");
