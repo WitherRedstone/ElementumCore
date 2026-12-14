@@ -12,9 +12,6 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.NewRegistryEvent;
 import net.neoforged.neoforge.registries.RegistryBuilder;
 
-/**
- * 气体注册表。
- */
 public final class ECGas {
     public static final ResourceKey<Registry<Gas>> GAS_REGISTRY_KEY = ResourceKey.createRegistryKey(ElementumCore.id("gas"));
     public static final DeferredRegister<Gas> GASES = DeferredRegister.create(GAS_REGISTRY_KEY, ElementumCore.MODID);
@@ -352,6 +349,9 @@ public final class ECGas {
 
     private static int colorOf(String name) {
         ECColors.Fog fog = ECColors.FOGS.get(name);
+        if (fog == null) {
+            fog = ECColors.FOGS.get(name.endsWith("_gas") ? name : name + "_gas");
+        }
         return fog == null ? 0xFFFFFF : fog.color();
     }
 
@@ -361,8 +361,5 @@ public final class ECGas {
 
     public static void registerRegistry(NewRegistryEvent event) {
         event.create(new RegistryBuilder<Gas>(GAS_REGISTRY_KEY).sync(true));
-    }
-
-    private ECGas() {
     }
 }

@@ -9,12 +9,15 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.capabilities.BlockCapability;
 import net.neoforged.neoforge.capabilities.Capabilities;
+import net.neoforged.neoforge.capabilities.ItemCapability;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.transfer.access.ItemAccess;
 
 @EventBusSubscriber(modid = ElementumCore.MODID)
 public class ECCapabilities {
     public static final BlockCapability<IGasHandler, Direction> GAS = BlockCapability.createSided(ElementumCore.id("gas"), IGasHandler.class);
+    public static final ItemCapability<IGasHandler, ItemAccess> GAS_ITEM = ItemCapability.create(ElementumCore.id("gas"), IGasHandler.class, ItemAccess.class);
 
     @SubscribeEvent
     public static void registerCapabilities(RegisterCapabilitiesEvent event) {
