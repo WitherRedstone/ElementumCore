@@ -48,10 +48,20 @@ public class GasIngredientRenderer implements IIngredientRenderer<GasStack> {
         if (minecraft.level != null) {
             GasFuel fuel = ECGasAttributes.fuel(minecraft.level.registryAccess(), ingredient.gas());
             if (fuel != null) {
-                tooltip.add(Component.translatable("tooltip.elementum_core.gas.burn_time",
-                        fuel.burnTicks()).withStyle(ChatFormatting.GRAY));
-                tooltip.add(Component.translatable("tooltip.elementum_core.gas.energy",
-                        fuel.energyPerMb()).withStyle(ChatFormatting.GRAY));
+                tooltip.add(Component.empty()
+                        .append(Component.translatable("tooltip.elementum_core.gas.burn_time")
+                                .withStyle(ChatFormatting.BLUE))
+                        .append(Component.literal(String.valueOf(fuel.burnTicks()))
+                                .withStyle(ChatFormatting.GRAY))
+                        .append(Component.translatable("tooltip.elementum_core.gas.burn_time.unit")
+                                .withStyle(ChatFormatting.YELLOW)));
+                tooltip.add(Component.empty()
+                        .append(Component.translatable("tooltip.elementum_core.gas.energy")
+                                .withStyle(ChatFormatting.GREEN))
+                        .append(Component.literal(String.valueOf(fuel.energyPerMb()))
+                                .withStyle(ChatFormatting.GRAY))
+                        .append(Component.translatable("tooltip.elementum_core.gas.energy.unit")
+                                .withStyle(ChatFormatting.YELLOW)));
             }
             GasRadioactivity radioactivity = ECGasAttributes.radioactivity(minecraft.level.registryAccess(),
                     ingredient.gas());

@@ -34,8 +34,10 @@ public final class ECLangEntries {
                 new Entry("creative_tab.elementum_core.materials_gases", "Material Gases", "材料气体"),
                 new Entry("creative_tab.elementum_core.shift_hint", "Hold Shift to select multiple sections", "按住 Shift 可选择多个分类"),
                 new Entry("jei.elementum_core.gas", "Gases", "气体列表"),
-                new Entry("tooltip.elementum_core.gas.burn_time", "Burn time: %s t", "燃烧时间：%s t"),
-                new Entry("tooltip.elementum_core.gas.energy", "Energy: %s FE/mB", "能量：%s FE/mB"),
+                new Entry("tooltip.elementum_core.gas.burn_time", "Burn time: ", "燃烧时间："),
+                new Entry("tooltip.elementum_core.gas.burn_time.unit", " t", " t"),
+                new Entry("tooltip.elementum_core.gas.energy", "Energy: ", "能量："),
+                new Entry("tooltip.elementum_core.gas.energy.unit", " FE/mB", " FE/mB"),
                 new Entry("tooltip.elementum_core.gas.radioactivity", "Radioactivity: %s mSv/h", "放射性：%s mSv/h"),
                 new Entry("message.elementum_core.radiation", "You are being irradiated!", "你正在受到辐射！")
         );
