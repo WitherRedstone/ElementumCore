@@ -330,6 +330,8 @@ public final class ECGas {
     public static final DeferredHolder<Gas, Gas> URANIUM_VAPOR = register("uranium_vapor");
     /** 钒蒸气 */
     public static final DeferredHolder<Gas, Gas> VANADIUM_VAPOR = register("vanadium_vapor");
+    /** 水蒸气 */
+    public static final DeferredHolder<Gas, Gas> WATER_VAPOR = register("water_vapor");
     /** 氙气 */
     public static final DeferredHolder<Gas, Gas> XENON_GAS = register("xenon_gas");
     /** 氙-132 气 */

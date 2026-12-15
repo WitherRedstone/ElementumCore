@@ -1120,6 +1120,7 @@ public interface ECColors {
         map.put("liquid_ethylene", LIQUID_ETHYLENE_FOG);
         map.put("dichloroethane", DICHLOROETHANE_FOG);
         map.put("steam_gas", STEAM_GAS_FOG.asTranslucent());
+        map.put("water_vapor", STEAM_GAS_FOG.asTranslucent());
         map.put("d-t_fuel", D_T_FUEL_GAS_FOG.asTranslucent());
         map.put("ethanol_gas", ETHANOL_GAS_FOG.asTranslucent());
         map.put("liquid_grime_impurities", GRIME_IMPURITIES_FOG);

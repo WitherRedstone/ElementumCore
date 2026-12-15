@@ -511,9 +511,9 @@ public final class ECMaterialLangEntries {
     /** 材料 - 气体 */
     private static List<ECLangEntries.Entry> materialGases() {
         return List.of(
-                new ECLangEntries.Entry("fluid_type.elementum_core.steam_gas", "Steam", "水蒸气"),
-                new ECLangEntries.Entry("block.elementum_core.steam_gas", "Steam", "水蒸气"),
-                new ECLangEntries.Entry("item.elementum_core.steam_gas_bucket", "Steam Bucket", "水蒸气桶"),
+                new ECLangEntries.Entry("fluid_type.elementum_core.steam_gas", "Steam", "蒸汽"),
+                new ECLangEntries.Entry("block.elementum_core.steam_gas", "Steam", "蒸汽"),
+                new ECLangEntries.Entry("item.elementum_core.steam_gas_bucket", "Steam Bucket", "蒸汽桶"),
                 new ECLangEntries.Entry("fluid_type.elementum_core.ethanol_gas", "Ethanol", "乙醇"),
                 new ECLangEntries.Entry("block.elementum_core.ethanol_gas", "Ethanol", "乙醇"),
                 new ECLangEntries.Entry("item.elementum_core.ethanol_gas_bucket", "Ethanol Bucket", "乙醇桶"),

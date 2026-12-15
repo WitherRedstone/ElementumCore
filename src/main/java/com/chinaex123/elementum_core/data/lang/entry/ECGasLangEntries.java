@@ -170,6 +170,7 @@ public final class ECGasLangEntries {
         ZH.put("tungsten_vapor", "钨蒸气");
         ZH.put("uranium_vapor", "铀蒸气");
         ZH.put("vanadium_vapor", "钒蒸气");
+        ZH.put("water_vapor", "水蒸气");
         ZH.put("xenon-132_gas", "氙-132 气");
         ZH.put("xenon_gas", "氙气");
         ZH.put("ytterbium_vapor", "镱蒸气");
